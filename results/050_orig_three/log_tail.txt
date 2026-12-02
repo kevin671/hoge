@@ -4,13 +4,6 @@
 [18:27:02] [orig_wbc10_n1000] step 5000/40000 loss 0.0953 (269s per 1k steps)
 [18:23:42] [orig_dagger_n1000] step 4000/40000 loss 0.0889 (286s per 1k steps)
 [18:26:56] [orig_dagger_n1000] step 5000/40000 loss 0.0838 (268s per 1k steps)
----- 18:31:46
-[18:23:36] [orig_bc_n1000] step 4000/40000 loss 0.0891 (285s per 1k steps)
-[18:26:51] [orig_bc_n1000] step 5000/40000 loss 0.0839 (267s per 1k steps)
-[18:23:53] [orig_wbc10_n1000] step 4000/40000 loss 0.1002 (289s per 1k steps)
-[18:27:02] [orig_wbc10_n1000] step 5000/40000 loss 0.0953 (269s per 1k steps)
-[18:23:42] [orig_dagger_n1000] step 4000/40000 loss 0.0889 (286s per 1k steps)
-[18:26:56] [orig_dagger_n1000] step 5000/40000 loss 0.0838 (268s per 1k steps)
 ---- 18:33:46
 [18:23:36] [orig_bc_n1000] step 4000/40000 loss 0.0891 (285s per 1k steps)
 [18:26:51] [orig_bc_n1000] step 5000/40000 loss 0.0839 (267s per 1k steps)
@@ -296,5 +289,12 @@
 [19:53:17] [orig_bc_n1000] step 23000/40000 loss 0.0487 (283s per 1k steps)
 [19:50:04] [orig_wbc10_n1000] step 22000/40000 loss 0.0621 (288s per 1k steps)
 [19:52:45] [orig_wbc10_n1000] step 23000/40000 loss 0.0615 (282s per 1k steps)
+[19:37:34] [orig_dagger_n1000] step 20000/40000 loss 0.0497 (279s per 1k steps)
+[19:45:09] [orig_dagger_n1000] step 20000 (train) n_ep 500: success 0.459 | demo err 11.80 (crit 13.221318244934082) | on-policy err 35.62 (crit 23.5736083984375) | gate lat p90 6.599638224354691
+---- 19:55:48
+[19:50:36] [orig_bc_n1000] step 22000/40000 loss 0.0492 (289s per 1k steps)
+[19:53:17] [orig_bc_n1000] step 23000/40000 loss 0.0487 (283s per 1k steps)
+[19:52:45] [orig_wbc10_n1000] step 23000/40000 loss 0.0615 (282s per 1k steps)
+[19:55:26] [orig_wbc10_n1000] step 24000/40000 loss 0.0606 (277s per 1k steps)
 [19:37:34] [orig_dagger_n1000] step 20000/40000 loss 0.0497 (279s per 1k steps)
 [19:45:09] [orig_dagger_n1000] step 20000 (train) n_ep 500: success 0.459 | demo err 11.80 (crit 13.221318244934082) | on-policy err 35.62 (crit 23.5736083984375) | gate lat p90 6.599638224354691
