@@ -30,7 +30,41 @@
   ],
   "total_steps": 40000
  },
- "evals": [],
+ "evals": [
+  {
+   "step": 5000,
+   "phase": "train",
+   "n_episodes": 1000,
+   "minutes": 29.38293206691742,
+   "train_loss": 0.09470717780292034,
+   "success_rate": 0.0,
+   "reached_gate": 0.01171875,
+   "gate": {
+    "n": 6,
+    "dx_mm_std": 8.722324320050921,
+    "dy_mm_std": 8.765510022797804,
+    "dx_mm_mean": -2.8546218603135305,
+    "dy_mm_mean": -0.07926774316694399,
+    "lat_mm_p50": 12.029326117128592,
+    "lat_mm_p90": 15.99056191474924,
+    "lat_mm_p99": 16.77390969098383,
+    "absdx_mm_p90": 11.898012133927773,
+    "absdy_mm_p90": 12.30843420099442,
+    "yaw_deg_std": 36.44200876655278,
+    "absyaw_deg_p90": 59.833850698492185,
+    "tilt_deg_p50": 87.37108208091924,
+    "tilt_deg_p90": 99.67945606382955,
+    "t_gate_p50": 96.5
+   },
+   "onpol_err_mm": 68.80265808105469,
+   "onpol_err_mm_crit": 57.45254898071289,
+   "onpol_err_mm_noncrit": 68.82141876220703,
+   "crit_step_frac": 0.001650390625,
+   "demo_err_mm": 27.364240646362305,
+   "demo_err_mm_crit": 16.95948600769043,
+   "demo_err_mm_noncrit": 33.95903778076172
+  }
+ ],
  "teacher": {
   "success_rate": 0.99609375,
   "gate": {
