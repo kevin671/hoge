@@ -68,3 +68,7 @@ AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
 [23:24:50] [c0500_bc_n1000] step 25000/40000 loss 0.0473 (180s per 1k steps)
 AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
 [23:26:59] [c0500_dagger_n1000] step 22000/40000 loss 0.0479 (211s per 1k steps)
+---- 23:33:56
+[23:33:36] [c0500_bc_n1000] step 27000/40000 loss 0.0465 (187s per 1k steps)
+AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
+[23:32:50] [c0500_dagger_n1000] step 22000 (dagger_round_1) n_ep 550: success 0.688 | demo err 11.25 (crit 12.96731948852539) | on-policy err 28.29 (crit 22.58401107788086) | gate lat p90 5.833688450731229
