@@ -1,10 +1,3 @@
-[19:04:38] [orig_bc_n1000] step 12000/40000 loss 0.0576 (300s per 1k steps)
-[19:07:53] [orig_bc_n1000] step 13000/40000 loss 0.0561 (292s per 1k steps)
-[19:04:00] [orig_wbc10_n1000] step 12000/40000 loss 0.0725 (297s per 1k steps)
-[19:07:15] [orig_wbc10_n1000] step 13000/40000 loss 0.0702 (289s per 1k steps)
-[19:04:28] [orig_dagger_n1000] step 12000/40000 loss 0.0573 (299s per 1k steps)
-[19:07:42] [orig_dagger_n1000] step 13000/40000 loss 0.0558 (291s per 1k steps)
----- 19:11:47
 [19:07:53] [orig_bc_n1000] step 13000/40000 loss 0.0561 (292s per 1k steps)
 [19:11:07] [orig_bc_n1000] step 14000/40000 loss 0.0550 (285s per 1k steps)
 [19:07:15] [orig_wbc10_n1000] step 13000/40000 loss 0.0702 (289s per 1k steps)
@@ -292,6 +285,13 @@
 [20:23:33] [orig_dagger_n1000] step 23000/40000 loss 0.0512 (362s per 1k steps)
 [20:25:41] [orig_dagger_n1000] step 24000/40000 loss 0.0505 (353s per 1k steps)
 ---- 20:33:49
+[20:31:00] [orig_bc_n1000] step 31000/40000 loss 0.0461 (283s per 1k steps)
+[20:33:42] [orig_bc_n1000] step 32000/40000 loss 0.0462 (280s per 1k steps)
+[20:30:30] [orig_wbc10_n1000] step 31000/40000 loss 0.0582 (282s per 1k steps)
+[20:33:11] [orig_wbc10_n1000] step 32000/40000 loss 0.0583 (279s per 1k steps)
+[20:23:33] [orig_dagger_n1000] step 23000/40000 loss 0.0512 (362s per 1k steps)
+[20:25:41] [orig_dagger_n1000] step 24000/40000 loss 0.0505 (353s per 1k steps)
+---- 20:35:49
 [20:31:00] [orig_bc_n1000] step 31000/40000 loss 0.0461 (283s per 1k steps)
 [20:33:42] [orig_bc_n1000] step 32000/40000 loss 0.0462 (280s per 1k steps)
 [20:30:30] [orig_wbc10_n1000] step 31000/40000 loss 0.0582 (282s per 1k steps)
