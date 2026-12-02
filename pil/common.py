@@ -39,25 +39,40 @@ def make_env(n_envs, clearance="orig", randomness="low", gpu=0, verbose=False):
     import furniture_bench  # noqa: F401
     from furniture_bench.config import config
     from furniture_bench.envs import furniture_rl_sim_env as M
-    from src.gym import get_rl_env
 
     made = pegs.make(M.ASSET_ROOT)
     config["furniture"][TASK]["factory_peg"]["asset_file"] = pegs.urdf_rel(clearance)
     log(f"peg variant {clearance}: per-side clearance (mm) {pegs.clearance_mm(clearance)}; asset {pegs.urdf_rel(clearance)}")
-    env = get_rl_env(
-        gpu_id=gpu,
-        task=TASK,
-        num_envs=n_envs,
-        randomness=randomness,
-        observation_space="state",
-        max_env_steps=5_000,
-        resize_img=False,
-        act_rot_repr="rot_6d",
-        action_type="pos",
-        april_tags=False,
-        verbose=verbose,
-        headless=True,
-    )
+    # Same call as src.gym.get_rl_env, except graphics_device_id=-1: this machine has no
+    # working Vulkan, and state-based runs need no rendering.
+    from furniture_bench.envs.furniture_rl_sim_env import FurnitureRLSimEnv
+    from src.gym.observation import FULL_OBS
+    from src.common.context import suppress_all_output
+
+    obs_keys = [k for k in FULL_OBS if "image" not in k]
+    with suppress_all_output(not verbose):
+        env = FurnitureRLSimEnv(
+            furniture=TASK,
+            num_envs=n_envs,
+            resize_img=False,
+            concat_robot_state=False,
+            headless=True,
+            obs_keys=obs_keys,
+            compute_device_id=gpu,
+            graphics_device_id=-1,
+            init_assembled=False,
+            np_step_out=False,
+            channel_first=False,
+            randomness=randomness,
+            high_random_idx=-1,
+            save_camera_input=False,
+            record=False,
+            max_env_steps=5_000,
+            act_rot_repr="rot_6d",
+            ctrl_mode="diffik",
+            action_type="pos",
+            verbose=verbose,
+        )
     return env
 
 
