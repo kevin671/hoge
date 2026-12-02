@@ -188,3 +188,10 @@
 [18:50:23] [orig_wbc10_n1000] step 10000/40000 loss 0.0783 (275s per 1k steps)
 [18:47:15] [orig_dagger_n1000] step 9000/40000 loss 0.0649 (284s per 1k steps)
 [18:50:28] [orig_dagger_n1000] step 10000/40000 loss 0.0616 (275s per 1k steps)
+---- 18:57:47
+[18:47:21] [orig_bc_n1000] step 9000/40000 loss 0.0651 (285s per 1k steps)
+[18:50:32] [orig_bc_n1000] step 10000/40000 loss 0.0617 (276s per 1k steps)
+[18:50:23] [orig_wbc10_n1000] step 10000/40000 loss 0.0783 (275s per 1k steps)
+[18:57:38] [orig_wbc10_n1000] step 10000 (train) n_ep 1000: success 0.002 | demo err 21.07 (crit 16.00778579711914) | on-policy err 70.15 (crit 49.33256530761719) | gate lat p90 15.752200861919553
+[18:47:15] [orig_dagger_n1000] step 9000/40000 loss 0.0649 (284s per 1k steps)
+[18:50:28] [orig_dagger_n1000] step 10000/40000 loss 0.0616 (275s per 1k steps)
