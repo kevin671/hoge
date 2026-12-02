@@ -132,3 +132,16 @@ cf80d12d4acae9e4751a49407a96f85f07b342e3
 52e7c686a16b10615539ec480694ef95f69dfe43
 + pip install -q numpy==1.24.4 scipy==1.10.1 gym==0.22.0 gymnasium==0.28.1 diffusers==0.26.3 huggingface-hub==0.20.3 transformers==4.38.1 timm==0.9.16 einops==0.8.0 hydra-core==1.3.2 omegaconf==2.3.0 zarr==2.16.1 numcodecs==0.12.1 tensordict==0.4.0 wandb==0.16.3 wandb_osh==1.2.2 ipdb tqdm boto3 rich joblib numba==0.58.1 opencv-python-headless==4.9.0.80 trimesh==4.3.2 imageio==2.31.3 imageio-ffmpeg moviepy==1.0.3 matplotlib==3.7.5 pandas h5py tyro==0.5.10 termcolor scikit-learn==1.3.2 dt-apriltag
 + tail -5
+
+[notice] A new release of pip is available: 23.3.2 -> 25.0.1
+[notice] To update, run: pip install --upgrade pip
++ pip install -q --no-deps -e furniture-bench
+
+[notice] A new release of pip is available: 23.3.2 -> 25.0.1
+[notice] To update, run: pip install --upgrade pip
++ pip install -q --no-deps -e .
+
+[notice] A new release of pip is available: 23.3.2 -> 25.0.1
+[notice] To update, run: pip install --upgrade pip
++ pip install -q torch==2.3.0 torchvision==0.18.0 numpy==1.24.4 --index-url https://download.pytorch.org/whl/cu121 --extra-index-url https://pypi.org/simple
++ tail -2
