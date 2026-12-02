@@ -1,17 +1,3 @@
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:10:42] teacher on orig: success 0.994; gate {'n': 512, 'dx_mm_std': 0.9046563240889512, 'dy_mm_std': 0.9236633828119714, 'dx_mm_mean': -0.18787795464476495, 'dy_mm_mean': 0.31913899999429085, 'lat_mm_p50': 1.055232899002742, 'lat_mm_p90': 2.10024449226629, 'lat_mm_p99': 3.248278145254976, 'absdx_mm_p90': 1.5223008369250435, 'absdy_mm_p90': 1.6540489529547946, 'yaw_deg_std': 8.585784037204204, 'absyaw_deg_p90': 14
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:10:55] teacher on orig: success 0.996; gate {'n': 512, 'dx_mm_std': 0.9230292674971746, 'dy_mm_std': 1.0050614957007677, 'dx_mm_mean': -0.1834395041648538, 'dy_mm_mean': 0.2787720096464471, 'lat_mm_p50': 0.9288546473695825, 'lat_mm_p90': 2.191514086235428, 'lat_mm_p99': 3.4161533774406876, 'absdx_mm_p90': 1.5078555059151713, 'absdy_mm_p90': 1.693233964227794, 'yaw_deg_std': 8.917979740802037, 'absyaw_deg_p90': 14
-[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
-[18:10:46] teacher on orig: success 0.990; gate {'n': 512, 'dx_mm_std': 0.9296022958399448, 'dy_mm_std': 0.9276412592208192, 'dx_mm_mean': -0.19682506622908563, 'dy_mm_mean': 0.27771361982782045, 'lat_mm_p50': 0.9724748607610969, 'lat_mm_p90': 2.163190806760361, 'lat_mm_p99': 3.371595664521921, 'absdx_mm_p90': 1.5670224097745888, 'absdy_mm_p90': 1.595215119999374, 'yaw_deg_std': 8.822736555640358, 'absyaw_deg_p90': 1
----- 18:15:46
-[18:10:42] teacher on orig: success 0.994; gate {'n': 512, 'dx_mm_std': 0.9046563240889512, 'dy_mm_std': 0.9236633828119714, 'dx_mm_mean': -0.18787795464476495, 'dy_mm_mean': 0.31913899999429085, 'lat_mm_p50': 1.055232899002742, 'lat_mm_p90': 2.10024449226629, 'lat_mm_p99': 3.248278145254976, 'absdx_mm_p90': 1.5223008369250435, 'absdy_mm_p90': 1.6540489529547946, 'yaw_deg_std': 8.585784037204204, 'absyaw_deg_p90': 14
-[18:13:52] [orig_bc_n1000] step 1000/40000 loss 0.2284 (555s per 1k steps)
-[18:10:55] teacher on orig: success 0.996; gate {'n': 512, 'dx_mm_std': 0.9230292674971746, 'dy_mm_std': 1.0050614957007677, 'dx_mm_mean': -0.1834395041648538, 'dy_mm_mean': 0.2787720096464471, 'lat_mm_p50': 0.9288546473695825, 'lat_mm_p90': 2.191514086235428, 'lat_mm_p99': 3.4161533774406876, 'absdx_mm_p90': 1.5078555059151713, 'absdy_mm_p90': 1.693233964227794, 'yaw_deg_std': 8.917979740802037, 'absyaw_deg_p90': 14
-[18:14:09] [orig_wbc10_n1000] step 1000/40000 loss 0.2364 (572s per 1k steps)
-[18:10:46] teacher on orig: success 0.990; gate {'n': 512, 'dx_mm_std': 0.9296022958399448, 'dy_mm_std': 0.9276412592208192, 'dx_mm_mean': -0.19682506622908563, 'dy_mm_mean': 0.27771361982782045, 'lat_mm_p50': 0.9724748607610969, 'lat_mm_p90': 2.163190806760361, 'lat_mm_p99': 3.371595664521921, 'absdx_mm_p90': 1.5670224097745888, 'absdy_mm_p90': 1.595215119999374, 'yaw_deg_std': 8.822736555640358, 'absyaw_deg_p90': 1
-[18:13:58] [orig_dagger_n1000] step 1000/40000 loss 0.2288 (561s per 1k steps)
----- 18:17:46
 [18:13:52] [orig_bc_n1000] step 1000/40000 loss 0.2284 (555s per 1k steps)
 [18:17:07] [orig_bc_n1000] step 2000/40000 loss 0.1083 (375s per 1k steps)
 [18:14:09] [orig_wbc10_n1000] step 1000/40000 loss 0.2364 (572s per 1k steps)
@@ -292,6 +278,20 @@
 [19:31:10] [orig_dagger_n1000] step 18000/40000 loss 0.0510 (289s per 1k steps)
 [19:34:25] [orig_dagger_n1000] step 19000/40000 loss 0.0504 (284s per 1k steps)
 ---- 19:37:48
+[19:34:37] [orig_bc_n1000] step 19000/40000 loss 0.0508 (284s per 1k steps)
+[19:37:41] [orig_bc_n1000] step 20000/40000 loss 0.0500 (279s per 1k steps)
+[19:34:00] [orig_wbc10_n1000] step 19000/40000 loss 0.0640 (282s per 1k steps)
+[19:37:15] [orig_wbc10_n1000] step 20000/40000 loss 0.0632 (278s per 1k steps)
+[19:34:25] [orig_dagger_n1000] step 19000/40000 loss 0.0504 (284s per 1k steps)
+[19:37:34] [orig_dagger_n1000] step 20000/40000 loss 0.0497 (279s per 1k steps)
+---- 19:39:48
+[19:34:37] [orig_bc_n1000] step 19000/40000 loss 0.0508 (284s per 1k steps)
+[19:37:41] [orig_bc_n1000] step 20000/40000 loss 0.0500 (279s per 1k steps)
+[19:34:00] [orig_wbc10_n1000] step 19000/40000 loss 0.0640 (282s per 1k steps)
+[19:37:15] [orig_wbc10_n1000] step 20000/40000 loss 0.0632 (278s per 1k steps)
+[19:34:25] [orig_dagger_n1000] step 19000/40000 loss 0.0504 (284s per 1k steps)
+[19:37:34] [orig_dagger_n1000] step 20000/40000 loss 0.0497 (279s per 1k steps)
+---- 19:41:48
 [19:34:37] [orig_bc_n1000] step 19000/40000 loss 0.0508 (284s per 1k steps)
 [19:37:41] [orig_bc_n1000] step 20000/40000 loss 0.0500 (279s per 1k steps)
 [19:34:00] [orig_wbc10_n1000] step 19000/40000 loss 0.0640 (282s per 1k steps)
