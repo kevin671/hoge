@@ -1,17 +1,3 @@
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
----- 18:09:45
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
----- 18:11:45
 [18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
 [18:10:42] teacher on orig: success 0.994; gate {'n': 512, 'dx_mm_std': 0.9046563240889512, 'dy_mm_std': 0.9236633828119714, 'dx_mm_mean': -0.18787795464476495, 'dy_mm_mean': 0.31913899999429085, 'lat_mm_p50': 1.055232899002742, 'lat_mm_p90': 2.10024449226629, 'lat_mm_p99': 3.248278145254976, 'absdx_mm_p90': 1.5223008369250435, 'absdy_mm_p90': 1.6540489529547946, 'yaw_deg_std': 8.585784037204204, 'absyaw_deg_p90': 14
 [18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
@@ -298,3 +284,17 @@
 [19:30:46] [orig_wbc10_n1000] step 18000/40000 loss 0.0643 (287s per 1k steps)
 [19:27:55] [orig_dagger_n1000] step 17000/40000 loss 0.0517 (294s per 1k steps)
 [19:31:10] [orig_dagger_n1000] step 18000/40000 loss 0.0510 (289s per 1k steps)
+---- 19:33:47
+[19:28:08] [orig_bc_n1000] step 17000/40000 loss 0.0521 (295s per 1k steps)
+[19:31:22] [orig_bc_n1000] step 18000/40000 loss 0.0513 (289s per 1k steps)
+[19:27:31] [orig_wbc10_n1000] step 17000/40000 loss 0.0658 (293s per 1k steps)
+[19:30:46] [orig_wbc10_n1000] step 18000/40000 loss 0.0643 (287s per 1k steps)
+[19:27:55] [orig_dagger_n1000] step 17000/40000 loss 0.0517 (294s per 1k steps)
+[19:31:10] [orig_dagger_n1000] step 18000/40000 loss 0.0510 (289s per 1k steps)
+---- 19:35:47
+[19:31:22] [orig_bc_n1000] step 18000/40000 loss 0.0513 (289s per 1k steps)
+[19:34:37] [orig_bc_n1000] step 19000/40000 loss 0.0508 (284s per 1k steps)
+[19:30:46] [orig_wbc10_n1000] step 18000/40000 loss 0.0643 (287s per 1k steps)
+[19:34:00] [orig_wbc10_n1000] step 19000/40000 loss 0.0640 (282s per 1k steps)
+[19:31:10] [orig_dagger_n1000] step 18000/40000 loss 0.0510 (289s per 1k steps)
+[19:34:25] [orig_dagger_n1000] step 19000/40000 loss 0.0504 (284s per 1k steps)
