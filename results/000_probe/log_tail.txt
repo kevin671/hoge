@@ -1,0 +1,53 @@
+== gpu
+name, memory.total [MiB], driver_version
+NVIDIA A40, 46068 MiB, 595.112.07
+== os
+PRETTY_NAME="Ubuntu 24.04.3 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.3 LTS (Noble Numbat)"
+6.8.0-138-generic
+== cpu/mem/disk
+96
+               total        used        free      shared  buff/cache   available
+Mem:             503          57         210           1         239         446
+Filesystem                   Size  Used Avail Use% Mounted on
+overlay                       50G   16M   50G   1% /
+mfs#eu-se-1.runpod.net:9421  700T  530T  170T  76% /workspace
+== python
+/usr/local/bin/python
+/usr/bin/python3
+Python 3.12.3
+== tools
+git: /usr/bin/git
+wget: /usr/bin/wget
+curl: /usr/bin/curl
+tmux: /usr/bin/tmux
+unzip: /usr/bin/unzip
+aws: -
+runpodctl: /usr/bin/runpodctl
+gcc: /usr/bin/gcc
+g++: /usr/bin/g++
+make: /usr/bin/make
+cmake: /usr/bin/cmake
+== libs
+	libvulkan.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan.so.1
+	libGL.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libGL.so.1
+	libEGL_nvidia.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libEGL_nvidia.so.0
+== vulkan icd
+ls: cannot access '/usr/share/vulkan/icd.d': No such file or directory
+/etc/vulkan/icd.d:
+nvidia_icd.json
+== net
+https://developer.nvidia.com/isaac-gym-preview-4 -> 301
+https://repo.anaconda.com -> 200
+https://github.com -> 200
+https://api.wandb.ai -> 404
+https://iai-robust-rearrangement.s3.us-east-2.amazonaws.com -> 200
+== env names
+CUDA_VERSION NVIDIA_DRIVER_CAPABILITIES NVIDIA_PRODUCT_NAME NVIDIA_REQUIRE_CUDA NVIDIA_VISIBLE_DEVICES NV_CUDA_CUDART_DEV_VERSION NV_CUDA_CUDART_VERSION NV_CUDA_LIB_VERSION NV_CUDA_NSIGHT_COMPUTE_DEV_PACKAGE NV_CUDA_NSIGHT_COMPUTE_VERSION RUNPOD_API_KEY RUNPOD_CPU_COUNT RUNPOD_DC_ID RUNPOD_GPU_COUNT RUNPOD_GPU_NAME RUNPOD_MEM_GB RUNPOD_POD_HOSTNAME RUNPOD_POD_ID RUNPOD_PROXY_BASE 
+WORK=/workspace/pil
+total 2944
+drwxrwxrwx 3 root root 1000178 Dec  2 16:39 .
+drwxrwxrwx 4 root root 1012803 Dec  2 16:39 ..
+drwxrwxrwx 2 root root 1000178 Dec  2  2026 logs
