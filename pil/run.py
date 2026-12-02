@@ -86,7 +86,7 @@ def rollout_stats(d):
     out = dict(success_rate=float(s.mean()), reached_gate=float(g["reached"].mean()), gate=geom.summarize_gate(g))
     if "teacher_action" in d:
         e = np.linalg.norm(d["actor_action"][..., :3] - d["teacher_action"][..., :3], axis=-1) * 1e3  # (N,T) mm
-        crit = D.criticality(d["parts_poses"].reshape(-1, 14), "gate").reshape(e.shape) > 0
+        crit = D.criticality(d["parts_poses"].reshape(-1, d["parts_poses"].shape[-1]), "gate").reshape(e.shape) > 0
         live = np.arange(e.shape[1])[None, :] <= d["t_success"][:, None]  # ignore steps after success
         f = lambda m: float(e[m].mean()) if m.any() else None
         out.update(onpol_err_mm=f(live), onpol_err_mm_crit=f(live & crit), onpol_err_mm_noncrit=f(live & ~crit),

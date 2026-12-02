@@ -54,6 +54,7 @@ def main():
             gate_all=geom.summarize_gate(g), gate_success=geom.summarize_gate(g, s), gate_fail=geom.summarize_gate(g, ~s),
             first_parts_poses=d["parts_poses"][0, 0].round(4).tolist(), last_parts_poses=d["parts_poses"][0, -1].round(4).tolist(),
             first_robot_state=d["robot_state"][0, 0].round(4).tolist(), first_action=d["action"][0, 0].round(4).tolist(),
+            moved_mm=[float(np.linalg.norm(d["parts_poses"][:, -1, i:i+3] - d["parts_poses"][:, 0, i:i+3], axis=-1).mean() * 1e3) for i in (0, 7, 14)],
             init_pos_std_mm=(d["parts_poses"][:, 0, :3].std(axis=0) * 1e3).round(3).tolist(),
         )
         out_all[tag] = summ

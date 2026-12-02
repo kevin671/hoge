@@ -1,6 +1,7 @@
 """Peg pose relative to the hole, from the recorded part poses (numpy only).
 
-parts_poses is (..., 14): [peg pos(3), peg quat xyzw(4), hole pos(3), hole quat xyzw(4)].
+parts_poses is (..., 21): [peg pos(3), peg quat xyzw(4), hole pos(3), hole quat xyzw(4), obstacle pose(7)].
+Only the first 14 numbers are used.
 Both parts have their origin at the centre of their bottom face with z along the peg /
 hole axis, so the assembled relative pose is the identity. The hole is 8.99 mm deep.
 """
