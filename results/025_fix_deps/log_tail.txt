@@ -1,0 +1,4 @@
+[notice] To update, run: pip install --upgrade pip
+IMPORTS_OK after 1 pass(es)
+numpy                    1.24.4
+torch                    2.3.0+cu121
