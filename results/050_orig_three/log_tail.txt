@@ -1,12 +1,3 @@
-[17:55:39] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
-[17:56:02] student DiffusionPolicy: 9.0M params, obs_h=1 pred_h=32 act_h=8
-[17:56:02] demo cache /workspace/pil/demos/orig_low.npz: 254 episodes
-[17:58:00] teacher demos round 0: success 0.992
-[17:59:53] teacher demos round 1: success 0.994
-[18:01:47] teacher demos round 2: success 0.994
-[18:03:41] teacher demos round 3: success 1.000
-[18:03:43] demo cache ready: 2000 episodes
----- 18:05:45
 [18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
 [18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
 [18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
@@ -293,3 +284,17 @@
 [19:24:17] [orig_wbc10_n1000] step 16000/40000 loss 0.0667 (299s per 1k steps)
 [19:21:27] [orig_dagger_n1000] step 15000 (train) n_ep 500: success 0.340 | demo err 12.53 (crit 13.791659355163574) | on-policy err 50.30 (crit 24.7979736328125) | gate lat p90 9.210645184162447
 [19:24:41] [orig_dagger_n1000] step 16000/40000 loss 0.0529 (300s per 1k steps)
+---- 19:27:47
+[19:21:39] [orig_bc_n1000] step 15000 (train) n_ep 1000: success 0.324 | demo err 12.51 (crit 14.009292602539062) | on-policy err 50.81 (crit 24.92608642578125) | gate lat p90 9.41238643837206
+[19:24:53] [orig_bc_n1000] step 16000/40000 loss 0.0532 (301s per 1k steps)
+[19:24:17] [orig_wbc10_n1000] step 16000/40000 loss 0.0667 (299s per 1k steps)
+[19:27:31] [orig_wbc10_n1000] step 17000/40000 loss 0.0658 (293s per 1k steps)
+[19:21:27] [orig_dagger_n1000] step 15000 (train) n_ep 500: success 0.340 | demo err 12.53 (crit 13.791659355163574) | on-policy err 50.30 (crit 24.7979736328125) | gate lat p90 9.210645184162447
+[19:24:41] [orig_dagger_n1000] step 16000/40000 loss 0.0529 (300s per 1k steps)
+---- 19:29:47
+[19:24:53] [orig_bc_n1000] step 16000/40000 loss 0.0532 (301s per 1k steps)
+[19:28:08] [orig_bc_n1000] step 17000/40000 loss 0.0521 (295s per 1k steps)
+[19:24:17] [orig_wbc10_n1000] step 16000/40000 loss 0.0667 (299s per 1k steps)
+[19:27:31] [orig_wbc10_n1000] step 17000/40000 loss 0.0658 (293s per 1k steps)
+[19:24:41] [orig_dagger_n1000] step 16000/40000 loss 0.0529 (300s per 1k steps)
+[19:27:55] [orig_dagger_n1000] step 17000/40000 loss 0.0517 (294s per 1k steps)
