@@ -137,6 +137,7 @@ def main():
     ap.add_argument("--ema", type=float, default=0.999)
     ap.add_argument("--eval-every", type=int, default=5000)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--only-demos", action="store_true", help="build the demo cache for this variant and exit")
     ap.add_argument("--override", nargs="*", default=[], help="dotlist overrides for the student config, e.g. actor.pred_horizon=16")
     a = ap.parse_args()
 
@@ -158,6 +159,8 @@ def main():
     C.log(f"student {type(student).__name__}: {n_par/1e6:.1f}M params, obs_h={student.obs_horizon} pred_h={student.pred_horizon} act_h={student.action_horizon}")
 
     demos = get_demos(env, teacher, a.n_demos, W / "demos" / f"{a.clearance}_{a.randomness}.npz")
+    if a.only_demos:
+        C.log(f"demo cache ready: {len(demos['episode_ends'])} episodes"); return
     stores = [demos]
     mk = lambda: D.Chunks(D.concat(stores), student.normalizer, student.obs_horizon, student.pred_horizon, student.action_horizon, crit_spec=a.crit, device=dev)
     chunks = mk()
@@ -203,7 +206,7 @@ def main():
             run_loss.append(loss.item()); step += 1
             if step % 1000 == 0:
                 C.log(f"[{a.tag}] step {step}/{total} loss {np.mean(run_loss[-1000:]):.4f} ({(time.time()-t0)/step*1000:.0f}s per 1k steps)")
-            if step % a.eval_every == 0 and step < total:
+            if step % a.eval_every == 0 and step <= a.steps:
                 evaluate("train")
 
     # the teacher's own numbers on this variant, for reference
@@ -213,7 +216,10 @@ def main():
     save()
 
     train(a.steps)
-    evaluate("offline_end")
+    if not log["evals"] or log["evals"][-1]["step"] != step:
+        evaluate("offline_end")
+    else:
+        log["evals"][-1]["phase"] = "offline_end"; save()
     for r in range(1, a.rounds + 1):
         student.eval(); ema.swap_in()
         d = C.collect(env, student, teacher=teacher, beta=a.beta, seed=9_000_000 + r)
