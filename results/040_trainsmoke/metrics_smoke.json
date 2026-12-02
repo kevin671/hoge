@@ -48,6 +48,44 @@
    "demo_err_mm": 129.38636779785156,
    "demo_err_mm_crit": 156.3315887451172,
    "demo_err_mm_noncrit": 111.20990753173828
+  },
+  {
+   "step": 600,
+   "phase": "train",
+   "n_episodes": 200,
+   "minutes": 4.445409337679545,
+   "train_loss": 0.14552952621132134,
+   "success_rate": 0.0,
+   "reached_gate": 0.0,
+   "gate": {
+    "n": 0
+   },
+   "onpol_err_mm": 59.18428039550781,
+   "onpol_err_mm_crit": null,
+   "onpol_err_mm_noncrit": 59.18428039550781,
+   "crit_step_frac": 0.0,
+   "demo_err_mm": 76.869384765625,
+   "demo_err_mm_crit": 97.51085662841797,
+   "demo_err_mm_noncrit": 62.94525146484375
+  },
+  {
+   "step": 600,
+   "phase": "offline_end",
+   "n_episodes": 200,
+   "minutes": 5.549145392576853,
+   "train_loss": 0.14552952621132134,
+   "success_rate": 0.0,
+   "reached_gate": 0.00390625,
+   "gate": {
+    "n": 1
+   },
+   "onpol_err_mm": 59.15809631347656,
+   "onpol_err_mm_crit": 83.42417907714844,
+   "onpol_err_mm_noncrit": 59.15761947631836,
+   "crit_step_frac": 1.953125e-05,
+   "demo_err_mm": 76.869384765625,
+   "demo_err_mm_crit": 97.51085662841797,
+   "demo_err_mm_noncrit": 62.94525146484375
   }
  ],
  "teacher": {
