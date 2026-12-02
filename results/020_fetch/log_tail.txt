@@ -1,0 +1,300 @@
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/action
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/augment_states
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/color_image1
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/color_image2
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/critical_state_id
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/episode_ends
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/failure_idx
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/furniture
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/parts_poses
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/pickle_file
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/reward
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/robot_state
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/skill
+   data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr/success
+ckpt -> /workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt
+ckpt -> /workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt
+data downloaded
+== files
+/workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt
+/workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt
+/workspace/pil/data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr
+
+==== checkpoint /workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt
+keys: ['model_state_dict', 'best_test_loss', 'best_success_rate', 'epoch', 'global_step', 'actor_optimizer_state_dict', 'actor_scheduler_state_dict', 'config']
+n tensors: 166 | first: ['normalizer.stats.parts_poses.max', 'normalizer.stats.parts_poses.min', 'normalizer.stats.robot_state.max', 'normalizer.stats.robot_state.min', 'normalizer.stats.action.max', 'normalizer.stats.action.min']
+normalizer: {'normalizer.stats.parts_poses.max': (21,), 'normalizer.stats.parts_poses.min': (21,), 'normalizer.stats.robot_state.max': (16,), 'normalizer.stats.robot_state.min': (16,), 'normalizer.stats.action.max': (10,), 'normalizer.stats.action.min': (10,)}
+config top keys: ['data', 'actor', 'wandb', 'dryrun', 'control', 'rollout', 'discount', 'training', 'data_path', 'furniture', 'multitask', 'n_samples', 'action_dim', 'actor_name', 'n_episodes', 'randomness', 'demo_source', 'environment', 'obs_horizon', 'demo_outcome', 'lr_scheduler', 'pred_horizon', 'early_stopper', 'action_horizon', 'regularization', 'parts_poses_dim', 'robot_state_dim', 'observation_type', 'timestep_obs_dim', 'predict_past_actions', 'parts_poses_in_robot_frame']
+--- actor:
+name: diffusion
+loss_fn: MSELoss
+clip_sample: true
+flatten_obs: false
+obs_horizon: 1
+pred_horizon: 32
+beta_schedule: squaredcos_cap_v2
+action_horizon: 8
+projection_dim: 128
+diffusion_model:
+  name: transformer
+  n_emb: 256
+  n_head: 4
+  n_layer: 8
+  p_drop_emb: 0
+  causal_attn: true
+  flatten_obs: false
+  obs_as_cond: true
+  p_drop_attn: 0.3
+  time_as_cond: true
+  n_cond_layers: 0
+inference_steps: 16
+prediction_type: epsilon
+confusion_loss_beta: 0
+num_diffusion_iters: 100
+predict_past_actions: false
+confusion_loss_anchored: false
+rescale_loss_for_domain: false
+include_proprioceptive_ori: true
+include_proprioceptive_pos: true
+weight_confusion_loss_by_action: false
+
+--- control:
+controller: diffik
+act_rot_repr: rot_6d
+control_mode: pos
+
+--- data:
+suffix: null
+furniture: factory_peg_hole
+pad_after: true
+randomness:
+- low
+test_split: 0.05
+data_subset: null
+demo_source: teleop
+environment: sim
+obs_horizon: 1
+demo_outcome: success
+pred_horizon: 32
+augment_image: true
+normalization: min_max
+action_horizon: 8
+load_into_memory: true
+dataloader_workers: 16
+include_future_obs: false
+data_paths_override: null
+minority_class_power: false
+predict_past_actions: false
+parts_poses_in_robot_frame: false
+
+--- action_dim:
+10
+--- robot_state_dim:
+16
+--- parts_poses_dim:
+21
+--- observation_type:
+state
+--- discount:
+0.999
+epoch = 2299
+global_step = 62100
+best_success_rate = 0.09375
+best_test_loss = 0.012592602521181107
+
+==== checkpoint /workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt
+keys: ['model_state_dict', 'optimizer_actor_state_dict', 'optimizer_critic_state_dict', 'scheduler_actor_state_dict', 'scheduler_critic_state_dict', 'config', 'success_rate', 'success_timesteps_share', 'iteration', 'training_cum_time']
+n tensors: 178 | first: ['normalizer.stats.parts_poses.max', 'normalizer.stats.parts_poses.min', 'normalizer.stats.robot_state.max', 'normalizer.stats.robot_state.min', 'normalizer.stats.action.max', 'normalizer.stats.action.min']
+normalizer: {'normalizer.stats.parts_poses.max': (21,), 'normalizer.stats.parts_poses.min': (21,), 'normalizer.stats.robot_state.max': (16,), 'normalizer.stats.robot_state.min': (16,), 'normalizer.stats.action.max': (10,), 'normalizer.stats.action.min': (10,)}
+config top keys: ['env', 'data', 'seed', 'actor', 'debug', 'wandb', 'gpu_id', 'base_bc', 'control', 'vf_coef', 'discount', 'ent_coef', 'headless', 'norm_adv', 'num_envs', 'clip_coef', 'target_kl', 'actor_name', 'batch_size', 'clip_vloss', 'eval_first', 'gae_lambda', 'base_policy', 'clip_reward', 'residual_l1', 'residual_l2', 'lr_scheduler', 'eval_interval', 'max_grad_norm', 'num_env_steps', 'update_epochs', 'minibatch_size', 'num_iterations', 'num_minibatches', 'parts_poses_dim', 'robot_state_di
+--- actor:
+name: diffusion
+loss_fn: MSELoss
+clip_sample: true
+flatten_obs: false
+obs_horizon: 1
+pred_horizon: 32
+beta_schedule: squaredcos_cap_v2
+action_horizon: 8
+projection_dim: 128
+diffusion_model:
+  name: transformer
+  n_emb: 256
+  n_head: 4
+  n_layer: 8
+  n_groups: 8
+  down_dims:
+  - 256
+  - 512
+  - 1024
+  p_drop_emb: 0
+  causal_attn: true
+  flatten_obs: false
+  kernel_size: 5
+  obs_as_cond: true
+  p_drop_attn: 0.3
+  time_as_cond: true
+  n_cond_layers: 0
+  diffusion_step_embed_dim: 256
+inference_steps: 16
+prediction_type: epsilon
+residual_policy:
+  _target_: src.models.residual.ResidualPolicy
+  learn_std: false
+  init_logstd: -1
+  action_scale: 0.1
+  pretrained_wts: null
+  action_head_std: 0
+  actor_activation: ReLU
+  actor_num_layers: 2
+  actor_hidden_size: 256
+  critic_activation: ReLU
+  critic_num_layers: 2
+  critic_hidden_size: 256
+  critic_last_layer_std: 0.25
+  critic_last_layer_bias_const: 0.25
+confusion_loss_beta: 0
+num_diffusion_iters: 100
+predict_past_actions: false
+confusion_loss_anchored: false
+rescale_loss_for_domain: false
+include_proprioceptive_ori: true
+include_proprioceptive_pos: true
+weight_confusion_loss_by_action: false
+
+--- control:
+controller: diffik
+act_rot_repr: rot_6d
+control_mode: pos
+
+--- data:
+suffix: null
+furniture: factory_peg_hole
+pad_after: true
+randomness:
+- low
+test_split: 0.05
+data_subset: null
+demo_source: teleop
+environment: sim
+obs_horizon: 1
+demo_outcome: success
+pred_horizon: 32
+augment_image: true
+normalization: min_max
+action_horizon: 8
+load_into_memory: true
+dataloader_workers: 16
+include_future_obs: false
+data_paths_override: null
+minority_class_power: false
+predict_past_actions: false
+parts_poses_in_robot_frame: false
+
+--- base_policy:
+data:
+  suffix: null
+  furniture: factory_peg_hole
+  pad_after: true
+  randomness:
+  - low
+  test_split: 0.05
+  data_subset: null
+  demo_source: teleop
+  environment: sim
+  obs_horizon: 1
+  demo_outcome: success
+  pred_horizon: 32
+  augment_image: true
+  normalization: min_max
+  action_horizon: 8
+  load_into_memory: true
+  dataloader_workers: 16
+  include_future_obs: false
+  data_paths_override: null
+  minority_class_power: false
+  predict_past_actions: false
+  parts_poses_in_robot_frame: false
+actor:
+  name: diffusion
+  loss_fn: MSELoss
+  clip_sample: true
+  flatten_obs: false
+  obs_horizon: 1
+  pred_horizon: 32
+  beta_schedule: squaredcos_cap_v2
+  action_horizon: 8
+  projection_dim: 128
+  diffusion_model:
+    name: transformer
+    n_emb: 256
+    n_head: 4
+    n_layer: 8
+    p_drop_emb: 0
+    causal_attn: true
+    flatten_obs: false
+    obs_as_cond: true
+    p_drop_attn: 0.3
+    time_as_cond: true
+    n_cond_layers: 0
+  inference_steps: 16
+  prediction_type: epsilon
+  confusion_loss_beta: 0
+  num_diffusion_iters: 100
+  predict_past_actions: false
+  confusion_loss_anchored: false
+  rescale_loss_for_domain: false
+  include_proprioceptive_ori: true
+  include_proprioceptive_pos: true
+  weight_confusion_loss_by_action: false
+wandb:
+  mode: online
+  name: trans-sm-1
+  notes: null
+  entity: robust-assembly
+  project: fph-state-dr-low-1
+  watch_model: false
+  continue_run_id: null
+  osh_sync_interval: 25
+dryrun: false
+control:
+  controller: diffik
+  act_rot_repr: rot_6d
+  control_mo
+--- robot_state_dim:
+16
+--- parts_poses_dim:
+21
+--- observation_type:
+state
+--- discount:
+0.999
+
+==== zarr /workspace/pil/data/processed/diffik/sim/factory_peg_hole/teleop/low/success.zarr
+/
+ ├── action
+ │   ├── delta (8396, 10) float32
+ │   └── pos (8396, 10) float32
+ ├── augment_states (8396,) float32
+ ├── color_image1 (8396, 240, 320, 3) uint8
+ ├── color_image2 (8396, 240, 320, 3) uint8
+ ├── critical_state_id (52,) int32
+ ├── episode_ends (52,) uint32
+ ├── failure_idx (52,) int32
+ ├── furniture (52,) object
+ ├── parts_poses (8396, 21) float32
+ ├── pickle_file (52,) object
+ ├── reward (8396,) float32
+ ├── robot_state (8396, 16) float32
+ ├── skill (8396,) float32
+ └── success (52,) uint8
+episodes: 52 frames: 8396 lengths: [146  70 138 144 175 176 154 170 161 163]
+robot_state (8396, 16) float32 first: [ 5.6555e-01  6.1412e-02  1.6207e-01  5.9607e-01  8.0286e-01  1.0852e-02  8.0286e-01 -5.9579e-01 -2.1116e-02 -2.6551e-02  7.9817e-04  1.3718e-03 -2.6957e-03  1.6551e-01 -2.8941e-01  7.0000e-02]
+parts_poses (8396, 21) float32 first: [ 0.1749  0.0985  0.      0.7064  0.7078  0.      0.     -0.175   0.0988  0.     -0.6941 -0.7199  0.      0.      0.0074  0.3892 -0.015  -1.      0.      0.      0.    ]
+action/pos (8396, 10) float32 first: [ 0.5571  0.0614  0.1621  0.6305  0.776  -0.0177  0.7757 -0.6307 -0.0206 -1.    ]
+action/delta (8396, 10) float32 first: [-0.0084  0.      0.      0.9989 -0.0438 -0.0166  0.0434  0.9988 -0.0232 -1.    ]
+success (52,) uint8 first: 1
+task missing
+furniture (52,) object first: 'factory_peg_hole'
+attrs: {'calculated_pos_action_from_delta': True, 'chunksize': 1000, 'controller': 'diffik', 'demo_outcome': 'success', 'demo_source': 'teleop', 'domain': 'sim', 'furniture': 'factory_peg_hole', 'mean_episode_length': 161, 'n_episodes': 52, 'n_timesteps': 8396, 'noop_threshold': 0.0, 'random_seed': 0, 'randomize_order': False, 'randomness': 'low', 'rotation_mode': 'rot_6d', 'suffix': None, 'time_created': '2024-08-07T16:35:09.892326-04:00', 'time_finished': '2024-08-07T16:35:12.344743-04:00'}
+FETCH_DONE
