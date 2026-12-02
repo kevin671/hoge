@@ -24,6 +24,7 @@ def main():
     ap.add_argument("--rounds", type=int, default=1)
     ap.add_argument("--max-steps", type=int, default=C.MAX_STEPS)
     ap.add_argument("--save-traj", action="store_true")
+    ap.add_argument("--action-horizon", type=int, nargs="*", default=[None], help="execute only this many steps of each predicted chunk before replanning")
     ap.add_argument("--verbose", action="store_true")
     a = ap.parse_args()
     assert len(a.ckpt) == len(a.tag)
@@ -34,8 +35,11 @@ def main():
     env = C.make_env(a.n_envs, a.clearance, a.randomness, verbose=a.verbose)
     C.log(f"env created in {time.time()-t0:.0f}s; device {env.device}; num_envs {env.num_envs}")
     out_all = {}
-    for path, tag in zip(a.ckpt, a.tag):
+    for path, tag0, ah in [(p, t, h) for p, t in zip(a.ckpt, a.tag) for h in a.action_horizon]:
         actor, cfg = C.load_actor(path)
+        tag = tag0 if ah is None else f"{tag0}_ah{ah}"
+        if ah is not None:
+            actor.action_horizon = ah
         C.log(f"[{tag}] loaded {path}: {type(actor).__name__}, obs_h={actor.obs_horizon} pred_h={actor.pred_horizon} act_h={actor.action_horizon}")
         rs = []
         for r in range(a.rounds):

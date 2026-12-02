@@ -33,6 +33,16 @@ def urdf_rel(name):
     return f"furniture/scans/urdf/{stem}.urdf"
 
 
+def _write(path, text):
+    """Write only if needed, and atomically: several runs may start at the same time."""
+    import os
+    if path.exists() and path.read_text() == text:
+        return
+    tmp = path.with_name(path.name + f".tmp{os.getpid()}")
+    tmp.write_text(text)
+    os.replace(tmp, path)
+
+
 def make(asset_root):
     """Write the variant meshes and URDFs next to the originals. Idempotent."""
     root = Path(asset_root)
@@ -55,8 +65,8 @@ def make(asset_root):
                 out.append(line)  # normals of an axis-aligned box are unaffected by axis scaling
         stem = f"{BASE}_{name}"
         obj = f"{stem}_subdiv_3x.obj"
-        (mesh_dir / obj).write_text("\n".join(out) + "\n")
-        (urdf_dir / f"{stem}.urdf").write_text(
+        _write(mesh_dir / obj, "\n".join(out) + "\n")
+        _write(urdf_dir / f"{stem}.urdf", 
             f"""<?xml version="1.0"?>
 <robot name="{stem}">
     <link name="{stem}">
