@@ -4,13 +4,6 @@
 [18:40:38] [orig_wbc10_n1000] step 7000/40000 loss 0.0898 (309s per 1k steps)
 [18:37:30] [orig_dagger_n1000] step 6000/40000 loss 0.0799 (329s per 1k steps)
 [18:40:45] [orig_dagger_n1000] step 7000/40000 loss 0.0742 (310s per 1k steps)
----- 18:43:46
-[18:37:37] [orig_bc_n1000] step 6000/40000 loss 0.0800 (330s per 1k steps)
-[18:40:52] [orig_bc_n1000] step 7000/40000 loss 0.0743 (311s per 1k steps)
-[18:37:24] [orig_wbc10_n1000] step 6000/40000 loss 0.0931 (328s per 1k steps)
-[18:40:38] [orig_wbc10_n1000] step 7000/40000 loss 0.0898 (309s per 1k steps)
-[18:37:30] [orig_dagger_n1000] step 6000/40000 loss 0.0799 (329s per 1k steps)
-[18:40:45] [orig_dagger_n1000] step 7000/40000 loss 0.0742 (310s per 1k steps)
 ---- 18:45:46
 [18:40:52] [orig_bc_n1000] step 7000/40000 loss 0.0743 (311s per 1k steps)
 [18:44:07] [orig_bc_n1000] step 8000/40000 loss 0.0688 (296s per 1k steps)
@@ -296,5 +289,12 @@
 [19:58:48] [orig_bc_n1000] step 25000/40000 loss 0.0480 (274s per 1k steps)
 [19:55:26] [orig_wbc10_n1000] step 24000/40000 loss 0.0606 (277s per 1k steps)
 [19:58:19] [orig_wbc10_n1000] step 25000/40000 loss 0.0606 (273s per 1k steps)
+[19:59:37] [orig_dagger_n1000] step 21000/40000 loss 0.0511 (329s per 1k steps)
+[20:01:45] [orig_dagger_n1000] step 22000/40000 loss 0.0501 (319s per 1k steps)
+---- 20:07:48
+[19:58:48] [orig_bc_n1000] step 25000/40000 loss 0.0480 (274s per 1k steps)
+[20:06:49] [orig_bc_n1000] step 25000 (train) n_ep 1000: success 0.502 | demo err 11.34 (crit 13.045516014099121) | on-policy err 32.17 (crit 22.581192016601562) | gate lat p90 5.7519565891563165
+[19:58:19] [orig_wbc10_n1000] step 25000/40000 loss 0.0606 (273s per 1k steps)
+[20:06:22] [orig_wbc10_n1000] step 25000 (train) n_ep 1000: success 0.082 | demo err 13.75 (crit 13.122660636901855) | on-policy err 61.25 (crit 25.42253303527832) | gate lat p90 12.657287687733412
 [19:59:37] [orig_dagger_n1000] step 21000/40000 loss 0.0511 (329s per 1k steps)
 [20:01:45] [orig_dagger_n1000] step 22000/40000 loss 0.0501 (319s per 1k steps)
