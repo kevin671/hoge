@@ -111,3 +111,17 @@
 [18:27:02] [orig_wbc10_n1000] step 5000/40000 loss 0.0953 (269s per 1k steps)
 [18:23:42] [orig_dagger_n1000] step 4000/40000 loss 0.0889 (286s per 1k steps)
 [18:26:56] [orig_dagger_n1000] step 5000/40000 loss 0.0838 (268s per 1k steps)
+---- 18:35:46
+[18:26:51] [orig_bc_n1000] step 5000/40000 loss 0.0839 (267s per 1k steps)
+[18:34:23] [orig_bc_n1000] step 5000 (train) n_ep 1000: success 0.041 | demo err 19.21 (crit 19.542274475097656) | on-policy err 69.89 (crit 26.028804779052734) | gate lat p90 13.798387936486352
+[18:27:02] [orig_wbc10_n1000] step 5000/40000 loss 0.0953 (269s per 1k steps)
+[18:34:10] [orig_wbc10_n1000] step 5000 (train) n_ep 1000: success 0.000 | demo err 27.36 (crit 16.95948600769043) | on-policy err 68.80 (crit 57.45254898071289) | gate lat p90 15.99056191474924
+[18:26:56] [orig_dagger_n1000] step 5000/40000 loss 0.0838 (268s per 1k steps)
+[18:34:17] [orig_dagger_n1000] step 5000 (train) n_ep 500: success 0.041 | demo err 19.33 (crit 19.195764541625977) | on-policy err 69.69 (crit 28.162561416625977) | gate lat p90 14.190740769438344
+---- 18:37:46
+[18:34:23] [orig_bc_n1000] step 5000 (train) n_ep 1000: success 0.041 | demo err 19.21 (crit 19.542274475097656) | on-policy err 69.89 (crit 26.028804779052734) | gate lat p90 13.798387936486352
+[18:37:37] [orig_bc_n1000] step 6000/40000 loss 0.0800 (330s per 1k steps)
+[18:34:10] [orig_wbc10_n1000] step 5000 (train) n_ep 1000: success 0.000 | demo err 27.36 (crit 16.95948600769043) | on-policy err 68.80 (crit 57.45254898071289) | gate lat p90 15.99056191474924
+[18:37:24] [orig_wbc10_n1000] step 6000/40000 loss 0.0931 (328s per 1k steps)
+[18:34:17] [orig_dagger_n1000] step 5000 (train) n_ep 500: success 0.041 | demo err 19.33 (crit 19.195764541625977) | on-policy err 69.69 (crit 28.162561416625977) | gate lat p90 14.190740769438344
+[18:37:30] [orig_dagger_n1000] step 6000/40000 loss 0.0799 (329s per 1k steps)
