@@ -6,3 +6,10 @@
 [18:01:47] teacher demos round 2: success 0.994
 [18:03:41] teacher demos round 3: success 1.000
 [18:03:43] demo cache ready: 2000 episodes
+---- 18:05:45
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
