@@ -8,3 +8,7 @@
 [22:13:46] teacher on c0500: success 1.000; gate {'n': 512, 'dx_mm_std': 0.7710232322708126, 'dy_mm_std': 0.9102296778469868, 'dx_mm_mean': -0.2295736387448095, 'dy_mm_mean': -0.32761177949559483, 'lat_mm_p50': 0.8308507412043932, 'lat_mm_p90': 1.984235171967748, 'lat_mm_p99': 3.1175719657358525, 'absdx_mm_p90': 1.30182806015511
 AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
 [22:13:46] teacher on c0500: success 1.000; gate {'n': 512, 'dx_mm_std': 0.72487825865413, 'dy_mm_std': 0.9528693537007037, 'dx_mm_mean': -0.22945275293783765, 'dy_mm_mean': -0.3360096467742835, 'lat_mm_p50': 0.8865605433440658, 'lat_mm_p90': 1.9936185969849336, 'lat_mm_p99': 3.3088060592799993, 'absdx_mm_p90': 1.262710205931835
+---- 22:18:56
+[22:18:06] [c0500_bc_n1000] step 2000/40000 loss 0.1074 (254s per 1k steps)
+AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
+[22:18:06] [c0500_dagger_n1000] step 2000/40000 loss 0.1072 (254s per 1k steps)
