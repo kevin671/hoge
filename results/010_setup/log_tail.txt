@@ -108,3 +108,16 @@ export _CONDA_ROOT='\''/workspace/pil/miniforge3'\'''
 Python 3.8.20
 + pip install -q pip==23.3.2 setuptools==65.5.0 wheel==0.38.4
 + pip install -q torch==2.3.0 torchvision==0.18.0 --index-url https://download.pytorch.org/whl/cu121
+
+[notice] A new release of pip is available: 23.3.2 -> 25.0.1
+[notice] To update, run: pip install --upgrade pip
++ '[' '!' -d /workspace/pil/isaacgym ']'
++ wget -q https://iai-robust-rearrangement.s3.us-east-2.amazonaws.com/packages/IsaacGym_Preview_4_Package.tar.gz -O ig.tgz
++ tar -xzf ig.tgz
++ rm -f ig.tgz
++ pip install -q -e /workspace/pil/isaacgym/python
+
+[notice] A new release of pip is available: 23.3.2 -> 25.0.1
+[notice] To update, run: pip install --upgrade pip
++ '[' -d /workspace/pil/rr ']'
++ git clone -q https://github.com/ankile/robust-rearrangement.git /workspace/pil/rr
