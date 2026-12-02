@@ -1,0 +1,50 @@
+Importing module 'gym_38' (/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libembree.so.2' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libplug.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libgf.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libsdf.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libnvf.plugin.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libvt.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libusdShade.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libphysicsSchema.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libndr.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libomni_usd_plugin.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libusdGeom.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libjs.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libwork.so' {d_type = 0x00000000}
+Setting GYM_USD_PLUG_INFO_PATH to /workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 2.3.0+cu121
+Device count 1
+/workspace/pil/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /root/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+[17:12:27] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
+/workspace/pil/env/lib/python3.8/site-packages/diffusers/utils/outputs.py:63: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  torch.utils._pytree._register_pytree_node(
+Total parameters: 0.16M
+actor_mean: 0.08M parameters
+critic: 0.08M parameters
+Total parameters: 9.14M
+normalizer: 0.00M parameters
+loss_fn: 0.00M parameters
+model: 8.98M parameters
+residual_policy: 0.16M parameters
+Total parameters: 8.98M
+normalizer: 0.00M parameters
+loss_fn: 0.00M parameters
+model: 8.98M parameters
+[17:12:49] student DiffusionPolicy: 9.0M params, obs_h=1 pred_h=32 act_h=8
+[17:14:24] teacher demos round 0: success 0.992
+[17:14:24] data: 200 episodes, 17836 steps, 16436 windows, critical fraction 0.399
+[17:15:55] teacher on orig: success 1.000; gate {'n': 256, 'dx_mm_std': 0.9368077075412214, 'dy_mm_std': 0.9922295417199601, 'dx_mm_mean': -0.2840964033261385, 'dy_mm_mean': 0.35064384612277805, 'lat_mm_p50': 1.1296293561651118, 'lat_mm_p90': 2.2979169926910403, 'lat_mm_p99': 3.6745239348767873, 'absdx_mm_p90': 1.650402716021615, 'absdy_mm_p90': 1.6948515808398366, 'yaw_deg_std': 8.640962542403164, 'absyaw_deg_p90': 14.758803753868916, 'tilt_deg_p50': 4.183103548861485, 'tilt_deg_p90': 5.5963702
+[17:17:28] [smoke] step 300 (train) n_ep 200: success 0.000 | demo err 129.39 (crit 156.3315887451172) | on-policy err 103.08 (crit None) | gate lat p90 None
+[17:18:55] [smoke] step 600 (train) n_ep 200: success 0.000 | demo err 76.87 (crit 97.51085662841797) | on-policy err 59.18 (crit None) | gate lat p90 None
+[17:20:01] [smoke] step 600 (offline_end) n_ep 200: success 0.000 | demo err 76.87 (crit 97.51085662841797) | on-policy err 59.16 (crit 83.42417907714844) | gate lat p90 None
+[17:21:15] [smoke] round 1: mixture (beta=0.5) success 0.000; adding 64 episodes
+[17:22:37] [smoke] step 800 (dagger_round_1) n_ep 264: success 0.000 | demo err 68.51 (crit 84.58401489257812) | on-policy err 53.00 (crit None) | gate lat p90 None
+[17:22:37] RUN_DONE
+python exit code: 0

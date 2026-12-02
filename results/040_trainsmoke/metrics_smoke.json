@@ -86,6 +86,25 @@
    "demo_err_mm": 76.869384765625,
    "demo_err_mm_crit": 97.51085662841797,
    "demo_err_mm_noncrit": 62.94525146484375
+  },
+  {
+   "step": 800,
+   "phase": "dagger_round_1",
+   "n_episodes": 264,
+   "minutes": 8.148137327035268,
+   "train_loss": 0.14762492209672928,
+   "success_rate": 0.0,
+   "reached_gate": 0.0,
+   "gate": {
+    "n": 0
+   },
+   "onpol_err_mm": 52.99506759643555,
+   "onpol_err_mm_crit": null,
+   "onpol_err_mm_noncrit": 52.99506759643555,
+   "crit_step_frac": 0.0,
+   "demo_err_mm": 68.50686645507812,
+   "demo_err_mm_crit": 84.58401489257812,
+   "demo_err_mm_noncrit": 57.661678314208984
   }
  ],
  "teacher": {
@@ -107,5 +126,6 @@
    "tilt_deg_p90": 5.5963702199461745,
    "t_gate_p50": 55.0
   }
- }
+ },
+ "done": true
 }
