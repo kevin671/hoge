@@ -1,0 +1,154 @@
+BC=/workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt
+RL=/workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+PyTorch version 2.3.0+cu121
+Device count 1
+/workspace/pil/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /root/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+[17:03:42] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
+Making DiffIK controller with pos_scalar: 1.0, rot_scalar: 1.0
+Stiffness: 1000.0, Damping: 200.0
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Warning! FactoryPegHole furniture class, no file names matching pattern /workspace/pil/rr/furniture-bench/furniture_bench/assets_no_tags/furniture/scans/json/factory_peg_hole/assembly.json for obtaining assembly rewards
+Observation keys: ['robot_state/ee_pos', 'robot_state/ee_quat', 'robot_state/ee_pos_vel', 'robot_state/ee_ori_vel', 'robot_state/gripper_width', 'robot_state/joint_positions', 'robot_state/joint_velocities', 'robot_state/joint_torques', 'robot_state/gripper_finger_1_pos', 'robot_state/gripper_finger_2_pos', 'parts_poses']
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[Error] [carb.gym.plugin] Failed to get nvf plugin in createNvfGraphics. Please make sure Vulkan is correctly installed.
+memory.used [MiB], memory.total [MiB]
+0 MiB, 46068 MiB
