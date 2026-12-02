@@ -4,13 +4,6 @@
 [18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
 [18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
 [18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
----- 18:07:45
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
-[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
-[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
 ---- 18:09:45
 [18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
 [18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
@@ -298,3 +291,10 @@
 [19:27:31] [orig_wbc10_n1000] step 17000/40000 loss 0.0658 (293s per 1k steps)
 [19:24:41] [orig_dagger_n1000] step 16000/40000 loss 0.0529 (300s per 1k steps)
 [19:27:55] [orig_dagger_n1000] step 17000/40000 loss 0.0517 (294s per 1k steps)
+---- 19:31:47
+[19:28:08] [orig_bc_n1000] step 17000/40000 loss 0.0521 (295s per 1k steps)
+[19:31:22] [orig_bc_n1000] step 18000/40000 loss 0.0513 (289s per 1k steps)
+[19:27:31] [orig_wbc10_n1000] step 17000/40000 loss 0.0658 (293s per 1k steps)
+[19:30:46] [orig_wbc10_n1000] step 18000/40000 loss 0.0643 (287s per 1k steps)
+[19:27:55] [orig_dagger_n1000] step 17000/40000 loss 0.0517 (294s per 1k steps)
+[19:31:10] [orig_dagger_n1000] step 18000/40000 loss 0.0510 (289s per 1k steps)
