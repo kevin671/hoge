@@ -1,0 +1,9 @@
+[17:24:08] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
+[17:24:13] env created in 13s; device cuda:0; num_envs 1024
+[17:24:30] [teacher] loaded /workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt: ResidualDiffusionPolicy, obs_h=1 pred_h=32 act_h=8
+[17:26:44] [teacher] round 0: success 0.992  (1532 env-steps/s, 134s)
+[17:26:44] [teacher] orig: success 0.992; gate(all) {'n': 1024, 'dx_mm_std': 0.8520854697071562, 'dy_mm_std': 0.9915944919382436, 'dx_mm_mean': -0.23449349092765978, 'dy_mm_mean': 0.2401711785096029, 'lat_mm_p50': 0.968384170248492, 'lat_mm_p90': 2.1371565679789986, 'lat_mm_p99': 3.314963040911694, 'absdx_mm_p90': 1.4289944272517372, 'absdy_mm_p90': 1.6681994602714452, 'yaw_deg_std': 8.288222893002262, 'absyaw_deg_p90': 14.2404058840267, 'tilt_deg_p50': 4.13309219713438, 'tilt_deg_p90': 5.748246
+[17:26:47] [bc50] loaded /workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=8
+[17:28:49] [bc50] round 0: success 0.026  (1670 env-steps/s, 123s)
+[17:28:49] [bc50] orig: success 0.026; gate(all) {'n': 413, 'dx_mm_std': 4.885794580422325, 'dy_mm_std': 6.231611676633792, 'dx_mm_mean': 4.268069530077802, 'dy_mm_mean': -1.124895325501099, 'lat_mm_p50': 8.4072139346221, 'lat_mm_p90': 12.905820841643264, 'lat_mm_p99': 16.00313604357511, 'absdx_mm_p90': 10.866471371155601, 'absdy_mm_p90': 10.159995357152628, 'yaw_deg_std': 32.72112376822154, 'absyaw_deg_p90': 64.03084651412078, 'tilt_deg_p50': 3.764680238387563, 'tilt_deg_p90': 8.441147292532502
+[17:28:51] EVAL_DONE
