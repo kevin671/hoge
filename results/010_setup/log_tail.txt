@@ -1,0 +1,40 @@
++ export WORK=/workspace/pil
++ WORK=/workspace/pil
++ mkdir -p /workspace/pil
++ cd /workspace/pil
++ S3=https://iai-robust-rearrangement.s3.us-east-2.amazonaws.com
++ '[' '!' -x /workspace/pil/miniforge3/bin/conda ']'
++ wget -q https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh -O mf.sh
++ bash mf.sh -b -u -p /workspace/pil/miniforge3
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
++ rm -f mf.sh
++ source /workspace/pil/miniforge3/etc/profile.d/conda.sh
+++ export CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ export _CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ _CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/workspace/pil/miniforge3/bin/python
+++ CONDA_PYTHON_EXE=/workspace/pil/miniforge3/bin/python
+++ export _CONDA_ROOT=/workspace/pil/miniforge3
+++ _CONDA_ROOT=/workspace/pil/miniforge3
+++ '[' -z '' ']'
+++ export CONDA_SHLVL=0
+++ CONDA_SHLVL=0
+++ '[' -n '' ']'
+++++ dirname /workspace/pil/miniforge3/bin/conda
++++ dirname /workspace/pil/miniforge3/bin
+++ PATH=/workspace/pil/miniforge3/condabin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' -z '' ']'
+++ PS1=
++ '[' -d /workspace/pil/env ']'
++ conda create -y -q -p /workspace/pil/env python=3.8
++ local cmd=create
++ case "$cmd" in
++ __conda_exe create -y -q -p /workspace/pil/env python=3.8
++ '[' -n '' ']'
++ /workspace/pil/miniforge3/bin/conda create -y -q -p /workspace/pil/env python=3.8
