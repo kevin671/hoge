@@ -13,3 +13,17 @@
 [18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
 [18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
 [18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
+---- 18:07:45
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
+---- 18:09:45
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 1000 episodes, 89173 steps, 82173 windows, critical fraction 0.395
+[18:04:37] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[18:04:37] data: 500 episodes, 44689 steps, 41189 windows, critical fraction 0.391
