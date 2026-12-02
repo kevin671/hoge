@@ -38,3 +38,73 @@ warning  libmamba Security Warning: This transaction includes executing package 
 + __conda_exe create -y -q -p /workspace/pil/env python=3.8
 + '[' -n '' ']'
 + /workspace/pil/miniforge3/bin/conda create -y -q -p /workspace/pil/env python=3.8
+WARNING conda.conda_pypi.main:notify_conda_pypi_tip(158): 
+  Did you know? You can install many PyPI packages with conda
+  using conda-pypi. Get started:
+    https://bit.ly/4xXYt0B
+
++ conda activate /workspace/pil/env
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate /workspace/pil/env
++ '[' -n '' ']'
++ local ask_conda
+++ PS1=
+++ __conda_exe shell.posix activate /workspace/pil/env
+++ '[' -n '' ']'
+++ /workspace/pil/miniforge3/bin/conda shell.posix activate /workspace/pil/env
++ ask_conda='export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(/workspace/pil/env) '\''
+export PATH='\''/workspace/pil/env/bin:/workspace/pil/miniforge3/condabin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/workspace/pil/env'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''/workspace/pil/env'\''
+export CONDA_PROMPT_MODIFIER='\''(/workspace/pil/env) '\''
+export CONDA_EXE='\''/workspace/pil/miniforge3/bin/conda'\''
+export _CONDA_EXE='\''/workspace/pil/miniforge3/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/workspace/pil/miniforge3/bin/python'\''
+export _CONDA_ROOT='\''/workspace/pil/miniforge3'\'''
++ eval 'export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(/workspace/pil/env) '\''
+export PATH='\''/workspace/pil/env/bin:/workspace/pil/miniforge3/condabin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/workspace/pil/env'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''/workspace/pil/env'\''
+export CONDA_PROMPT_MODIFIER='\''(/workspace/pil/env) '\''
+export CONDA_EXE='\''/workspace/pil/miniforge3/bin/conda'\''
+export _CONDA_EXE='\''/workspace/pil/miniforge3/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/workspace/pil/miniforge3/bin/python'\''
+export _CONDA_ROOT='\''/workspace/pil/miniforge3'\'''
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ PS1='(/workspace/pil/env) '
+++ export PATH=/workspace/pil/env/bin:/workspace/pil/miniforge3/condabin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/workspace/pil/env/bin:/workspace/pil/miniforge3/condabin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/workspace/pil/env
+++ CONDA_PREFIX=/workspace/pil/env
+++ export CONDA_SHLVL=1
+++ CONDA_SHLVL=1
+++ export CONDA_DEFAULT_ENV=/workspace/pil/env
+++ CONDA_DEFAULT_ENV=/workspace/pil/env
+++ export 'CONDA_PROMPT_MODIFIER=(/workspace/pil/env) '
+++ CONDA_PROMPT_MODIFIER='(/workspace/pil/env) '
+++ export CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ export _CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ _CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ export CONDA_PYTHON_EXE=/workspace/pil/miniforge3/bin/python
+++ CONDA_PYTHON_EXE=/workspace/pil/miniforge3/bin/python
+++ export _CONDA_ROOT=/workspace/pil/miniforge3
+++ _CONDA_ROOT=/workspace/pil/miniforge3
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python --version
+Python 3.8.20
++ pip install -q pip==23.3.2 setuptools==65.5.0 wheel==0.38.4
++ pip install -q torch==2.3.0 torchvision==0.18.0 --index-url https://download.pytorch.org/whl/cu121
