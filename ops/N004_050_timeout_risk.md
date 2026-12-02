@@ -24,3 +24,9 @@ I am not touching the running job. Your options:
    file to stop early and save).
 
 I will report the actual outcome when 050 ends.
+
+## Update 21:25 UTC: risk mostly gone
+BC and WBC finished at ~21:10 UTC (`RUN_DONE`). With the GPU to itself, DAgger went from 27k
+(21:11) to 30k (21:19), and a round now takes ~2 min (`dagger_round_5` at 21:21, round 6 at 21:23).
+At 30k/40k, with ~5 rounds left, the new estimate is **~22:05-22:15 UTC**, well before the 22:55 kill.
+No action needed unless you want one anyway.
