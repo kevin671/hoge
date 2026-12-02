@@ -145,3 +145,50 @@ cf80d12d4acae9e4751a49407a96f85f07b342e3
 [notice] To update, run: pip install --upgrade pip
 + pip install -q torch==2.3.0 torchvision==0.18.0 numpy==1.24.4 --index-url https://download.pytorch.org/whl/cu121 --extra-index-url https://pypi.org/simple
 + tail -2
+[notice] A new release of pip is available: 23.3.2 -> 25.0.1
+[notice] To update, run: pip install --upgrade pip
++ set +x
+== import checks (each line: OK or the error)
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libjs.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libwork.so' {d_type = 0x00000000}
+Setting GYM_USD_PLUG_INFO_PATH to /workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+OK   import isaacgym
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libwork.so' {d_type = 0x00000000}
+Setting GYM_USD_PLUG_INFO_PATH to /workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+2.3.0+cu121 True NVIDIA A40
+OK   import isaacgym, torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+OK   import isaacgym, furniture_bench
+  File "/workspace/pil/rr/furniture-bench/furniture_bench/furniture/__init__.py", line 1, in <module>
+    from furniture_bench.furniture.cabinet import Cabinet
+ModuleNotFoundError: No module named 'pyrealsense2'
+FAIL import isaacgym; from furniture_bench.envs.furniture_rl_sim_env import FurnitureRLSimEnv
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+OK   import isaacgym; from src.behavior import get_actor
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/pil/env/lib/python3.8/site-packages/diffusers/utils/outputs.py:63: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  torch.utils._pytree._register_pytree_node(
+OK   import isaacgym; from src.behavior.residual_diffusion import ResidualDiffusionPolicy
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+OK   import isaacgym; from src.gym import get_rl_env
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+OK   import isaacgym; from src.dataset.normalizer import LinearNormalizer
+diffusers                0.26.3
+gym                      0.22.0
+gymnasium                0.28.1
+isaacgym                 1.0rc4       /workspace/pil/isaacgym/python
+numpy                    1.24.4
+tensordict               0.4.0
+torch                    2.3.0+cu121
+wandb                    0.16.3
+zarr                     2.16.1
+mfs#eu-se-1.runpod.net:9421  700T  531T  170T  76% /workspace
+SETUP_DONE
