@@ -1,0 +1,7 @@
+[21:57:11] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
+/workspace/pil/env/lib/python3.8/site-packages/diffusers/utils/outputs.py:63: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  torch.utils._pytree._register_pytree_node(
+Total parameters: 0.16M
+--
+[21:59:33] {'success': 0.998046875, 'clearance': 'orig', 'pos_diff_mm_mean_all': 2.497281551361084, 'pos_diff_mm_p50_all': 0.928881824016571, 'pos_diff_mm_p90_all': 7.76854190826416, 'pos_diff_mm_mean_crit': 0.3819010853767395, 'pos_diff_mm_p50_crit': 0.3330652713775635, 'pos_diff_mm_p90_crit': 0.678415596485138, 'pos_diff_mm_mean_noncrit': 2.769322395324707, 'pos_diff_mm_p50_noncrit': 1.0878376960754395, 'pos_diff_mm_p90_noncrit': 8.569432830810548, 'pos_diff_mm_by_chunk_phase': [3.016459465026
+[21:59:33] NOISE_DONE
