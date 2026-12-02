@@ -1,0 +1,74 @@
+Importing module 'gym_38' (/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libplug.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libgf.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libsdf.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libnvf.plugin.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libvt.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libusdShade.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libphysicsSchema.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libndr.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libomni_usd_plugin.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libusdGeom.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libjs.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libwork.so' {d_type = 0x00000000}
+Setting GYM_USD_PLUG_INFO_PATH to /workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 2.3.0+cu121
+Device count 1
+/workspace/pil/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /root/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Creating extension directory /root/.cache/torch_extensions/py38_cu121/gymtorch...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+[1/2] c++ -MMD -MF gymtorch.o.d -DTORCH_EXTENSION_NAME=gymtorch -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -isystem /workspace/pil/env/lib/python3.8/site-packages/torch/include -isystem /workspace/pil/env/lib/python3.8/site-packages/torch/include/torch/csrc/api/include -isystem /workspace/pil/env/lib/python3.8/site-packages/torch/include/TH -isystem /workspace/pil/env/lib/python3.8/site-packages/torch/in
+[2/2] c++ gymtorch.o -shared -L/workspace/pil/env/lib/python3.8/site-packages/torch/lib -lc10 -ltorch_cpu -ltorch -ltorch_python -o gymtorch.so
+Loading extension module gymtorch...
+[17:07:23] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
+Making DiffIK controller with pos_scalar: 1.0, rot_scalar: 1.0
+Stiffness: 1000.0, Damping: 200.0
+Observation keys: ['robot_state/ee_pos', 'robot_state/ee_quat', 'robot_state/ee_pos_vel', 'robot_state/ee_ori_vel', 'robot_state/gripper_width', 'robot_state/joint_positions', 'robot_state/joint_velocities', 'robot_state/joint_torques', 'robot_state/gripper_finger_1_pos', 'robot_state/gripper_finger_2_pos', 'parts_poses']
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+Using SDF cache directory '/root/.isaacgym/sdf_V100'
+Cooking object... factory_rectangular_peg_16mm_tight_subdiv_3x at resolution 256 and spacing 0.000195 - Done
+~!~!~! Loaded/Cooked SDF triangle mesh 0 @ 0x55f8ac4380d0, resolution=256, spacing=0.000195
+  ~!~! Bounds:  (-0.008000, 0.008000) (-0.005000, 0.005000) (0.000000, 0.050000)
+  ~!~! Extents: (0.016000, 0.010000, 0.050000)
+  ~!~! Resolution: (82, 52, 256)
+Cooking object... factory_rectangular_hole_16mm_subdiv_3x at resolution 256 and spacing 0.000098 - Done
+~!~!~! Loaded/Cooked SDF triangle mesh 1 @ 0x55f8aca24960, resolution=256, spacing=0.000098
+  ~!~! Bounds:  (-0.012500, 0.012500) (-0.012500, 0.012500) (0.000000, 0.008992)
+  ~!~! Extents: (0.025000, 0.025000, 0.008992)
+  ~!~! Resolution: (256, 256, 93)
+Making DiffIK controller with pos_scalar: 1.0, rot_scalar: 1.0
+Sim steps: 12
+Max force magnitude: 0.2 Max torque magnitude: 0.007 Obstacle range: 0.02 Franka joint randomization limit: 0.08726646259971647
+Force multiplier: [0.001, 0.001]
+Torque multiplier: [0.001, 0.001]
+[17:07:33] env created in 41s; device cuda:0; num_envs 128
+/workspace/pil/env/lib/python3.8/site-packages/diffusers/utils/outputs.py:63: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  torch.utils._pytree._register_pytree_node(
+Total parameters: 0.16M
+actor_mean: 0.08M parameters
+critic: 0.08M parameters
+Total parameters: 9.14M
+normalizer: 0.00M parameters
+loss_fn: 0.00M parameters
+model: 8.98M parameters
+residual_policy: 0.16M parameters
+[17:07:48] [teacher] loaded /workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt: ResidualDiffusionPolicy, obs_h=1 pred_h=32 act_h=8
+[17:09:04] [teacher] round 0: success 0.992  (339 env-steps/s, 76s)
+[17:09:04] [teacher] orig: success 0.992; gate(all) {'n': 128, 'dx_mm_std': 0.9903901824730666, 'dy_mm_std': 0.9050898988264412, 'dx_mm_mean': -0.27517134944680266, 'dy_mm_mean': 0.27844181370647064, 'lat_mm_p50': 0.8724694456902475, 'lat_mm_p90': 2.3376839100371622, 'lat_mm_p99': 3.4430448215135967, 'absdx_mm_p90': 1.7642971730824903, 'absdy_mm_p90': 1.548243170909194, 'yaw_deg_std': 7.9461937898860215, 'absyaw_deg_p90': 12.619473326261241, 'tilt_deg_p50': 4.22482474729911, 'tilt_deg_p90': 5.86
+Total parameters: 8.98M
+normalizer: 0.00M parameters
+loss_fn: 0.00M parameters
+model: 8.98M parameters
+[17:09:04] [bc50] loaded /workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=8
+[17:10:11] [bc50] round 0: success 0.008  (385 env-steps/s, 67s)
+[17:10:11] [bc50] orig: success 0.008; gate(all) {'n': 51, 'dx_mm_std': 5.007605346323528, 'dy_mm_std': 6.506448021489105, 'dx_mm_mean': 3.65469585676587, 'dy_mm_mean': -0.8746716828352247, 'lat_mm_p50': 8.785187714935944, 'lat_mm_p90': 12.020525823257618, 'lat_mm_p99': 15.408034565191077, 'absdx_mm_p90': 9.52817413942987, 'absdy_mm_p90': 10.988431907075856, 'yaw_deg_std': 29.664253543038267, 'absyaw_deg_p90': 62.67388217366733, 'tilt_deg_p50': 3.521366222367684, 'tilt_deg_p90': 10.2953519388312
+[17:10:11] EVAL_DONE
+python exit code: 0
+0 MiB, 46068 MiB
