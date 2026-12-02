@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "tag": "orig_dagger_n1000",
+  "teacher": "/workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt",
+  "template": "/workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt",
+  "clearance": "orig",
+  "randomness": "low",
+  "n_envs": 512,
+  "method": "dagger",
+  "n_demos": 500,
+  "steps": 20000,
+  "rounds": 10,
+  "steps_per_round": 2000,
+  "per_round": 50,
+  "beta": 0.5,
+  "keep": "all",
+  "weight": 0.0,
+  "crit": "gate",
+  "batch": 256,
+  "lr": 0.0001,
+  "ema": 0.999,
+  "eval_every": 5000,
+  "seed": 0,
+  "only_demos": false,
+  "override": [],
+  "n_params": 8977418,
+  "clearance_mm": [
+   0.10899999999999972,
+   0.07900000000000007
+  ],
+  "total_steps": 40000
+ },
+ "evals": [],
+ "teacher": {
+  "success_rate": 0.990234375,
+  "gate": {
+   "n": 512,
+   "dx_mm_std": 0.9296022958399448,
+   "dy_mm_std": 0.9276412592208192,
+   "dx_mm_mean": -0.19682506622908563,
+   "dy_mm_mean": 0.27771361982782045,
+   "lat_mm_p50": 0.9724748607610969,
+   "lat_mm_p90": 2.163190806760361,
+   "lat_mm_p99": 3.371595664521921,
+   "absdx_mm_p90": 1.5670224097745888,
+   "absdy_mm_p90": 1.595215119999374,
+   "yaw_deg_std": 8.822736555640358,
+   "absyaw_deg_p90": 14.223830757517813,
+   "tilt_deg_p50": 4.084471707681113,
+   "tilt_deg_p90": 5.694119885295927,
+   "t_gate_p50": 55.5
+  }
+ }
+}
