@@ -25,3 +25,12 @@
 [17:38:33] [bc50] round 0: success 0.037  (1723 env-steps/s, 119s)
 [17:38:33] [bc50] c0250: success 0.037; gate(all) {'n': 374, 'dx_mm_std': 4.5495056629980075, 'dy_mm_std': 6.321194091918728, 'dx_mm_mean': 4.404440176750373, 'dy_mm_mean': -0.8681781016351838, 'lat_mm_p50': 8.314472983501426, 'lat_mm_p90': 12.832905481251755, 'lat_mm_p99': 15.600821103466124, 'absdx_mm_p90': 9.995833614544187, 'absdy_mm_p90': 10.506766859284072, 'yaw_deg_std': 32.95636828950678, 'absyaw_deg_p90': 64.28620389465686, 'tilt_deg_p50': 3.607119628411222, 'tilt_deg_p90': 8.2194662098
 [17:38:35] EVAL_DONE
+[17:38:50] peg variant c0500: per-side clearance (mm) (0.5, 0.5); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight_c0500.urdf
+[17:38:55] env created in 12s; device cuda:0; num_envs 1024
+[17:39:09] [teacher] loaded /workspace/pil/ckpt/rppo/factory_peg_hole/low/actor_chkpt.pt: ResidualDiffusionPolicy, obs_h=1 pred_h=32 act_h=8
+[17:41:23] [teacher] round 0: success 0.998  (1531 env-steps/s, 134s)
+[17:41:23] [teacher] c0500: success 0.998; gate(all) {'n': 1024, 'dx_mm_std': 0.7508083169317669, 'dy_mm_std': 0.9409331962559084, 'dx_mm_mean': -0.27237626691957384, 'dy_mm_mean': -0.3378413373547264, 'lat_mm_p50': 0.8258064059947341, 'lat_mm_p90': 2.125998817942153, 'lat_mm_p99': 3.2048215401640694, 'absdx_mm_p90': 1.3295694834121399, 'absdy_mm_p90': 1.7886953098963294, 'yaw_deg_std': 8.14030726858468, 'absyaw_deg_p90': 13.858635930623633, 'tilt_deg_p50': 4.328785997053062, 'tilt_deg_p90': 5.8
+[17:41:25] [bc50] loaded /workspace/pil/ckpt/bc/factory_peg_hole/low/actor_chkpt.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=8
+[17:43:24] [bc50] round 0: success 0.050  (1718 env-steps/s, 119s)
+[17:43:24] [bc50] c0500: success 0.050; gate(all) {'n': 342, 'dx_mm_std': 5.0673619007569775, 'dy_mm_std': 6.632147089570739, 'dx_mm_mean': 4.351752928517376, 'dy_mm_mean': -0.35122922191979694, 'lat_mm_p50': 8.838792737198741, 'lat_mm_p90': 13.081331044145065, 'lat_mm_p99': 15.861737983269151, 'absdx_mm_p90': 10.866670655145796, 'absdy_mm_p90': 10.836575181412652, 'yaw_deg_std': 32.49464818827359, 'absyaw_deg_p90': 62.88290489705327, 'tilt_deg_p50': 3.7368498680528086, 'tilt_deg_p90': 9.1046095
+[17:43:26] EVAL_DONE
