@@ -136,3 +136,44 @@ AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
 [00:11:39] [c0500_bc_n1000] step 40000 (train) n_ep 1000: success 0.830 | demo err 10.65 (crit 12.663718223571777) | on-policy err 19.97 (crit 19.43169403076172) | gate lat p90 4.720361595871686
 AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
 [00:53:01] [c0500_dagger_n1000] step 40000/40000 loss 0.0462 (245s per 1k steps)
+---- 00:58:57
+[00:11:39] [c0500_bc_n1000] step 40000 (train) n_ep 1000: success 0.830 | demo err 10.65 (crit 12.663718223571777) | on-policy err 19.97 (crit 19.43169403076172) | gate lat p90 4.720361595871686
+AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
+[00:55:22] [c0500_dagger_n1000] step 40000 (dagger_round_10) n_ep 1000: success 0.875 | demo err 10.72 (crit 12.587435722351074) | on-policy err 16.47 (crit 16.947988510131836) | gate lat p90 4.399782009458136
+==== evaluations
+[22:29:29] [c0500_bc_n1000] step 5000 (train) n_ep 1000: success 0.096 | demo err 19.16 (crit 19.10254669189453) | on-policy err 69.35 (crit 30.829660415649414) | gate lat p90 13.469784571100176
+[22:45:10] [c0500_bc_n1000] step 10000 (train) n_ep 1000: success 0.244 | demo err 14.12 (crit 15.250125885009766) | on-policy err 59.52 (crit 31.980144500732422) | gate lat p90 11.708632832263971
+[23:00:49] [c0500_bc_n1000] step 15000 (train) n_ep 1000: success 0.539 | demo err 12.05 (crit 13.707995414733887) | on-policy err 40.56 (crit 25.846675872802734) | gate lat p90 7.7735841574911175
+[23:16:26] [c0500_bc_n1000] step 20000 (train) n_ep 1000: success 0.672 | demo err 11.45 (crit 13.262889862060547) | on-policy err 28.90 (crit 22.610431671142578) | gate lat p90 6.141692626901767
+[23:30:21] [c0500_bc_n1000] step 25000 (train) n_ep 1000: success 0.768 | demo err 11.00 (crit 12.85350227355957) | on-policy err 25.72 (crit 19.265155792236328) | gate lat p90 4.944799624409081
+[23:44:16] [c0500_bc_n1000] step 30000 (train) n_ep 1000: success 0.799 | demo err 10.82 (crit 12.790739059448242) | on-policy err 24.20 (crit 18.8393611907959) | gate lat p90 4.959853892088616
+[23:58:10] [c0500_bc_n1000] step 35000 (train) n_ep 1000: success 0.830 | demo err 10.64 (crit 12.6583251953125) | on-policy err 21.84 (crit 16.344894409179688) | gate lat p90 5.033205313801122
+[00:11:39] [c0500_bc_n1000] step 40000 (train) n_ep 1000: success 0.830 | demo err 10.65 (crit 12.663718223571777) | on-policy err 19.97 (crit 19.43169403076172) | gate lat p90 4.720361595871686
+Traceback (most recent call last):
+RuntimeError: Failed to acquire interface: carb::gym::Gym (pluginName: nullptr)
+Traceback (most recent call last):
+AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
+[22:29:29] [c0500_dagger_n1000] step 5000 (train) n_ep 500: success 0.113 | demo err 19.21 (crit 19.080291748046875) | on-policy err 71.37 (crit 34.42934799194336) | gate lat p90 13.142353252553887
+[22:45:11] [c0500_dagger_n1000] step 10000 (train) n_ep 500: success 0.248 | demo err 14.30 (crit 15.252448081970215) | on-policy err 60.38 (crit 29.484899520874023) | gate lat p90 11.715949881657952
+[23:00:51] [c0500_dagger_n1000] step 15000 (train) n_ep 500: success 0.516 | demo err 12.17 (crit 13.854781150817871) | on-policy err 45.03 (crit 26.56072425842285) | gate lat p90 7.734831310838989
+[23:16:29] [c0500_dagger_n1000] step 20000 (train) n_ep 500: success 0.691 | demo err 11.41 (crit 13.105484962463379) | on-policy err 30.90 (crit 22.94704818725586) | gate lat p90 6.251681741152252
+[23:23:27] [c0500_dagger_n1000] round 1: mixture (beta=0.5) success 0.940; adding 50 episodes
+[23:32:50] [c0500_dagger_n1000] step 22000 (dagger_round_1) n_ep 550: success 0.688 | demo err 11.25 (crit 12.96731948852539) | on-policy err 28.29 (crit 22.58401107788086) | gate lat p90 5.833688450731229
+[23:39:20] [c0500_dagger_n1000] round 2: mixture (beta=0.5) success 0.920; adding 50 episodes
+[23:49:01] [c0500_dagger_n1000] step 24000 (dagger_round_2) n_ep 600: success 0.795 | demo err 11.15 (crit 12.968295097351074) | on-policy err 24.90 (crit 18.10035514831543) | gate lat p90 5.187400960457532
+[23:54:40] [c0500_dagger_n1000] round 3: mixture (beta=0.5) success 0.960; adding 50 episodes
+[00:04:49] [c0500_dagger_n1000] step 26000 (dagger_round_3) n_ep 650: success 0.814 | demo err 10.97 (crit 12.819809913635254) | on-policy err 22.05 (crit 21.083280563354492) | gate lat p90 4.971362066733742
+[00:09:54] [c0500_dagger_n1000] round 4: mixture (beta=0.5) success 0.960; adding 50 episodes
+[00:14:59] [c0500_dagger_n1000] step 28000 (dagger_round_4) n_ep 700: success 0.834 | demo err 10.91 (crit 12.744850158691406) | on-policy err 20.47 (crit 17.853212356567383) | gate lat p90 4.703899839677111
+[00:17:14] [c0500_dagger_n1000] round 5: mixture (beta=0.5) success 0.960; adding 50 episodes
+[00:21:47] [c0500_dagger_n1000] step 30000 (dagger_round_5) n_ep 750: success 0.859 | demo err 10.87 (crit 12.723163604736328) | on-policy err 18.49 (crit 16.98868179321289) | gate lat p90 4.942523390799401
+[00:23:57] [c0500_dagger_n1000] round 6: mixture (beta=0.5) success 1.000; adding 50 episodes
+[00:28:23] [c0500_dagger_n1000] step 32000 (dagger_round_6) n_ep 800: success 0.846 | demo err 10.81 (crit 12.682812690734863) | on-policy err 18.90 (crit 16.809978485107422) | gate lat p90 4.752369186802819
+[00:30:35] [c0500_dagger_n1000] round 7: mixture (beta=0.5) success 1.000; adding 50 episodes
+[00:35:10] [c0500_dagger_n1000] step 34000 (dagger_round_7) n_ep 850: success 0.887 | demo err 10.77 (crit 12.689736366271973) | on-policy err 18.00 (crit 15.872447967529297) | gate lat p90 4.389055207260267
+[00:37:19] [c0500_dagger_n1000] round 8: mixture (beta=0.5) success 0.980; adding 50 episodes
+[00:41:49] [c0500_dagger_n1000] step 36000 (dagger_round_8) n_ep 900: success 0.898 | demo err 10.81 (crit 12.718138694763184) | on-policy err 16.01 (crit 15.42397689819336) | gate lat p90 4.374227077337911
+[00:43:58] [c0500_dagger_n1000] round 9: mixture (beta=0.5) success 1.000; adding 50 episodes
+[00:48:37] [c0500_dagger_n1000] step 38000 (dagger_round_9) n_ep 950: success 0.871 | demo err 10.73 (crit 12.626422882080078) | on-policy err 16.31 (crit 17.00566864013672) | gate lat p90 4.234727905272007
+[00:50:45] [c0500_dagger_n1000] round 10: mixture (beta=0.5) success 0.940; adding 50 episodes
+[00:55:22] [c0500_dagger_n1000] step 40000 (dagger_round_10) n_ep 1000: success 0.875 | demo err 10.72 (crit 12.587435722351074) | on-policy err 16.47 (crit 16.947988510131836) | gate lat p90 4.399782009458136
