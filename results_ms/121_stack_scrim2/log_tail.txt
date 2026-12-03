@@ -12,3 +12,27 @@
 [08:32:34] [stack_scrim2] 200000/200000: success under the adversary 0.32 over 111 episodes, alpha 0.0002
 [08:32:37] [stack_scrim2] scores: mean 0.0243 p90 0.0496 p99 0.1870; by time decile [0.013, 0.011, 0.015, 0.025, 0.068, 0.043, 0.016, 0.014, 0.017, 0.021]
 [08:32:37] SCRIM_DONE
+## /workspace/pil/logs/121_stack_scrim2_w44.7_s0.log
+[08:33:40] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:33:41] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:33:41] weights: ESS% = 44.7
+## /workspace/pil/logs/121_stack_scrim2_w44.7_s1.log
+[08:34:06] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:34:07] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:34:07] weights: ESS% = 44.7
+## /workspace/pil/logs/121_stack_scrim2_w44.7_s2.log
+[08:34:37] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:34:38] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:34:38] weights: ESS% = 44.7
+## /workspace/pil/logs/121_stack_scrim2_w72_s0.log
+[08:33:51] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:33:51] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:33:51] weights: ESS% = 72.0
+## /workspace/pil/logs/121_stack_scrim2_w72_s1.log
+[08:34:22] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:34:23] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:34:23] weights: ESS% = 72.0
+## /workspace/pil/logs/121_stack_scrim2_w72_s2.log
+[08:34:50] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:34:51] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:34:51] weights: ESS% = 72.0
