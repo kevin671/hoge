@@ -1,103 +1,300 @@
-9ae6f92
-wrote online/scrim_bet.py
-wrote offline/bet_weighted.py
--- 12:26:15
-uni_s1: iter  | 
-uni_s2: iter  | 
-w_s1: iter  | 
-w_s2: iter  | 
--- 12:30:15
-uni_s1: iter  | 
-uni_s2: iter  | 
-w_s1: iter  | 
-w_s2: iter  | 
--- 12:34:15
-uni_s1: iter  | 
-uni_s2: iter  | 
-w_s1: iter  | 
-w_s2: iter  | 
--- 12:38:15
-uni_s1: iter  | 
-uni_s2: iter  | 
-w_s1: iter  | 
-w_s2: iter  | 
--- 12:42:15
-uni_s1: iter 2000 0.05643436312675476 | 
-uni_s2: iter  | 
-w_s1: iter  | 
-w_s2: iter  | 
--- 12:46:15
-uni_s1: iter 2000 0.05643436312675476 | 
-uni_s2: iter 2000 0.05556274577975273 | 
-w_s1: iter 2000 0.05486701428890228 | 
-w_s2: iter 2000 0.05431491881608963 | 
--- 12:50:16
-uni_s1: iter 2000 0.05643436312675476 | 
-uni_s2: iter 2000 0.05556274577975273 | 
-w_s1: iter 2000 0.05486701428890228 | 
-w_s2: iter 2000 0.05431491881608963 | 
--- 12:54:16
-uni_s1: iter 2000 0.05643436312675476 | 
-uni_s2: iter 2000 0.05556274577975273 | 
-w_s1: iter 2000 0.05486701428890228 | 
-w_s2: iter 2000 0.05431491881608963 | 
--- 12:58:16
-uni_s1: iter 2000 0.05643436312675476 | 
-uni_s2: iter 2000 0.05556274577975273 | 
-w_s1: iter 2000 0.05486701428890228 | 
-w_s2: iter 2000 0.05431491881608963 | 
--- 13:02:16
-uni_s1: iter 2000 0.05643436312675476 | 
-uni_s2: iter 2000 0.05556274577975273 | 
-w_s1: iter 2000 0.05486701428890228 | 
-w_s2: iter 2000 0.05431491881608963 | 
--- 13:06:16
-uni_s1: iter 4000 0.033300433307886124 | 
-uni_s2: iter 4000 0.03989485278725624 | 
-w_s1: iter 2000 0.05486701428890228 | 
-w_s2: iter 2000 0.05431491881608963 | 
--- 13:10:16
-uni_s1: iter 4000 0.033300433307886124 | 
-uni_s2: iter 4000 0.03989485278725624 | 
-w_s1: iter 4000 0.04070495814085007 | 
-w_s2: iter 4000 1.658455729484558 | 
--- 13:14:16
-uni_s1: iter 4000 0.033300433307886124 | 
-uni_s2: iter 4000 0.03989485278725624 | 
-w_s1: iter 4000 0.04070495814085007 | 
-w_s2: iter 4000 1.658455729484558 | 
--- 13:18:16
-uni_s1: iter 4000 0.033300433307886124 | 
-uni_s2: iter 4000 0.03989485278725624 | 
-w_s1: iter 4000 0.04070495814085007 | 
-w_s2: iter 4000 1.658455729484558 | 
--- 13:22:16
-uni_s1: iter 4000 0.033300433307886124 | 
-uni_s2: iter 4000 0.03989485278725624 | 
-w_s1: iter 4000 0.04070495814085007 | 
-w_s2: iter 4000 1.658455729484558 | 
--- 13:26:16
-uni_s1: iter 6000 0.21938347816467285 | 
-uni_s2: iter 6000 0.26381099224090576 | 
-w_s1: iter 4000 0.04070495814085007 | 
-w_s2: iter 4000 1.658455729484558 | 
--- 13:30:16
-uni_s1: iter 6000 0.21938347816467285 | 
-uni_s2: iter 6000 0.26381099224090576 | 
-w_s1: iter 6000 0.04676918312907219 | 
-w_s2: iter 6000 0.35392457246780396 | 
--- 13:34:16
-uni_s1: iter 6000 0.21938347816467285 | 
-uni_s2: iter 6000 0.26381099224090576 | 
-w_s1: iter 6000 0.04676918312907219 | 
-w_s2: iter 6000 0.35392457246780396 | 
--- 13:38:16
-uni_s1: iter 6000 0.21938347816467285 | 
-uni_s2: iter 6000 0.26381099224090576 | 
-w_s1: iter 6000 0.04676918312907219 | 
-w_s2: iter 6000 0.35392457246780396 | 
--- 13:42:17
-uni_s1: iter 6000 0.21938347816467285 | 
-uni_s2: iter 6000 0.26381099224090576 | 
-w_s1: iter 6000 0.04676918312907219 | 
-w_s2: iter 6000 0.35392457246780396 | 
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 383, in _recv
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+Traceback (most recent call last):
+
+During handling of the above exception, another exception occurred:
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+--
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 383, in _recv
+    raise EOFError
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+--
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+    raise EOFError
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+    raise EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+--
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+EOFError
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 3 leaked semaphore objects to cle
+  warnings.warn('resource_tracker: There appear to be %d '
+## 090_bet_stack_fast_w_s2.log
+WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
+FAST loader: windows (122361, 20, 55) (122361, 20, 4)
+number of parameters: 0.84M
+
+  0%|          | 0/50 [00:00<?, ?it/s]
+K-means clustering:   0%|          | 0/50 [00:00<?, ?it/s]
+K-means clustering:   2%|▏         | 1/50 [00:00<00:07,  6.
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-5:
+Process Worker<AsyncVectorEnv>-8:
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+--
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 383, in _recv
+    raise EOFError
+
+During handling of the above exception, another exception occurred:
+--
+EOFError
+Traceback (most recent call last):
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-9:
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-1:
+Process Worker<AsyncVectorEnv>-2:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 383, in _recv
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+EOFError
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+Traceback (most recent call last):
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+Traceback (most recent call last):
+
+During handling of the above exception, another exception occurred:
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 383, in _recv
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 3 leaked semaphore objects to cle
+  warnings.warn('resource_tracker: There appear to be %d '
