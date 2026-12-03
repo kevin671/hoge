@@ -1,0 +1,365 @@
+{
+ "args": {
+  "task": "peg",
+  "base": "/workspace/pil/ms2/runs/peg_bc_h20/last.pt",
+  "tag": "peg_scrim",
+  "eps": 0.002,
+  "steps": 1000000,
+  "ess": [
+   69.7,
+   44.7
+  ],
+  "gamma": 0.99,
+  "n_envs": 16,
+  "batch": 512,
+  "warmup": 5000,
+  "clean_steps": 30000,
+  "utd": 0.25,
+  "seed": 0,
+  "device": "cuda:0"
+ },
+ "clean_success": 0.3987341772151899,
+ "train": [
+  {
+   "steps": 20000,
+   "success_under_adversary": 0.36363636363636365,
+   "episodes": 110,
+   "alpha": 0.3167969286441803
+  },
+  {
+   "steps": 40000,
+   "success_under_adversary": 0.3333333333333333,
+   "episodes": 108,
+   "alpha": 0.07066832482814789
+  },
+  {
+   "steps": 60000,
+   "success_under_adversary": 0.3577981651376147,
+   "episodes": 109,
+   "alpha": 0.015901919454336166
+  },
+  {
+   "steps": 80000,
+   "success_under_adversary": 0.28440366972477066,
+   "episodes": 109,
+   "alpha": 0.0036722742952406406
+  },
+  {
+   "steps": 100000,
+   "success_under_adversary": 0.0707070707070707,
+   "episodes": 99,
+   "alpha": 0.0009067594655789435
+  },
+  {
+   "steps": 120000,
+   "success_under_adversary": 0.0196078431372549,
+   "episodes": 102,
+   "alpha": 0.000257155392318964
+  },
+  {
+   "steps": 140000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 0.00010588941222522408
+  },
+  {
+   "steps": 160000,
+   "success_under_adversary": 0.01020408163265306,
+   "episodes": 98,
+   "alpha": 7.963932148413733e-05
+  },
+  {
+   "steps": 180000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 5.9743706515291706e-05
+  },
+  {
+   "steps": 200000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 4.233765139360912e-05
+  },
+  {
+   "steps": 220000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 2.8052765628672205e-05
+  },
+  {
+   "steps": 240000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 1.8322250980418175e-05
+  },
+  {
+   "steps": 260000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 1.217614953930024e-05
+  },
+  {
+   "steps": 280000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 8.377951417060103e-06
+  },
+  {
+   "steps": 300000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 5.9818930822075345e-06
+  },
+  {
+   "steps": 320000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 4.1456710277998354e-06
+  },
+  {
+   "steps": 340000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 3.1493877941102255e-06
+  },
+  {
+   "steps": 360000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 2.4413222945440793e-06
+  },
+  {
+   "steps": 380000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 1.948352974068257e-06
+  },
+  {
+   "steps": 400000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 1.766946297721006e-06
+  },
+  {
+   "steps": 420000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 1.6335474128936767e-06
+  },
+  {
+   "steps": 440000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 1.521907620372076e-06
+  },
+  {
+   "steps": 460000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 1.4092941000853898e-06
+  },
+  {
+   "steps": 480000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 1.435327135368425e-06
+  },
+  {
+   "steps": 500000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 1.3789315289614024e-06
+  },
+  {
+   "steps": 520000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 1.237035462509084e-06
+  },
+  {
+   "steps": 540000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 1.1484029300845577e-06
+  },
+  {
+   "steps": 560000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 1.0829118082256173e-06
+  },
+  {
+   "steps": 580000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 9.919262993207667e-07
+  },
+  {
+   "steps": 600000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 9.48048466398177e-07
+  },
+  {
+   "steps": 620000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 8.956549208960496e-07
+  },
+  {
+   "steps": 640000,
+   "success_under_adversary": 0.01020408163265306,
+   "episodes": 98,
+   "alpha": 9.080041536435601e-07
+  },
+  {
+   "steps": 660000,
+   "success_under_adversary": 0.009900990099009901,
+   "episodes": 101,
+   "alpha": 8.591638902544219e-07
+  },
+  {
+   "steps": 680000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 8.267511475423817e-07
+  },
+  {
+   "steps": 700000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 8.019522965696524e-07
+  },
+  {
+   "steps": 720000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 7.800612706887478e-07
+  },
+  {
+   "steps": 740000,
+   "success_under_adversary": 0.009900990099009901,
+   "episodes": 101,
+   "alpha": 7.420503607136197e-07
+  },
+  {
+   "steps": 760000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 7.439742262249638e-07
+  },
+  {
+   "steps": 780000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 7.454158890141116e-07
+  },
+  {
+   "steps": 800000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 7.258022378664464e-07
+  },
+  {
+   "steps": 820000,
+   "success_under_adversary": 0.0,
+   "episodes": 100,
+   "alpha": 6.960847258596914e-07
+  },
+  {
+   "steps": 840000,
+   "success_under_adversary": 0.0,
+   "episodes": 98,
+   "alpha": 6.984340075177897e-07
+  },
+  {
+   "steps": 860000,
+   "success_under_adversary": 0.0,
+   "episodes": 103,
+   "alpha": 6.582621381312492e-07
+  },
+  {
+   "steps": 880000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 6.37571588413266e-07
+  },
+  {
+   "steps": 900000,
+   "success_under_adversary": 0.009900990099009901,
+   "episodes": 101,
+   "alpha": 6.116334247963096e-07
+  },
+  {
+   "steps": 920000,
+   "success_under_adversary": 0.0,
+   "episodes": 97,
+   "alpha": 5.854386131431966e-07
+  },
+  {
+   "steps": 940000,
+   "success_under_adversary": 0.009708737864077669,
+   "episodes": 103,
+   "alpha": 6.037684556758904e-07
+  },
+  {
+   "steps": 960000,
+   "success_under_adversary": 0.0,
+   "episodes": 99,
+   "alpha": 6.271993129303155e-07
+  },
+  {
+   "steps": 980000,
+   "success_under_adversary": 0.0,
+   "episodes": 102,
+   "alpha": 5.779954221907246e-07
+  },
+  {
+   "steps": 1000000,
+   "success_under_adversary": 0.01020408163265306,
+   "episodes": 98,
+   "alpha": 6.386505901900819e-07
+  }
+ ],
+ "n_states": 152796,
+ "score_mean": 0.004890840034931898,
+ "score_p50": 0.0019429922103881836,
+ "score_p90": 0.008684799075126648,
+ "score_p99": 0.061971392482518636,
+ "frac_negative": 0.050688499698945,
+ "q_expert_mean": -0.4273022413253784,
+ "score_by_time_decile": [
+  0.017517786473035812,
+  0.0007626006263308227,
+  0.0008497793460264802,
+  0.0010919608175754547,
+  0.0020248806104063988,
+  0.003367538331076503,
+  0.004281641449779272,
+  0.005110373720526695,
+  0.006058926694095135,
+  0.0073060994036495686
+ ],
+ "q_expert_by_time_decile": [
+  -0.3145967423915863,
+  -0.3443351984024048,
+  -0.35902515053749084,
+  -0.3722594976425171,
+  -0.3906221091747284,
+  -0.4010136127471924,
+  -0.4230329990386963,
+  -0.44925156235694885,
+  -0.4882274568080902,
+  -0.7247954607009888
+ ],
+ "ess69.7": {
+  "temperature": 5.795151156078686,
+  "ess_pct": 69.7,
+  "max_weight_times_N": 31.614865914498317
+ },
+ "ess44.7": {
+  "temperature": 4.846402502353167,
+  "ess_pct": 44.699999999999974,
+  "max_weight_times_N": 60.980813542826674
+ }
+}
