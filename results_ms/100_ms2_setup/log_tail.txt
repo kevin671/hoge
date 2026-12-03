@@ -45,3 +45,47 @@ Python 3.9.23
 [notice] To update, run: pip install --upgrade pip
 + pip install -q mani_skill2==0.5.3 'numpy<2' h5py tqdm gdown huggingface_hub
 + tail -3
+
+[notice] A new release of pip is available: 24.0 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
++ grep -i -E '^(mani|sapien|gymnasium|numpy|torch|h5py) '
++ pip list
+gymnasium                1.1.1
+h5py                     3.14.0
+numpy                    1.23.5
+sapien                   2.2.2
+torch                    2.3.0+cu121
++ set +x
+== VK_ICD_FILENAMES is set
+[2026-12-03 02:07:02.636] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 02:07:02.636] [svulkan2] [warning] Continue without GLFW.
+OK StackCube-v0 pd_ee_delta_pose obs (55,) act (7,) low/high [-1. -1. -1.] [1. 1. 1.] max_steps 200 info {'elapsed_steps': 1, 'is_cubaA_grasped': False, 'is_cubeA_on_cubeB': False, 'is_cubeA_static': True, 'success': False}
+[2026-12-03 02:07:03.932] [svulkan2] [warning] A second renderer will share the same internal context with the first one. Arguments passed to constructor will be ignored.
+OK StackCube-v0 pd_ee_delta_pos obs (55,) act (4,) low/high [-1. -1. -1.] [1. 1. 1.] max_steps 200 info {'elapsed_steps': 1, 'is_cubaA_grasped': False, 'is_cubeA_on_cubeB': False, 'is_cubeA_static': True, 'success': False}
+[2026-12-03 02:07:04.002] [svulkan2] [warning] A second renderer will share the same internal context with the first one. Arguments passed to constructor will be ignored.
+OK PegInsertionSide-v0 pd_ee_delta_pose obs (50,) act (7,) low/high [-1. -1. -1.] [1. 1. 1.] max_steps 200 info {'elapsed_steps': 1, 'success': False, 'peg_head_pos_at_hole': '..'}
+[2026-12-03 02:07:04.168] [svulkan2] [warning] A second renderer will share the same internal context with the first one. Arguments passed to constructor will be ignored.
+OK PegInsertionSide-v0 pd_ee_delta_pos obs (50,) act (4,) low/high [-1. -1. -1.] [1. 1. 1.] max_steps 200 info {'elapsed_steps': 1, 'success': False, 'peg_head_pos_at_hole': '..'}
+Downloading v0 demonstrations: 1/1, StackCube-v0
+
+0.00it [00:00, ?it/s]
+  0%|          | 0.00/47.9M [00:00<?, ?it/s]
+  0%|          | 205k/47.9M [00:01<00:23, 2.01Mit/s]
+  1%|          | 377k/47.9M [00:01<00:31, 1.51Mit/s]
+  4%|▎         | 1.68M/47.9M [00:01<00:07, 6.19Mit/s]
+  8%|▊         | 3.88M/47.9M [00:01<00:03, 11.6Mit/s]
+ 17%|█▋        | 8.17M/47.9M [00:01<00:01, 20.7Mit/s]
+ 38%|███▊      | 18.3M/47.9M [00:01<00:00, 45.6Mit/s]
+ 55%|█████▌    | 26.5M/47.9M [00:01<00:00, 56.8Mit/s]
+ 72%|███████▏  | 34.3M/47.9M [00:01<00:00, 63.4Mit/s]
+ 87%|████████▋ | 41.6M/47.9M [00:01<00:00, 66.1Mit/s]
+47.9Mit [00:02, 22.7Mit/s]                           
+
+0.00it [00:00, ?it/s]
+  0%|          | 0.00/365k [00:00<?, ?it/s]
+369kit [00:00, 1.12Mit/s]                  
+total 51007
+drwxrwxrwx 2 root root  2004598 Dec  3  2026 .
+drwxrwxrwx 3 root root  2004598 Dec  3  2026 ..
+-rw-rw-rw- 1 root root 47856088 Dec  3  2026 trajectory.h5
+-rw-rw-rw- 1 root root   365008 Dec  3  2026 trajectory.json
