@@ -24,3 +24,24 @@ episodes whose last step is a success: 1000 of 1000
 action |.| p50 per dim: [0.007 0.006 0.043 0.003 0.007 0.006 1.   ] p99: [0.198 0.284 0.189 0.027 0.054 0.773 1.   ]
 env_info: {'env_id': 'StackCube-v0', 'max_episode_steps': None, 'env_kwargs': {'obs_mode': 'state', 'control_mode': 'pd_ee_delta_pose', 'bg_name': None, 'render_mode': 'rgb_array'}}
 first episode: {'episode_id': 0, 'episode_seed': 0, 'control_mode': 'pd_ee_delta_pose', 'elapsed_steps': 126, 'info': {'elapsed_steps': 126, 'is_cubaA_grasped': False, 'is_cubeA_on_cubeB': True, 'is_cubeA_static': True, 'success': True}}
+replay PegInsertionSide-v0 exit 0
+Remove v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.29.json
+Remove v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.30.h5
+Remove v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.30.json
+Remove v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.31.h5
+Remove v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.31.json
+total 131424
+drwxrwxrwx 2 root root  2012449 Dec  3  2026 .
+drwxrwxrwx 4 root root  2024571 Dec  3 02:08 ..
+-rw-rw-rw- 1 root root 50578806 Dec  3 02:09 trajectory.h5
+-rw-rw-rw- 1 root root   406638 Dec  3 02:09 trajectory.json
+-rw-rw-rw- 1 root root 79126316 Dec  3  2026 trajectory.state.pd_ee_delta_pose.h5
+-rw-rw-rw- 1 root root   427543 Dec  3  2026 trajectory.state.pd_ee_delta_pose.json
+episodes in file: 986
+keys: ['obs', 'actions', 'success', 'env_states']
+obs (138, 50) actions (137, 7) success tail [ True  True  True]
+episode length mean/min/max: 155.0 111 199
+episodes whose last step is a success: 986 of 986
+action |.| p50 per dim: [0.068 0.012 0.034 0.02  0.006 0.034 1.   ] p99: [0.425 0.162 0.16  0.08  0.045 0.966 1.   ]
+env_info: {'env_id': 'PegInsertionSide-v0', 'max_episode_steps': None, 'env_kwargs': {'obs_mode': 'state', 'control_mode': 'pd_ee_delta_pose', 'bg_name': None, 'render_mode': 'rgb_array'}}
+first episode: {'episode_id': 0, 'episode_seed': 0, 'control_mode': 'pd_ee_delta_pose', 'elapsed_steps': 137, 'info': {'elapsed_steps': 137, 'success': True, 'peg_head_pos_at_hole': [-0.008841663599014282, -0.0012645479291677475, -0.0008002668619155884]}}
