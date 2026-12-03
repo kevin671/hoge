@@ -66,7 +66,41 @@
    "crit_step_frac": 0.004904509205763779,
    "demo_err_mm": 8.339777946472168,
    "demo_err_mm_crit": 8.08748722076416,
-   "demo_err_mm_noncrit": 8.468667984008789
+   "demo_err_mm_noncrit": 8.468667984008789,
+   "git": "3bfecd3"
+  },
+  {
+   "step": 10000,
+   "phase": "train",
+   "n_episodes": 1000,
+   "minutes": 18.97564181089401,
+   "train_loss": 0.007648145065177232,
+   "success_rate": 0.173828125,
+   "reached_gate": 0.5703125,
+   "gate": {
+    "n": 292,
+    "dx_mm_std": 5.276339882368715,
+    "dy_mm_std": 5.9635505392890735,
+    "dx_mm_mean": 1.1996428072011567,
+    "dy_mm_mean": 1.2126198273256292,
+    "lat_mm_p50": 7.132129057663077,
+    "lat_mm_p90": 12.423402537870263,
+    "lat_mm_p99": 14.818729809050637,
+    "absdx_mm_p90": 8.623727903903614,
+    "absdy_mm_p90": 9.9293391935836,
+    "yaw_deg_std": 11.797887401864282,
+    "absyaw_deg_p90": 17.79260961865531,
+    "tilt_deg_p50": 4.487207946094713,
+    "tilt_deg_p90": 6.079307291480714,
+    "t_gate_p50": 58.0
+   },
+   "onpol_err_mm": 36.08578872680664,
+   "onpol_err_mm_crit": 16.703445434570312,
+   "onpol_err_mm_noncrit": 36.9605598449707,
+   "crit_step_frac": 0.043183471876171366,
+   "demo_err_mm": 7.039269924163818,
+   "demo_err_mm_crit": 6.694855213165283,
+   "demo_err_mm_noncrit": 7.2152252197265625
   }
  ],
  "teacher": {
