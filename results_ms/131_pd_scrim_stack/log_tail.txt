@@ -94,3 +94,9 @@ ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
 131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
 131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
 ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
+-- 12:06:17
+131_pd_scrim_stack_bet_uni_s1.log: 
+131_pd_scrim_stack_bet_uni_s2.log: 
+131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
+131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
+ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
