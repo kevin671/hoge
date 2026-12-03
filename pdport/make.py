@@ -87,6 +87,12 @@ patch("offline/bet_maniskill2.py", "offline/bet_weighted.py", [
      "        sampler = WeightedRandomSampler(torch.as_tensor(_pp), num_samples=len(dataset), replacement=True)\n"
      "    else:\n"
      "        sampler = RandomSampler(dataset, replacement=False)"),
+    # fast data path: the original builds each batch from 4096 Python-level slices; index stacked tensors instead
+    ("    train_dataloader = DataLoader(\n        dataset,\n        batch_sampler=batch_sampler,\n        num_workers=args.num_dataload_workers,\n        worker_init_fn=lambda worker_id: worker_init_fn(worker_id, base_seed=args.seed),\n    )",
+     "    _OBS = torch.stack([dataset.trajectories['observations'][i][s_:e_] for (i, s_, e_) in dataset.slices])\n"
+     "    _ACT = torch.stack([dataset.trajectories['actions'][i][s_:e_] for (i, s_, e_) in dataset.slices])\n"
+     "    print('FAST loader: windows', tuple(_OBS.shape), tuple(_ACT.shape), flush=True)\n"
+     "    train_dataloader = ({'observations': _OBS[_idx], 'actions': _ACT[_idx]} for _idx in batch_sampler)"),
     ("            sr = np.mean(result['success'])\n",
      "            sr = np.mean(result['success'])\n            print(f'EVAL iter {cur_iter} success {sr:.4f} over {len(result[\"success\"])}', flush=True)\n"),
 ])
