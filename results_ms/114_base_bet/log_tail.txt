@@ -129,3 +129,41 @@
 [05:10:10] [peg_bet_k64] step 40000: loss 0.08715 success 0.15 (mean steps 194) ever {'success': 0.15}
 [05:06:59] [stack_bet_k24] step 40000: loss 0.19515 success 0.05 (mean steps 198) ever {'is_cubaA_grasped': 0.56, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.05}
 [05:31:45] [stack_bet_k64] step 60000: loss 0.12887 success 0.07 (mean steps 197) ever {'is_cubaA_grasped': 0.61, 'is_cubeA_on_cubeB': 0.15, 'is_cubeA_static': 1.0, 'success': 0.07}
+---- 05:35:58
+BrokenPipeError: [Errno 32] Broken pipe
+[05:10:10] [peg_bet_k64] step 40000: loss 0.08715 success 0.15 (mean steps 194) ever {'success': 0.15}
+[05:33:14] [stack_bet_k24] step 60000: loss 0.13586 success 0.05 (mean steps 199) ever {'is_cubaA_grasped': 0.54, 'is_cubeA_on_cubeB': 0.09, 'is_cubeA_static': 1.0, 'success': 0.05}
+[05:31:45] [stack_bet_k64] step 60000: loss 0.12887 success 0.07 (mean steps 197) ever {'is_cubaA_grasped': 0.61, 'is_cubeA_on_cubeB': 0.15, 'is_cubeA_static': 1.0, 'success': 0.07}
+==== all
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/site-packages/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+[2026-12-03 05:07:46.583] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[05:10:10] [peg_bet_k64] step 40000: loss 0.08715 success 0.15 (mean steps 194) ever {'success': 0.15}
+/workspace/pil/env_ms/lib/python3.9/site-packages/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+[2026-12-03 05:35:07.976] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 05:05:44.279] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[05:06:59] [stack_bet_k24] step 40000: loss 0.19515 success 0.05 (mean steps 198) ever {'is_cubaA_grasped': 0.56, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.05}
+/workspace/pil/env_ms/lib/python3.9/site-packages/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+[2026-12-03 05:31:51.004] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[05:33:14] [stack_bet_k24] step 60000: loss 0.13586 success 0.05 (mean steps 199) ever {'is_cubaA_grasped': 0.54, 'is_cubeA_on_cubeB': 0.09, 'is_cubeA_static': 1.0, 'success': 0.05}
+[2026-12-03 05:04:30.900] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[05:05:52] [stack_bet_k64] step 40000: loss 0.18654 success 0.08 (mean steps 197) ever {'is_cubaA_grasped': 0.62, 'is_cubeA_on_cubeB': 0.16, 'is_cubeA_static': 1.0, 'success': 0.08}
+/workspace/pil/env_ms/lib/python3.9/site-packages/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+/workspace/pil/env_ms/lib/python3.9/site-packages/torch/nn/modules/transformer.py:306: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+--
+[05:31:45] [stack_bet_k64] step 60000: loss 0.12887 success 0.07 (mean steps 197) ever {'is_cubaA_grasped': 0.61, 'is_cubeA_on_cubeB': 0.15, 'is_cubeA_static': 1.0, 'success': 0.07}
