@@ -1,0 +1,5 @@
+89cf0c0
+[01:30:08] peg variant orig: per-side clearance (mm) (0.10899999999999972, 0.07900000000000007); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight.urdf
+[01:30:27] student MLPPolicy: 3.2M params, obs_h=1 pred_h=1 act_h=1
+[01:30:27] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
+[01:30:27] demo cache ready: 2000 episodes
