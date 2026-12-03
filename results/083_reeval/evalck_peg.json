@@ -14,5 +14,13 @@
   "ever": {
    "success": 0.39
   }
+ },
+ "peg_scrimw_s0": {
+  "success_rate": 0.02,
+  "n": 300,
+  "mean_steps": 198.8,
+  "ever": {
+   "success": 0.02
+  }
  }
 }

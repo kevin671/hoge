@@ -1,0 +1,94 @@
+[2026-12-03 10:28:09.233] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:09.233] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:11.004] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:11.004] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:11.386] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:11.386] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:12.295] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:12.295] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:12.876] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:12.876] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:13.098] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:13.098] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:13.500] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:13.500] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:13.503] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:13.503] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:13.781] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:13.781] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:13.986] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:13.987] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:14.276] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:14.276] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:14.784] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:14.784] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:14.798] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:14.798] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:14.802] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:14.802] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:14.805] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:14.805] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:15.088] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:15.088] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:15.092] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:15.092] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:15.176] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:15.176] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:15.213] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:15.213] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:28:15.376] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:28:15.376] [svulkan2] [warning] Continue without GLFW.
+[10:30:14] [peg_uni_s0] success 0.350 over 300 ({'success': 0.35})
+[2026-12-03 10:30:41.743] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:41.743] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:43.108] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:43.108] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:44.487] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:44.487] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:44.681] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:44.681] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:45.599] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:45.599] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.181] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.181] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.382] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.382] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.386] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.386] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.579] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.579] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.685] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.685] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.801] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.802] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.802] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.802] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:46.874] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:46.874] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:47.000] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:47.000] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:47.274] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:47.274] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:47.590] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:47.590] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:47.592] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:47.592] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:47.602] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:47.602] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:47.800] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:47.800] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:30:48.300] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:30:48.300] [svulkan2] [warning] Continue without GLFW.
+[10:32:48] [peg_uni_s1] success 0.390 over 300 ({'success': 0.39})
+[2026-12-03 10:33:33.185] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:33:33.185] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:33:34.604] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:33:34.604] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:33:35.098] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:33:35.098] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:33:35.699] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:33:35.699] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:33:36.075] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:33:36.075] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:33:36.202] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:33:36.202] [svulk
