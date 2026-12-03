@@ -1,0 +1,29 @@
+{
+ "args": {
+  "task": "peg",
+  "tag": "peg_bc_h20",
+  "hist": 20,
+  "width": 512,
+  "depth": 4,
+  "steps": 100000,
+  "batch": 512,
+  "lr": 0.0003,
+  "weights": null,
+  "eval_every": 25000,
+  "n_eval": 100,
+  "seed": 0,
+  "device": "cuda:0"
+ },
+ "n_demos": 986,
+ "n_steps": 152796,
+ "evals": [
+  {
+   "step": 25000,
+   "loss": 3.315508637524545e-05,
+   "demo_mse": 3.898782961186953e-05,
+   "success_rate": 0.02,
+   "n": 100,
+   "mean_steps": 198.81
+  }
+ ]
+}
