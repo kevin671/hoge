@@ -3,3 +3,6 @@
 [01:30:27] student MLPPolicy: 3.2M params, obs_h=1 pred_h=1 act_h=1
 [01:30:27] demo cache /workspace/pil/demos/orig_low.npz: 2292 episodes
 [01:30:27] demo cache ready: 2000 episodes
+/workspace/hoge/agent/three_mlp.sh: line 25: 16876 Segmentation fault      (core dumped) python -m pil.run --tag "${c}_mlp_dagger_n1000" $COMMON --method dagger --n-demos 500 --steps 20000 --rounds 10 --per-round 50 --steps-per-round 2000 --beta 0.5 --start-delay 90 > "${L}_dagger.log" 2>&1
+---- 01:34:29
+[Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
