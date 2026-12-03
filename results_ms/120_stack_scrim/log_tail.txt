@@ -2,3 +2,4 @@
 [06:45:34] [stack_scrim] clean base policy in this loop: success 0.67 over 184 episodes
 [06:48:27] [stack_scrim] 20000/200000: success under the adversary 0.67 over 126 episodes, alpha 0.3243
 [06:55:13] [stack_scrim] 60000/200000: success under the adversary 0.46 over 114 episodes, alpha 0.0171
+[06:58:24] [stack_scrim] 80000/200000: success under the adversary 0.26 over 109 episodes, alpha 0.0045
