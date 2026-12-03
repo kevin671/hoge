@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # TIMEOUT: 2h
-# Several runs finished training but lost their evaluation workers (broken pipe). Their saved
+# (second try; the first lacked a main guard) Several runs finished training but lost their evaluation workers (broken pipe). Their saved
 # policies are evaluated again here, one after another, 300 episodes each.
 source "$REPO/agent/env_ms.sh"
 cd "$REPO" || exit 1
