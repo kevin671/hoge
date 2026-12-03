@@ -1,0 +1,37 @@
+{
+ "args": {
+  "task": "peg",
+  "tag": "peg_uni_s1",
+  "policy": "mlp",
+  "hist": 20,
+  "k": 64,
+  "chunk": 1,
+  "width": 512,
+  "depth": 4,
+  "steps": 100000,
+  "batch": 512,
+  "lr": 0.0003,
+  "weights": null,
+  "min_std": 0.01,
+  "n_demos": null,
+  "eval_every": 50000,
+  "n_eval": 300,
+  "seed": 1,
+  "device": "cuda:0"
+ },
+ "n_demos": 986,
+ "n_steps": 152796,
+ "evals": [
+  {
+   "step": 50000,
+   "loss": 1.1783782895236072e-05,
+   "demo_mse": 8.986707143776584e-06,
+   "success_rate": 0.03333333333333333,
+   "n": 300,
+   "mean_steps": 197.65333333333334,
+   "ever": {
+    "success": 0.03333333333333333
+   }
+  }
+ ]
+}
