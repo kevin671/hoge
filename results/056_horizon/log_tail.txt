@@ -41,3 +41,20 @@ Total parameters: 8.98M
 [01:09:11] [orig_bc_n1000_ah1] round 0: success 0.525  (736 env-steps/s, 139s)
 [01:09:11] [orig_bc_n1000_ah1] orig: success 0.525; gate(all) {'n': 510, 'dx_mm_std': 3.3229069292559252, 'dy_mm_std': 2.5422937104537278, 'dx_mm_mean': 0.7675416580588896, 'dy_mm_mean': 0.5989265764135607, 'lat_mm_p50': 3.440959663954197, 'lat_mm_p90': 6.4757
 [01:09:11] EVAL_DONE
+exit 0
+Total parameters: 8.98M
+--
+[01:11:48] [orig_dagger_n1000_ah4] loaded /workspace/pil/runs/orig_dagger_n1000/last.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=4
+[01:13:46] [orig_dagger_n1000_ah4] round 0: success 0.693  (872 env-steps/s, 117s)
+[01:13:46] [orig_dagger_n1000_ah4] orig: success 0.693; gate(all) {'n': 512, 'dx_mm_std': 2.4758727350739917, 'dy_mm_std': 1.5792803303126084, 'dx_mm_mean': -1.128580974522756, 'dy_mm_mean': 0.016440451002429145, 'lat_mm_p50': 2.5304556115707553, 'lat_mm_p90':
+Total parameters: 8.98M
+--
+[01:13:46] [orig_dagger_n1000_ah2] loaded /workspace/pil/runs/orig_dagger_n1000/last.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=2
+[01:15:50] [orig_dagger_n1000_ah2] round 0: success 0.662  (824 env-steps/s, 124s)
+[01:15:50] [orig_dagger_n1000_ah2] orig: success 0.662; gate(all) {'n': 512, 'dx_mm_std': 2.5682507806478063, 'dy_mm_std': 1.6594127994453625, 'dx_mm_mean': -1.1120162238347748, 'dy_mm_mean': 0.41281799224792937, 'lat_mm_p50': 2.6273806883047763, 'lat_mm_p90':
+Total parameters: 8.98M
+--
+[01:15:50] [orig_dagger_n1000_ah1] loaded /workspace/pil/runs/orig_dagger_n1000/last.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=1
+[01:18:10] [orig_dagger_n1000_ah1] round 0: success 0.607  (732 env-steps/s, 140s)
+[01:18:10] [orig_dagger_n1000_ah1] orig: success 0.607; gate(all) {'n': 512, 'dx_mm_std': 2.8628697798412155, 'dy_mm_std': 1.8253769712755588, 'dx_mm_mean': -0.7616705458538878, 'dy_mm_mean': 1.0075397062774485, 'lat_mm_p50': 2.7781342604447077, 'lat_mm_p90': 
+[01:18:10] EVAL_DONE
