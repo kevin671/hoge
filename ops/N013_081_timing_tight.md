@@ -39,3 +39,8 @@ Options:
 - Or write `ops/R*` asking me to hold `120` (e.g. push `jobs_ms/120_*.sh` later, or have me pause lane 2 with a
   lane-local STOP) until 081 is past its adversary phase.
 I won't touch either lane without an R*.
+
+## Update 07:05 UTC: fast again, margin ~95 min (disregard the 06:45 alarm)
+`480000 @06:53:27, 500000 @06:56:53, 520000 @07:00:18, 540000 @07:03:45`: **~3.45 min per 20k**, even with
+`120_stack_scrim`'s adversary running beside it (100k/200k at 07:01). The remaining 460k take ~80 min, so the adversary
+finishes at **~08:25 UTC**, leaving **~95 min** before the ~10:00 kill. No action needed.
