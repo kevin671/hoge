@@ -2,9 +2,11 @@
 # One pass: pull, run the first job that has no exit_code yet, push its results.
 cd "$REPO" || exit 1
 BR=main
+JD="${JOBS_DIR:-jobs}"      # a second runner (its own clone) can serve another lane
+RD="${RESULTS_DIR:-results}"
 
 sync() {
-  git add -A results >/dev/null 2>&1
+  git add -A "$RD" >/dev/null 2>&1
   git diff --cached --quiet || git commit -q -m "$1" >/dev/null 2>&1
   for i in 1 2 3 4; do
     git pull -q --rebase --autostash origin "$BR" >/dev/null 2>&1 \
@@ -21,9 +23,9 @@ snap() {  # copy a short, readable tail of the log into the repository
 
 git pull -q --rebase --autostash origin "$BR" >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1
 
-for j in $(ls jobs/*.sh 2>/dev/null | sort); do
+for j in $(ls "$JD"/*.sh 2>/dev/null | sort); do
   name="$(basename "$j" .sh)"
-  d="results/$name"
+  d="$RD/$name"
   [ -f "$d/exit_code" ] && continue
   mkdir -p "$d"
   date -u +%FT%TZ > "$d/started"
@@ -47,6 +49,6 @@ for j in $(ls jobs/*.sh 2>/dev/null | sort); do
 done
 
 # idle: heartbeat every ~15 minutes
-hb="results/heartbeat.txt"
+hb="$RD/heartbeat.txt"
 now=$(date +%s); last=$(stat -c %Y "$hb" 2>/dev/null || echo 0)
 if [ $((now - last)) -gt 900 ]; then date -u +%FT%TZ > "$hb"; sync "runner: heartbeat"; fi
