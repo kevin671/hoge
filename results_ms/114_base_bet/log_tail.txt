@@ -4,3 +4,8 @@
 [04:14:52] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
 [04:14:21] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
 [04:14:10] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+---- 04:20:56
+[04:14:57] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[04:14:52] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[04:14:21] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[04:14:10] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
