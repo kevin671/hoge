@@ -1,122 +1,3 @@
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-        exec(code, run_globals)raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
 Traceback (most recent call last):
     raise RuntimeError('''
 RuntimeError: 
@@ -297,4 +178,123 @@ RuntimeError:
 [2026-12-03 10:18:59.888] [svulkan2] [warning] Continue without GLFW.
 [2026-12-03 10:18:59.989] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
 [2026-12-03 10:18:59.989] [svulkan2] [warning] Continue without GLFW.
-[2026-12-03 10:18:59.993] [svulkan2] [error] GLFW error: X11: The DISPLAY environment
+[2026-12-03 10:18:59.993] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:18:59.994] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:00.011] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:00.074] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:00.574] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:00.574] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:00.608] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:00.608] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:00.902] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:00.902] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:00.902] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:00.902] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.175] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.175] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.378] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.378] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.487] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.487] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.590] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.590] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.696] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.696] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.698] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.698] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:01.902] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:01.902] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:02.095] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:02.095] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:19:02.401] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:19:02.401] [svulkan2] [warning] Continue without GLFW.
+[10:20:51] [peg_uni_s1] success 0.390 over 300 ({'success': 0.39})
+[2026-12-03 10:21:18.392] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:18.392] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:19.402] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:19.402] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:20.878] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:20.878] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:21.283] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:21.283] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:21.691] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:21.691] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:22.307] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:22.307] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:22.600] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:22.600] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:22.977] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:22.978] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:22.995] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:22.995] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:23.187] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:23.187] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:23.798] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:23.798] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:23.801] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:23.801] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:23.802] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:23.802] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:24.178] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:24.178] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:24.185] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:24.185] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:24.294] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:24.294] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:24.304] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:24.304] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:24.798] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:24.798] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:25.085] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:25.085] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:21:25.412] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:21:25.412] [svulkan2] [warning] Continue without GLFW.
+[10:23:21] [peg_scrimw_s0] success 0.020 over 300 ({'success': 0.02})
+[2026-12-03 10:24:08.598] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:08.598] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:09.010] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:09.010] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:09.205] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:09.205] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:09.495] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:09.495] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:09.496] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:09.496] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:09.913] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:09.913] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:10.175] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:10.175] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:10.422] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:10.422] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:10.590] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:10.590] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:10.592] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:10.592] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:10.894] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:10.894] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:10.912] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:10.912] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.074] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.074] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.188] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.188] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.381] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.381] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.502] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.502] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.504] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.504] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.509] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.509] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.601] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.601] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:24:11.722] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:24:11.722] [svulkan2] [warning] Continue without GLFW.
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+peg_uni_s0                   spearman +0.015 | error: all 0.00268  top-10% critical 0.00340  rest 0.00260 | p50 0.00199 p99 0.01277
+peg_uni_s1                   spearman +0.019 | error: all 0.00271  top-10% critical 0.00344  rest 0.00263 | p50 0.00200 p99 0.01288
+peg_scrimw_s0 missing
+peg_scrimw_s1 missing
