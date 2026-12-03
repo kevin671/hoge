@@ -1,3 +1,8 @@
 9ae6f92
 wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
+-- 12:26:15
+uni_s1: iter  | 
+uni_s2: iter  | 
+w_s1: iter  | 
+w_s2: iter  | 
