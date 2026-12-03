@@ -10,3 +10,4 @@ wrote offline/bet_weighted.py
 -- 13:42:19 waiting for 090
 -- 13:47:19 waiting for 090
 -- 13:57:19
+global_step=31216, ep_return=0.00, ep_len=200, success=False
