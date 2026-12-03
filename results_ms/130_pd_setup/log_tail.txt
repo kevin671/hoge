@@ -32,3 +32,63 @@
 997M data/PushChair/trajectory_rgbd_125x50.h5
 418K data/PegInsertionSide/trajectory.json
 76M data/PegInsertionSide/trajectory.h5
+
+CKPT checkpoints/bet_PegInsertionSide/checkpoints/best.pt top keys: ['agent']
+   agent -> 61 entries; first: ['net._cluster_centers', 'net._gpt_model.transformer.wte.weight', 'net._gpt_model.transformer.wte.bias', 'net._gpt_model.transformer.wpe.weight']
+
+CKPT checkpoints/bet_PushChair/checkpoints/best.pt top keys: ['agent']
+   agent -> 61 entries; first: ['net._cluster_centers', 'net._gpt_model.transformer.wte.weight', 'net._gpt_model.transformer.wte.bias', 'net._gpt_model.transformer.wpe.weight']
+
+CKPT checkpoints/bet_StackCube/checkpoints/best.pt top keys: ['agent']
+   agent -> 61 entries; first: ['net._cluster_centers', 'net._gpt_model.transformer.wte.weight', 'net._gpt_model.transformer.wte.bias', 'net._gpt_model.transformer.wpe.weight']
+
+CKPT checkpoints/bet_TurnFaucet/checkpoints/best.pt top keys: ['agent']
+   agent -> 61 entries; first: ['net._cluster_centers', 'net._gpt_model.transformer.wte.weight', 'net._gpt_model.transformer.wte.bias', 'net._gpt_model.transformer.wpe.weight']
+
+DATA data/PegInsertionSide/trajectory.h5 episodes: 986 keys: ['obs', 'actions', 'success', 'env_states'] obs (138, 50) actions (137, 7)
+   length mean/min/max: 155.0 111 199
+   env_info: {'env_id': 'PegInsertionSide-v0', 'max_episode_steps': None, 'env_kwargs': {'obs_mode': 'state', 'control_mode': 'pd_ee_delta_pose', 'bg_name': None, 'render_mode': 'rgb_array'}}
+
+DATA data/PushChair/trajectory.h5 episodes: 1250 keys: ['obs', 'actions', 'success', 'env_states', 'rewards', 'infos'] obs (99, 131) actions (98, 20)
+   length mean/min/max: 116.2 75 200
+   env_info: {'env_id': 'PushChair_COTPC-v1', 'max_episode_steps': 200, 'env_kwargs': {'obs_mode': 'state', 'control_mode': 'base_pd_joint_vel_arm_pd_joint_vel', 'bg_name': None}}
+DATA data/PushChair/trajectory_rgbd_125x50.h5 failed: AttributeError("'Group' object has no attribute 'shape'")
+
+DATA data/StackCube/trajectory.h5 episodes: 974 keys: ['obs', 'actions', 'success', 'env_states'] obs (127, 55) actions (126, 4)
+   length mean/min/max: 145.6 111 198
+   env_info: {'env_id': 'StackCube-v0', 'max_episode_steps': None, 'env_kwargs': {'obs_mode': 'state', 'control_mode': 'pd_ee_delta_pos', 'bg_name': None}}
+
+DATA data/TurnFaucet/trajectory.h5 episodes: 1008 keys: ['obs', 'actions', 'success', 'env_states'] obs (153, 43) actions (152, 7)
+   length mean/min/max: 183.1 126 270
+   env_info: {'env_id': 'TurnFaucet_COTPC-v0', 'max_episode_steps': None, 'env_kwargs': {'obs_mode': 'state', 'control_mode': 'pd_ee_delta_pose', 'bg_name': None}}
+DATA data/TurnFaucet/trajectory_rgbd_64x64.h5 failed: AttributeError("'Group' object has no attribute 'shape'")
+3:import os
+4:import argparse
+5:import random
+6:from distutils.util import strtobool
+10:import gymnasium as gym
+11:import numpy as np
+12:import torch
+13:import torch.nn as nn
+14:import torch.nn.functional as F
+15:import torch.optim as optim
+16:from stable_baselines3.common.buffers import ReplayBuffer
+17:from torch.utils.tensorboard import SummaryWriter
+19:import datetime
+20:from collections import defaultdict
+21:from utils.profiling import NonOverlappingTimeProfiler
+23:from nets.behavior_transformer import BehaviorTransformer, GPT, GPTConfig
+28:    parser.add_argument("--exp-name", type=str, default='test',
+30:    parser.add_argument("--seed", type=int, default=1,
+32:    parser.add_argument("--torch-deterministic", type=lambda x: bool(strtobool(x)), default=True, nargs="?", const=True,
+34:    parser.add_argument("--cuda", type=lambda x: bool(strtobool(x)), default=True, nargs="?", const=True,
+36:    parser.add_argument("--track", type=lambda x: bool(strtobool(x)), default=False, nargs="?", const=True,
+38:    parser.add_argument("--wandb-project-name", type=str, default="policy_decorator",
+40:    parser.add_argument("--wandb-entity", type=str, default=None,
+42:    parser.add_argument("--capture-video", type=lambda x: bool(strtobool(x)), default=False, nargs="?", const=True,
+46:    parser.add_argument("--env-id", type=str, default="StackCube-v0",
+48:    parser.add_argument("--base-policy-ckpt", type=str, default='checkpoints/bet_StackCube/checkpoints/best.pt')
+49:    parser.add_argument("--total-timesteps", type=int, default=3_000_000,
+51:    parser.add_argument("--buffer-size", type=int, default=None,
+53:    parser.add_argument("--gamma", type=float, default=0.97,
+55:    parser.add_argument("--tau", type=float, default=0.01,
