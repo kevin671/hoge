@@ -1,1 +1,7 @@
 5595ff7
+---- 06:15:28
+[06:12:22] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[06:11:52] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[06:11:22] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[06:11:37] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[06:12:06] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
