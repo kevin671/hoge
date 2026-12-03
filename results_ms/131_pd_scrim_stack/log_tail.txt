@@ -1,120 +1,300 @@
-[notice] To update, run: pip install --upgrade pip
-gymnasium                0.29.1
-numpy                    1.23.5
-torch                    2.3.0+cu121
-wrote online/scrim_bet.py
-wrote offline/bet_weighted.py
-== (a) released base policies
-BASE_EVAL success 0.7500 over 200 episodes
-BASE_EVAL success 0.1800 over 200 episodes
-== (b) adversaries
--- 10:34:56
--- 10:38:56
--- 10:42:56
-ADV_EVAL step 20032 success under the adversary 0.6800 alpha 0.77489
--- 10:46:56
-ADV_EVAL step 20032 success under the adversary 0.6800 alpha 0.77489
--- 10:50:57
-ADV_EVAL step 40000 success under the adversary 0.7600 alpha 0.47095
--- 10:54:57
-ADV_EVAL step 60032 success under the adversary 0.8400 alpha 0.28542
--- 10:58:57
-ADV_EVAL step 60032 success under the adversary 0.8400 alpha 0.28542
--- 11:02:57
-ADV_EVAL step 80000 success under the adversary 0.7800 alpha 0.17325
--- 11:06:57
-ADV_EVAL step 100032 success under the adversary 0.7200 alpha 0.10501
-ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
--- 11:10:57
-ADV_EVAL step 120000 success under the adversary 0.4200 alpha 0.06378
-ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
--- 11:14:57
-ADV_EVAL step 120000 success under the adversary 0.4200 alpha 0.06378
-ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
--- 11:18:57
-ADV_EVAL step 140032 success under the adversary 0.6000 alpha 0.03867
-ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
--- 11:22:57
-ADV_EVAL step 160000 success under the adversary 0.3200 alpha 0.02348
-ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
--- 11:26:57
-ADV_EVAL step 180032 success under the adversary 0.2400 alpha 0.01423
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 11:30:57
-ADV_EVAL step 180032 success under the adversary 0.2400 alpha 0.01423
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 11:34:57
-Q_EXPERT mean -0.038 min -1.913 max 0.748; by time decile [0.506, 0.405, 0.358, 0.253, 0.137, 0.018, -0.12, -0.253, -0.547, -1.116]
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
-stack adversary exit 0
-ADV_EVAL step 180032 success under the adversary 0.2400 alpha 0.01423
-global_step=180064, ep_return=1.00, ep_len=135, success=True
-global_step=180224, ep_return=0.00, ep_len=200, success=False
-global_step=180432, ep_return=0.00, ep_len=200, success=False
-global_step=180656, ep_return=0.00, ep_len=200, success=False
-global_step=180864, ep_return=1.00, ep_len=150, success=True
-global_step=180864, ep_return=0.00, ep_len=200, success=False
+    buf = self._recv(4)
 --
-ADV_EVAL step 200000 success under the adversary 0.1600 alpha 0.00864
-Loading HDF5 file data/StackCube/trajectory.h5
-Loaded
-Load observations 974 <class 'numpy.ndarray'>
-Load actions 974 <class 'numpy.ndarray'>
-SCORES n 141841 mean 0.0051 p50 0.0012 p90 0.0140 p99 0.0387 frac<0 0.030
-SCORES by time decile [0.0005, 0.0007, 0.0005, 0.0006, 0.0021, 0.0041, 0.0055, 0.0078, 0.0194, 0.0095]
-Q_EXPERT mean -0.038 min -1.913 max 0.748; by time decile [0.506, 0.405, 0.358, 0.253, 0.137, 0.018, -0.12, -0.253, -0.547, -1.116]
-== (c) uniform vs weighted Behavior Transformer on StackCube
--- 11:41:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 11:46:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 11:51:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 11:56:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 12:01:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 12:06:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 12:11:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
--- 12:16:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 300032 success under the adversary 0.0400 alpha 0.00071
--- 12:21:17
-131_pd_scrim_stack_bet_uni_s1.log: 
-131_pd_scrim_stack_bet_uni_s2.log: 
-131_pd_scrim_stack_bet_w_s1.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-131_pd_scrim_stack_bet_w_s2.log: WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
-ADV_EVAL step 300032 success under the adversary 0.0400 alpha 0.00071
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-9:
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-4:
+Process Worker<AsyncVectorEnv>-5:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+--
+    raise EOFError
+Traceback (most recent call last):
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+Traceback (most recent call last):
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-7:
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 3 leaked semaphore objects to cle
+  warnings.warn('resource_tracker: There appear to be %d '
+## 131_pd_scrim_stack_bet_w_s2.log
+WEIGHTS temperature 2.138 ESS% 44.7 max weight x N 80.3
+number of parameters: 0.84M
+
+  0%|          | 0/50 [00:00<?, ?it/s]
+K-means clustering:   0%|          | 0/50 [00:00<?, ?it/s]
+K-means clustering:   2%|▏         | 1/50 [00:00<00:08,  5.
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+Traceback (most recent call last):
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-4:
+Process Worker<AsyncVectorEnv>-6:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+Traceback (most recent call last):
+EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+--
+    raise EOFError
+EOFError
+EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+--
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Process Worker<AsyncVectorEnv>-8:
+Process Worker<AsyncVectorEnv>-5:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
+    command, data = pipe.recv()
+--
+    raise EOFError
+EOFError
+
+During handling of the above exception, another exception occurred:
+--
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 3 leaked semaphore objects to cle
+  warnings.warn('resource_tracker: There appear to be %d '
