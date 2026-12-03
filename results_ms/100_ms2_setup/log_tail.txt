@@ -40,3 +40,8 @@ WARNING conda.conda_pypi.main:notify_conda_pypi_tip(158):
 Python 3.9.23
 + pip install -q 'pip<24.1' 'setuptools<70'
 + pip install -q torch==2.3.0 --index-url https://download.pytorch.org/whl/cu121
+
+[notice] A new release of pip is available: 24.0 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
++ pip install -q mani_skill2==0.5.3 'numpy<2' h5py tqdm gdown huggingface_hub
++ tail -3
