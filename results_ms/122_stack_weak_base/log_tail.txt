@@ -12,3 +12,38 @@ jobs_ms/122_stack_weak_base.sh: line 25: 389567 Killed                  python -
 jobs_ms/122_stack_weak_base.sh: line 25: 389574 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
 jobs_ms/122_stack_weak_base.sh: line 25: 389485 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
 jobs_ms/122_stack_weak_base.sh: line 25: 389553 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
+[09:23:45] [few_uni_s0] step 50000: loss 0.00001 success 0.28 (mean steps 181) ever {'is_cubaA_grasped': 0.8566666666666667, 'is_cubeA_on_cubeB': 0.4266666666666667, 'is_cubeA_static': 1.0, 'success': 0.28}
+[09:23:46] BC_DONE
+[09:32:09] [few_uni_s1] step 50000: loss 0.00001 success 0.25 (mean steps 183) ever {'is_cubaA_grasped': 0.8166666666666667, 'is_cubeA_on_cubeB': 0.36666666666666664, 'is_cubeA_static': 1.0, 'success': 0.25333333333333335}
+[09:32:09] BC_DONE
+[09:31:49] [few_w_s0] step 50000: loss 0.00001 success 0.31 (mean steps 179) ever {'is_cubaA_grasped': 0.87, 'is_cubeA_on_cubeB': 0.44, 'is_cubeA_static': 1.0, 'success': 0.31333333333333335}
+[09:31:49] BC_DONE
+[09:32:07] [few_w_s1] step 50000: loss 0.00001 success 0.23 (mean steps 184) ever {'is_cubaA_grasped': 0.8133333333333334, 'is_cubeA_on_cubeB': 0.39, 'is_cubeA_static': 1.0, 'success': 0.23333333333333334}
+[09:32:07] BC_DONE
+[08:50:02] [short_uni_s0] step 10000: loss 0.00054 success 0.21 (mean steps 186) ever {'is_cubaA_grasped': 0.9233333333333333, 'is_cubeA_on_cubeB': 0.36333333333333334, 'is_cubeA_static': 1.0, 'success': 0.21}
+[08:50:02] BC_DONE
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+[08:50:38] [short_w_s0] step 10000: loss 0.00060 success 0.26 (mean steps 183) ever {'is_cubaA_grasped': 0.9533333333333334, 'is_cubeA_on_cubeB': 0.47, 'is_cubeA_static': 1.0, 'success': 0.26}
+[08:50:38] BC_DONE
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+[08:42:19] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:42:20] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:43:35] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[08:43:36] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:42:32] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:42:32] weights: ESS% = 44.7
+[08:43:49] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[08:43:49] weights: ESS% = 44.7
+== action error vs criticality, new runs
+small_uni_s0 missing
+small_w_s0 missing
+short_uni_s0                 spearman -0.160 | error: all 0.02809  top-10% critical 0.02000  rest 0.02899 | p50 0.01862 p99 0.24011
+short_w_s0                   spearman -0.213 | error: all 0.02952  top-10% critical 0.01848  rest 0.03075 | p50 0.01887 p99 0.29653
+few_uni_s0                   spearman -0.048 | error: all 0.00501  top-10% critical 0.00445  rest 0.00508 | p50 0.00436 p99 0.01562
+few_w_s0                     spearman -0.148 | error: all 0.00528  top-10% critical 0.00410  rest 0.00542 | p50 0.00460 p99 0.01620
+small_uni_s1 missing
+small_w_s1 missing
+short_uni_s1 missing
+short_w_s1 missing
