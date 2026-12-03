@@ -157,6 +157,11 @@ def main():
     D, A, H = pi.obs_dim, pi.act_dim, pi.hist
     adv = Adversary(D, A, a.eps, pi.mu, pi.sd).to(dev)
     crit = Critic(D, A, pi.mu, pi.sd).to(dev); targ = Critic(D, A, pi.mu, pi.sd).to(dev); targ.load_state_dict(crit.state_dict())
+    # A second critic without the entropy bonus, evaluated on the deterministic adversary: its
+    # values stay in [-1, 0] (minus the discounted probability of success), which the SAC soft
+    # critic's do not. Scores are saved from both.
+    pc = Critic(D, A, pi.mu, pi.sd).to(dev); pt_ = Critic(D, A, pi.mu, pi.sd).to(dev); pt_.load_state_dict(pc.state_dict())
+    opc = torch.optim.Adam(pc.parameters(), 3e-4)
     log_alpha = torch.zeros((), device=dev, requires_grad=True)
     oa, oc, oal = (torch.optim.Adam(adv.parameters(), 3e-4), torch.optim.Adam(crit.parameters(), 3e-4), torch.optim.Adam([log_alpha], 3e-4))
     cap = a.steps + a.n_envs
@@ -221,9 +226,13 @@ def main():
                 with torch.no_grad():
                     d2, lp2 = adv.sample(s2_)
                     y = r_ + a.gamma * (1 - d_) * (targ.qmin(s2_, (ab2_ + d2).clamp(-1, 1)) - alpha * lp2)
+                    yp = r_ + a.gamma * (1 - d_) * pt_.qmin(s2_, (ab2_ + adv.mean(s2_)).clamp(-1, 1))
                 q1, q2 = crit(s_, (ab_ + dl_).clamp(-1, 1))
                 lc = F.mse_loss(q1, y) + F.mse_loss(q2, y)
                 oc.zero_grad(set_to_none=True); lc.backward(); oc.step()
+                p1, p2 = pc(s_, (ab_ + dl_).clamp(-1, 1))
+                lp_ = F.mse_loss(p1, yp) + F.mse_loss(p2, yp)
+                opc.zero_grad(set_to_none=True); lp_.backward(); opc.step()
                 dn, lp = adv.sample(s_)
                 la = (alpha * lp - crit.qmin(s_, (ab_ + dn).clamp(-1, 1))).mean()
                 oa.zero_grad(set_to_none=True); la.backward(); oa.step()
@@ -231,6 +240,8 @@ def main():
                 oal.zero_grad(set_to_none=True); lal.backward(); oal.step()
                 with torch.no_grad():
                     for p, pt in zip(crit.parameters(), targ.parameters()):
+                        pt.mul_(0.995).add_(p, alpha=0.005)
+                    for p, pt in zip(pc.parameters(), pt_.parameters()):
                         pt.mul_(0.995).add_(p, alpha=0.005)
             carry -= int(carry)
         if n - last_log >= 20000:
@@ -248,12 +259,21 @@ def main():
     with torch.no_grad():
         sc = torch.cat([targ.qmin(S[i:i + 8192], (AE[i:i + 8192] + adv.mean(S[i:i + 8192])).clamp(-1, 1)) - targ.qmin(S[i:i + 8192], AE[i:i + 8192]) for i in range(0, len(S), 8192)]).cpu().numpy()
         q0 = torch.cat([targ.qmin(S[i:i + 8192], AE[i:i + 8192]) for i in range(0, len(S), 8192)]).cpu().numpy()
-    np.save(run / "scores.npy", sc)
+        scp = torch.cat([pt_.qmin(S[i:i + 8192], (AE[i:i + 8192] + adv.mean(S[i:i + 8192])).clamp(-1, 1)) - pt_.qmin(S[i:i + 8192], AE[i:i + 8192]) for i in range(0, len(S), 8192)]).cpu().numpy()
+        qp0 = torch.cat([pt_.qmin(S[i:i + 8192], AE[i:i + 8192]) for i in range(0, len(S), 8192)]).cpu().numpy()
+    np.save(run / "scores.npy", sc); np.save(run / "scores_plain.npy", scp)
     out = dict(args=vars(a), clean_success=clean, train=stats, n_states=len(sc), score_mean=float(sc.mean()), score_p50=float(np.percentile(sc, 50)), score_p90=float(np.percentile(sc, 90)), score_p99=float(np.percentile(sc, 99)), frac_negative=float((sc < 0).mean()), q_expert_mean=float(q0.mean()))
     # where along a demonstration is criticality high? (normalised time, 10 bins)
     frac = T / np.maximum(np.bincount(E)[E] - 1, 1)
     out["score_by_time_decile"] = [float(sc[(frac >= i / 10) & (frac <= (i + 1) / 10)].mean()) for i in range(10)]
     out["q_expert_by_time_decile"] = [float(q0[(frac >= i / 10) & (frac <= (i + 1) / 10)].mean()) for i in range(10)]
+    out["plain"] = dict(score_mean=float(scp.mean()), score_p90=float(np.percentile(scp, 90)), score_p99=float(np.percentile(scp, 99)), frac_negative=float((scp < 0).mean()),
+                        q_expert_mean=float(qp0.mean()), corr_with_soft=float(np.corrcoef(sc, scp)[0, 1]),
+                        score_by_time_decile=[float(scp[(frac >= i / 10) & (frac <= (i + 1) / 10)].mean()) for i in range(10)],
+                        q_expert_by_time_decile=[float(qp0[(frac >= i / 10) & (frac <= (i + 1) / 10)].mean()) for i in range(10)])
+    for tgt in a.ess:
+        p, Tm, e = ess_weights(scp.astype(np.float64), tgt)
+        np.save(run / f"weights_plain_ess{tgt:g}.npy", p)
     for tgt in a.ess:
         p, Tm, e = ess_weights(sc.astype(np.float64), tgt)
         np.save(run / f"weights_ess{tgt:g}.npy", p)
