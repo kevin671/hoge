@@ -1,1 +1,15 @@
 eac2629
+---- 03:50:48
+[03:48:11] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[03:48:27] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[03:48:41] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[03:47:26] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[03:47:41] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[03:47:56] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+---- 03:52:48
+[03:48:11] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[03:48:27] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[03:48:41] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
+[03:51:13] [stack_h1_std] step 20000: loss 0.00110 success 0.00 (mean steps 200) ever {'is_cubaA_grasped': 0.16, 'is_cubeA_on_cubeB': 0.0, 'is_cubeA_static': 1.0, 'success': 0.0}
+[03:51:55] [stack_h20_std] step 20000: loss 0.00030 success 0.01 (mean steps 199) ever {'is_cubaA_grasped': 0.52, 'is_cubeA_on_cubeB': 0.07, 'is_cubeA_static': 1.0, 'success': 0.01}
+[03:47:56] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
