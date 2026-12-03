@@ -14,3 +14,5 @@ BASE_EVAL success 0.1800 over 200 episodes
 ADV_EVAL step 20032 success under the adversary 0.6800 alpha 0.77489
 -- 10:46:56
 ADV_EVAL step 20032 success under the adversary 0.6800 alpha 0.77489
+-- 10:50:57
+ADV_EVAL step 40000 success under the adversary 0.7600 alpha 0.47095
