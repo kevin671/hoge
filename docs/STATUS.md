@@ -268,3 +268,14 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
 - Job 093, from scratch, one seed, 100 evaluation episodes, success % at 10k..60k iterations:
   uniform 0, 1, 23, 59, 58, 53; weighted 2, 0, 46, 30, 69, 66. Not conclusive yet (paper: 68 vs 91 at the end).
 - Peg adversary (132): 2% success under the adversary from 400k steps on; at 700k of 1M.
+
+## 2026-12-04 06:25 JST
+
+- Job 093 (StackCube, from scratch, one seed, 100 episodes), success % at 10k..100k:
+  uniform 0, 1, 23, 59, 58, 53, 59, 66, 48, 40; weighted 2, 0, 46, 30, 69, 66, 70, 76, 71, 66.
+  Mean over 50k-100k: uniform 54.0, weighted 69.7 (weighted higher at 6 of 6). Half-way; paper 68 vs 91.
+- Peg adversary (132) finished: 0% success under the adversary at 1M steps. Criticality by time decile peaks in the
+  last decile (0.0191) and the one before (0.0104).
+- Released peg policy, action error vs criticality (133): Spearman -0.25 (paper -0.07); mean error 0.0048 at the
+  top-10% critical states vs 0.0068 elsewhere (133,076 states). Same sign as the paper: accurate where it matters.
+- Queued 094: peg uniform vs weighted from scratch, after 093.
