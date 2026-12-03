@@ -1,0 +1,35 @@
+5aec580
+---- 02:14:18
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/StackCube-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2, error
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/StackCube-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2, error
+==== all
+## /workspace/pil/logs/110_base_bc_peg_h1.log
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 87, in _run_code
+--
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2, error message = 'No such file or direc
+## /workspace/pil/logs/110_base_bc_peg_h20.log
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 87, in _run_code
+--
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/PegInsertionSide-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2, error message = 'No such file or direc
+## /workspace/pil/logs/110_base_bc_stack_h1.log
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 87, in _run_code
+--
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/StackCube-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2, error message = 'No such file or directory', 
+## /workspace/pil/logs/110_base_bc_stack_h20.log
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/workspace/pil/env_ms/lib/python3.9/runpy.py", line 87, in _run_code
+--
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/workspace/pil/ms2/demos/v0/rigid_body/StackCube-v0/trajectory.state.pd_ee_delta_pose.h5', errno = 2, error message = 'No such file or directory', 
