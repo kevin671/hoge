@@ -119,7 +119,7 @@ def _worker(args):
     return out
 
 
-def evaluate(task, ckpt, n=100, procs=25, seed0=10_000, noise=0.0):
+def evaluate(task, ckpt, n=100, procs=20, seed0=10_000, noise=0.0):
     """Success rate over n episodes with fixed seeds (same initial states for every policy)."""
     import multiprocessing as mp
 
