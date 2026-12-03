@@ -1,0 +1,10 @@
+{
+ "peg_uni_s0": {
+  "success_rate": 0.35,
+  "n": 300,
+  "mean_steps": 183.18,
+  "ever": {
+   "success": 0.35
+  }
+ }
+}
