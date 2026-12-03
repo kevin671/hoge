@@ -69,3 +69,10 @@ eac2629
 [04:05:33] BC_DONE
 [04:06:59] BC_DONE
 [04:07:55] BC_DONE
+---- 04:10:51
+[04:09:27] BC_DONE
+[04:10:47] BC_DONE
+[04:03:19] [peg_h2_wide] step 40000: loss 0.00002 success 0.02 (mean steps 199) ever {'success': 0.02}
+[04:05:33] BC_DONE
+[04:06:59] BC_DONE
+[04:07:55] BC_DONE
