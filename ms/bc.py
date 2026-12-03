@@ -54,6 +54,7 @@ def main():
     pol.mu.copy_(flat.mean(0)); pol.sd.copy_(sd.clamp_min(a.min_std))
     if a.weights:
         w = torch.from_numpy(np.load(a.weights).astype(np.float64)).to(dev)
+        w = w[: len(Xt)]  # with --n-demos, the first demonstrations' steps come first
         assert len(w) == len(Xt), (len(w), len(Xt))
         p = w / w.sum()
         C.log(f"weights: ESS% = {100.0 / (len(p) * float((p ** 2).sum())):.1f}")
