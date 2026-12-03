@@ -1,0 +1,40 @@
+{
+ "args": {
+  "task": "stack",
+  "tag": "short_uni_s0",
+  "policy": "mlp",
+  "hist": 20,
+  "k": 64,
+  "chunk": 16,
+  "width": 512,
+  "depth": 4,
+  "steps": 10000,
+  "batch": 512,
+  "lr": 0.0003,
+  "weights": null,
+  "min_std": 0.01,
+  "n_demos": null,
+  "eval_every": 1000000,
+  "n_eval": 300,
+  "seed": 0,
+  "device": "cuda:0"
+ },
+ "n_demos": 1000,
+ "n_steps": 145757,
+ "evals": [
+  {
+   "step": 10000,
+   "loss": 0.0005386603975639446,
+   "demo_mse": 0.0006559700705111027,
+   "success_rate": 0.21,
+   "n": 300,
+   "mean_steps": 186.10666666666665,
+   "ever": {
+    "is_cubaA_grasped": 0.9233333333333333,
+    "is_cubeA_on_cubeB": 0.36333333333333334,
+    "is_cubeA_static": 1.0,
+    "success": 0.21
+   }
+  }
+ ]
+}
