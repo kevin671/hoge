@@ -246,3 +246,17 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
 
 - 導入で「ペグの挿入は BC だと 5%」を精度の例として引くのは、避けたほうが安全です(上の 2)。
 - 「精密な作業では、正確に合わせてから入れるのではなく、触れながら直している」という観察は、設定(2.3 節の許容幅と、2.4 節の覆い)の説明に使えます。許容幅を「到着時のずれの上限」として定義すると、この作業には合いません。「探っている間に、正しい行動からどれだけ外れてよいか」として定義するほうが合います。
+
+## 2026-12-03 22:55 JST: SCRIM on the Policy Decorator code (StackCube)
+
+- Released Behavior Transformer, 200 episodes: StackCube 75.0% (paper 68), PegInsertionSide 18.0% (paper 26).
+- StackCube adversary (residual scale 0.005, 200k steps): success under the adversary 12-16%.
+- Criticality by time decile peaks at 80-90% of the demonstration (before placing), about 3-10% of the peak
+  before 70%. The paper's Fig. 6 (one demonstration, read by eye) peaks at step 102 of 123 (83%). Consistent.
+- Weights: ESS 44.7% as in the paper (temperature 2.138).
+- Uniform vs weighted training is NOT done. The A40 gives about 400 BeT iterations/min in total at batch 4096
+  (GPU-bound, N023), so four runs of 200k need 33 h. Jobs 131(c) and 090 were stopped; job 093 runs one seed each
+  (about 17 h), evaluation every 10k, and first measures action error vs criticality for the released policy.
+- PegInsertionSide adversary: stopped at 350k of 1M (it would have been cut by the time limit before saving);
+  job 132 runs it again.
+- Job 083 re-evaluations (own implementation): short_w_s1 27.7%.
