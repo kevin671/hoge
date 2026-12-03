@@ -120,3 +120,46 @@ global_step=955056, ep_return=0.00, ep_len=200, success=False
 -- 20:07:20
 ADV_EVAL step 900032 success under the adversary 0.0200 alpha 0.00001
 global_step=981760, ep_return=0.00, ep_len=200, success=False
+-- 20:17:20
+Q_EXPERT mean -0.121 min -1.471 max 0.084; by time decile [-0.016, -0.019, -0.022, -0.027, -0.032, -0.042, -0.054, -0.069, -0.147, -0.766]
+Q_EXPERT mean -0.121 min -1.471 max 0.084; by time decile [-0.016, -0.019, -0.022, -0.027, -0.032, -0.042, -0.054, -0.069, -0.147, -0.766]
+--
+ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
+global_step=200304, ep_return=0.00, ep_len=200, success=False
+global_step=200672, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 300032 success under the adversary 0.0400 alpha 0.00071
+global_step=300064, ep_return=0.00, ep_len=200, success=False
+global_step=300064, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 400000 success under the adversary 0.0200 alpha 0.00006
+global_step=400544, ep_return=0.00, ep_len=200, success=False
+global_step=400640, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 500032 success under the adversary 0.0200 alpha 0.00001
+global_step=500144, ep_return=0.00, ep_len=200, success=False
+global_step=500400, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 600000 success under the adversary 0.0200 alpha 0.00000
+global_step=600128, ep_return=0.00, ep_len=200, success=False
+global_step=600160, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 700032 success under the adversary 0.0200 alpha 0.00000
+global_step=700160, ep_return=0.00, ep_len=200, success=False
+global_step=700384, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 800000 success under the adversary 0.0000 alpha 0.00001
+global_step=800288, ep_return=0.00, ep_len=200, success=False
+global_step=800416, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 900032 success under the adversary 0.0200 alpha 0.00001
+global_step=900112, ep_return=0.00, ep_len=200, success=False
+global_step=900144, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 1000000 success under the adversary 0.0000 alpha 0.00000
+Loading HDF5 file data/PegInsertionSide/trajectory.h5
+Loaded
+--
+SCORES n 152796 mean 0.0034 p50 0.0003 p90 0.0074 p99 0.0651 frac<0 0.023
+SCORES by time decile [0.0001, 0.0001, 0.0001, 0.0002, 0.0005, 0.0004, 0.0005, 0.0018, 0.0104, 0.0191]
+Q_EXPERT mean -0.121 min -1.471 max 0.084; by time decile [-0.016, -0.019, -0.022, -0.027, -0.032, -0.042, -0.054, -0.069, -0.147, -0.766]
