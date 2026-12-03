@@ -5,3 +5,9 @@
 [06:11:22] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
 [06:11:37] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
 [06:12:06] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+---- 06:18:29
+[06:12:22] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[06:11:52] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[06:16:02] [stack_h20_c4] step 25000: loss 0.00014 success 0.06 (mean steps 196) ever {'is_cubaA_grasped': 0.77, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.06}
+[06:17:07] [stack_h20_c8] step 25000: loss 0.00015 success 0.22 (mean steps 185) ever {'is_cubaA_grasped': 0.95, 'is_cubeA_on_cubeB': 0.46, 'is_cubeA_static': 1.0, 'success': 0.22}
+[06:12:06] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
