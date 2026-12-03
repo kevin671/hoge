@@ -27,3 +27,32 @@
 [05:59:42] [stack_h20_300k] step 150000: loss 0.00001 success 0.05 (mean steps 196) ever {'is_cubaA_grasped': 0.75, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.05}
 [06:01:42] [stack_h20_300k_lr1e4] step 150000: loss 0.00001 success 0.04 (mean steps 197) ever {'is_cubaA_grasped': 0.74, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.04}
 [06:04:08] [stack_h20_300k_wide] step 150000: loss 0.00006 success 0.14 (mean steps 190) ever {'is_cubaA_grasped': 0.66, 'is_cubeA_on_cubeB': 0.26, 'is_cubeA_static': 1.0, 'success': 0.14}
+---- 06:10:03
+[06:07:56] [stack_h20_300k] step 200000: loss 0.00000 success 0.24 (mean steps 183) ever {'is_cubaA_grasped': 0.92, 'is_cubeA_on_cubeB': 0.41, 'is_cubeA_static': 1.0, 'success': 0.24}
+BrokenPipeError: [Errno 32] Broken pipe
+[06:04:08] [stack_h20_300k_wide] step 150000: loss 0.00006 success 0.14 (mean steps 190) ever {'is_cubaA_grasped': 0.66, 'is_cubeA_on_cubeB': 0.26, 'is_cubeA_static': 1.0, 'success': 0.14}
+==== all
+[2026-12-03 05:58:36.286] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[05:59:42] [stack_h20_300k] step 150000: loss 0.00001 success 0.05 (mean steps 196) ever {'is_cubaA_grasped': 0.75, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.05}
+[2026-12-03 06:06:53.308] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:06:53.309] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:06:54.299] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:07:56] [stack_h20_300k] step 200000: loss 0.00000 success 0.24 (mean steps 183) ever {'is_cubaA_grasped': 0.92, 'is_cubeA_on_cubeB': 0.41, 'is_cubeA_static': 1.0, 'success': 0.24}
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+--
+BrokenPipeError: [Errno 32] Broken pipe
+[2026-12-03 05:53:53.913] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[05:55:02] [stack_h20_300k_wide] step 100000: loss 0.00010 success 0.02 (mean steps 199) ever {'is_cubaA_grasped': 0.7, 'is_cubeA_on_cubeB': 0.15, 'is_cubeA_static': 1.0, 'success': 0.02}
+[2026-12-03 06:02:27.921] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:02:27.922] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:02:28.579] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:04:08] [stack_h20_300k_wide] step 150000: loss 0.00006 success 0.14 (mean steps 190) ever {'is_cubaA_grasped': 0.66, 'is_cubeA_on_cubeB': 0.26, 'is_cubeA_static': 1.0, 'success': 0.14}
