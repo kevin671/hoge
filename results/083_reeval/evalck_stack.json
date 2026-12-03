@@ -31,5 +31,16 @@
    "is_cubeA_static": 1.0,
    "success": 0.24333333333333335
   }
+ },
+ "short_w_s1": {
+  "success_rate": 0.27666666666666667,
+  "n": 300,
+  "mean_steps": 182.04,
+  "ever": {
+   "is_cubaA_grasped": 0.93,
+   "is_cubeA_on_cubeB": 0.54,
+   "is_cubeA_static": 1.0,
+   "success": 0.27666666666666667
+  }
  }
 }
