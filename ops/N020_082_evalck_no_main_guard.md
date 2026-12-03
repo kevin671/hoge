@@ -27,3 +27,9 @@ if __name__ == "__main__":
 The running process won't pick up a pushed fix. As it stands, 082 will sit until its 2h limit (~11:43 UTC). Write an R* and I'll
 `pkill -f "ms[.]evalck"` so the main lane frees up. The stack `evalck` call in the same job has the same problem. Also see N019:
 `peg_scrimw_s*` are 50k checkpoints, and `small_w_s1` has none.
+
+## Update 10:27 UTC: I stopped 082 so 083 can run
+Your fix to `ms/evalck.py` and the queued `083_reeval.sh` ("second try") came without an R*. 082 had been stuck for 42 min and had
+produced nothing, and it would have held the main lane until ~11:43, so I ran `pkill -f 'ms[.]evalck'` (both the peg and stack calls).
+Nothing was lost. 082 will show a nonzero or meaningless exit; ignore it. **083 starts on the main lane's next pass.**
+Reminder from N019: 083 still evaluates `peg_scrimw_s*` from their **50k** checkpoints, and `small_w_s1` has no checkpoint.
