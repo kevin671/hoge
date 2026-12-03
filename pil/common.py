@@ -82,6 +82,24 @@ def load_actor(path, device="cuda:0"):
     from src.behavior.diffusion import DiffusionPolicy
 
     ckpt = torch.load(path, map_location="cpu")
+    if isinstance(ckpt.get("config"), dict) and ckpt["config"].get("kind") == "pil_mlp":
+        from pil.mlp import MLPPolicy
+        from src.dataset.normalizer import LinearNormalizer
+
+        c = ckpt["config"]
+        norm = LinearNormalizer()
+        sd = ckpt["model_state_dict"]
+        import torch.nn as nn
+        for k, v in sd.items():  # keys look like normalizer.stats.<name>.<min|max>
+            if k.startswith("normalizer.stats."):
+                _, _, name, stat = k.split(".")
+                if name not in norm.stats:
+                    norm.stats[name] = nn.ParameterDict()
+                norm.stats[name][stat] = nn.Parameter(v.clone(), requires_grad=False)
+        actor = MLPPolicy(norm, c["obs_dim"], c["action_dim"], c["width"], c["depth"], device)
+        actor.load_state_dict(sd)
+        actor.eval()
+        return actor, OmegaConf.create(c)
     cfg = OmegaConf.create(ckpt["config"])
     OmegaConf.set_struct(cfg, False)
     # the same field fixes that src/eval/evaluate_model.py applies
@@ -118,9 +136,11 @@ def prep_obs(env, obs):
 
 def robot_state_6d(rs):
     """14-dim robot state (quaternion) -> 16-dim (6D rotation), as the policies use."""
+    if rs.shape[-1] != 14:
+        return rs
     from src.common.geometry import proprioceptive_quat_xyzw_to_rot_6d
 
-    return proprioceptive_quat_xyzw_to_rot_6d(rs) if rs.shape[-1] == 14 else rs
+    return proprioceptive_quat_xyzw_to_rot_6d(rs)
 
 
 @torch.no_grad()

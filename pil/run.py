@@ -49,6 +49,10 @@ class EMA:
 
 def weighted_loss(actor, batch):
     """Same loss as DiffusionPolicy.compute_loss, with a per-window weight."""
+    if hasattr(actor, "per_sample_loss"):  # per-step deterministic student
+        per = actor.per_sample_loss(batch)
+        w = batch["weight"]
+        return (per * w).sum() / w.sum(), per.detach()
     nact = batch["action"]
     obs_cond = actor._training_obs({"obs": batch["obs"].clone(), "action": nact}, flatten=actor.flatten_obs)
     noise = torch.randn_like(nact)
@@ -67,6 +71,12 @@ def demo_error(actor, chunks, n=4096, seed=0):
     student's sampled target position and the label, over the steps it would execute."""
     g = torch.Generator(device=chunks.dev); g.manual_seed(seed)
     b = chunks.sample(min(n, chunks.n_windows), generator=g)
+    if hasattr(actor, "per_sample_loss"):
+        act = actor.normalizer(actor.predict(b["obs"]), "action", forward=False)
+        e = (act[:, :3] - b["action_raw"][:, 0, :3]).norm(dim=-1) * 1e3
+        c = b["crit"] > 0
+        f = lambda x: float(x.mean()) if x.numel() else None
+        return dict(demo_err_mm=f(e), demo_err_mm_crit=f(e[c]), demo_err_mm_noncrit=f(e[~c]))
     nobs = actor._training_obs({"obs": b["obs"].clone()}, flatten=actor.flatten_obs)
     actor.prev_naction = None
     nact = actor._normalized_action(nobs)
@@ -118,7 +128,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", required=True)
     ap.add_argument("--teacher", required=True)
-    ap.add_argument("--template", required=True, help="checkpoint whose config defines the student architecture")
+    ap.add_argument("--template", default=None, help="checkpoint whose config defines the student architecture (chunked diffusion students)")
+    ap.add_argument("--student", choices=["diffusion", "mlp"], default="diffusion")
+    ap.add_argument("--width", type=int, default=1024)
+    ap.add_argument("--depth", type=int, default=4)
+    ap.add_argument("--start-delay", type=float, default=0.0, help="seconds to wait before creating the simulator (stagger parallel runs)")
     ap.add_argument("--clearance", default="orig")
     ap.add_argument("--randomness", default="low")
     ap.add_argument("--n-envs", type=int, default=512)
@@ -145,16 +159,23 @@ def main():
     dev = "cuda:0"
     W = Path(os.environ.get("WORK", "."))
     run_dir = W / "runs" / a.tag; run_dir.mkdir(parents=True, exist_ok=True)
+    time.sleep(a.start_delay)
     env = C.make_env(a.n_envs, a.clearance, a.randomness)
     teacher, tcfg = C.load_actor(a.teacher, dev)
 
-    from src.behavior import get_actor
-    tmpl = torch.load(a.template, map_location="cpu")
-    cfg = OmegaConf.create(tmpl["config"]); OmegaConf.set_struct(cfg, False)
-    cfg = OmegaConf.merge(cfg, OmegaConf.from_dotlist(a.override))
-    student = get_actor(cfg=cfg, device=dev)
-    student.normalizer.load_state_dict(teacher.normalizer.state_dict())  # one normaliser for every run
-    student.to(dev)
+    if a.student == "mlp":
+        from pil.mlp import MLPPolicy
+        import copy as _copy
+        student = MLPPolicy(_copy.deepcopy(teacher.normalizer), width=a.width, depth=a.depth, device=dev)
+        cfg = OmegaConf.create(dict(kind="pil_mlp", **student.cfg))
+    else:
+        from src.behavior import get_actor
+        tmpl = torch.load(a.template, map_location="cpu")
+        cfg = OmegaConf.create(tmpl["config"]); OmegaConf.set_struct(cfg, False)
+        cfg = OmegaConf.merge(cfg, OmegaConf.from_dotlist(a.override))
+        student = get_actor(cfg=cfg, device=dev)
+        student.normalizer.load_state_dict(teacher.normalizer.state_dict())  # one normaliser for every run
+        student.to(dev)
     n_par = sum(p.numel() for p in student.model.parameters())
     C.log(f"student {type(student).__name__}: {n_par/1e6:.1f}M params, obs_h={student.obs_horizon} pred_h={student.pred_horizon} act_h={student.action_horizon}")
 
@@ -191,6 +212,10 @@ def main():
             ema.swap_out(); student.train()
         log["evals"].append(m); save()
         torch.save({"config": OmegaConf.to_container(cfg, resolve=True), "model_state_dict": student.state_dict(), "step": step}, run_dir / "last.pt")
+        try:
+            m["git"] = os.popen(f"git -C {os.environ.get('REPO', '.')} rev-parse --short HEAD").read().strip()
+        except Exception:
+            pass
         C.log(f"[{a.tag}] step {step} ({phase}) n_ep {m['n_episodes']}: success {m['success_rate']:.3f} | demo err {m['demo_err_mm']:.2f} (crit {m['demo_err_mm_crit']}) | on-policy err {m['onpol_err_mm']:.2f} (crit {m['onpol_err_mm_crit']}) | gate lat p90 {m['gate'].get('lat_mm_p90')}")
         return m
 
