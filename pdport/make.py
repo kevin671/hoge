@@ -74,7 +74,21 @@ patch("offline/bet_maniskill2.py", "offline/bet_weighted.py", [
      "        # continue training from a released policy (its action clusters come with the weights)\n"
      "        _ck = torch.load(args.init_ckpt, weights_only=True)\n"
      "        _k = [k for k in ['ema_agent', 'agent'] if k in _ck][0]\n"
-     "        agent.load_state_dict(_ck[_k]); print('INIT from', args.init_ckpt, _k, flush=True)\n"),
+     "        agent.load_state_dict(_ck[_k]); print('INIT from', args.init_ckpt, _k, flush=True)\n"
+     "    if args.err_out:\n"
+     "        # paper Fig. 4: action error of the (loaded) policy at each demonstration state vs its criticality\n"
+     "        agent.eval(); _e = []\n"
+     "        with torch.no_grad():\n"
+     "            for _j in range(0, len(_OBS), 8192):\n"
+     "                _pa, _, _ = agent.net(_OBS[_j:_j + 8192].to(device), None, None)\n"
+     "                _e.append((_pa[:, -1] - _ACT[_j:_j + 8192, -1].to(device)).norm(dim=-1).cpu().numpy())\n"
+     "        _e = np.concatenate(_e); _out = {'err': _e}\n"
+     "        print('ERR n', len(_e), 'mean %.5f p50 %.5f p90 %.5f' % (_e.mean(), np.percentile(_e, 50), np.percentile(_e, 90)), flush=True)\n"
+     "        if args.scores:\n"
+     "            from scipy.stats import spearmanr\n"
+     "            _out['score'] = _g; _top = _g >= np.percentile(_g, 90)\n"
+     "            print('ERR_VS_CRIT spearman %.4f | mean err top-10%% critical %.5f, rest %.5f' % (spearmanr(_g, _e)[0], _e[_top].mean(), _e[~_top].mean()), flush=True)\n"
+     "        np.savez(args.err_out, **_out); sys.exit(0)\n"),
     ("    parser.add_argument(\"--total-iters\", type=int, default=200_000,",
      "    parser.add_argument(\"--init-ckpt\", type=str, default=None)\n"
      "    parser.add_argument(\"--total-iters\", type=int, default=200_000,"),
@@ -103,6 +117,13 @@ patch("offline/bet_maniskill2.py", "offline/bet_weighted.py", [
      "    _ACT = torch.stack([dataset.trajectories['actions'][i][s_:e_] for (i, s_, e_) in dataset.slices])\n"
      "    print('FAST loader: windows', tuple(_OBS.shape), tuple(_ACT.shape), flush=True)\n"
      "    train_dataloader = ({'observations': _OBS[_idx], 'actions': _ACT[_idx]} for _idx in batch_sampler)"),
+    ("    torch.backends.cudnn.deterministic = args.torch_deterministic\n",
+     "    torch.backends.cudnn.deterministic = args.torch_deterministic\n"
+     "    torch.backends.cuda.matmul.allow_tf32 = True; torch.backends.cudnn.allow_tf32 = True\n"),
+    ("    parser.add_argument(\"--output-dir\", type=str, default='output')",
+     "    parser.add_argument(\"--err-out\", type=str, default=None)\n"
+     "    parser.add_argument(\"--output-dir\", type=str, default='output')"),
+    ("import argparse\n", "import argparse\nimport sys\n"),
     ("            sr = np.mean(result['success'])\n",
      "            sr = np.mean(result['success'])\n            print(f'EVAL iter {cur_iter} success {sr:.4f} over {len(result[\"success\"])}', flush=True)\n"),
 ])
