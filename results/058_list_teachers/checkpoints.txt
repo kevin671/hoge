@@ -1,0 +1,16 @@
+checkpoints/bc/factory_peg_hole/low/actor_chkpt.pt	108MB
+checkpoints/bc/lamp/low/actor_chkpt.pt	263MB
+checkpoints/bc/lamp/med/actor_chkpt.pt	263MB
+checkpoints/bc/mug_rack/low/actor_chkpt.pt	65MB
+checkpoints/bc/one_leg/low/actor_chkpt.pt	793MB
+checkpoints/bc/one_leg/med/actor_chkpt.pt	264MB
+checkpoints/bc/round_table/low/actor_chkpt.pt	263MB
+checkpoints/bc/round_table/med/actor_chkpt.pt	263MB
+checkpoints/rppo/factory_peg_hole/low/actor_chkpt.pt	38MB
+checkpoints/rppo/lamp/low/actor_chkpt.pt	265MB
+checkpoints/rppo/lamp/med/actor_chkpt.pt	265MB
+checkpoints/rppo/mug_rack/low/actor_chkpt.pt	24MB
+checkpoints/rppo/one_leg/low/actor_chkpt.pt	266MB
+checkpoints/rppo/one_leg/med/actor_chkpt.pt	266MB
+checkpoints/rppo/round_table/low/actor_chkpt.pt	265MB
+checkpoints/rppo/round_table/med/actor_chkpt.pt	265MB

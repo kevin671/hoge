@@ -1,0 +1,21 @@
+n checkpoints: 16
+  checkpoints/bc/factory_peg_hole/low/actor_chkpt.pt 108MB
+  checkpoints/bc/lamp/low/actor_chkpt.pt 263MB
+  checkpoints/bc/lamp/med/actor_chkpt.pt 263MB
+  checkpoints/bc/mug_rack/low/actor_chkpt.pt 65MB
+  checkpoints/bc/one_leg/low/actor_chkpt.pt 793MB
+  checkpoints/bc/one_leg/med/actor_chkpt.pt 264MB
+  checkpoints/bc/round_table/low/actor_chkpt.pt 263MB
+  checkpoints/bc/round_table/med/actor_chkpt.pt 263MB
+  checkpoints/rppo/factory_peg_hole/low/actor_chkpt.pt 38MB
+  checkpoints/rppo/lamp/low/actor_chkpt.pt 265MB
+  checkpoints/rppo/lamp/med/actor_chkpt.pt 265MB
+  checkpoints/rppo/mug_rack/low/actor_chkpt.pt 24MB
+  checkpoints/rppo/one_leg/low/actor_chkpt.pt 266MB
+  checkpoints/rppo/one_leg/med/actor_chkpt.pt 266MB
+  checkpoints/rppo/round_table/low/actor_chkpt.pt 265MB
+  checkpoints/rppo/round_table/med/actor_chkpt.pt 265MB
+downloaded /workspace/pil/ckpt/bc/lamp/low/actor_chkpt.pt | keys ['normalizer.stats.parts_poses.max', 'normalizer.stats.parts_poses.min', 'normalizer.stats.robot_state.max', 'normalizer.stats.robot_state.min', 'normalizer.stats.action.max', 'normalizer.stats.action.min', 'model.mid_modules.0.blocks.0.block.0.weight', 'model.mid_modules.0.blocks.0.block.0.bias'] | parts_poses_dim 28 | actor diffusion pred_h 32 | best None
+downloaded /workspace/pil/ckpt/bc/one_leg/low/actor_chkpt.pt | keys ['model_state_dict', 'best_test_loss', 'best_success_rate', 'epoch', 'global_step', 'actor_optimizer_state_dict', 'actor_scheduler_state_dict', 'config'] | parts_poses_dim 42 | actor diffusion pred_h 32 | best 0.494140625
+downloaded /workspace/pil/ckpt/rppo/lamp/low/actor_chkpt.pt | keys ['model_state_dict', 'optimizer_actor_state_dict', 'optimizer_critic_state_dict', 'scheduler_actor_state_dict', 'scheduler_critic_state_dict', 'config', 'success_rate', 'success_timesteps_share'] | parts_poses_dim 28 | actor diffusion pred_h 32 | best None
+downloaded /workspace/pil/ckpt/rppo/one_leg/low/actor_chkpt.pt | keys ['model_state_dict', 'optimizer_actor_state_dict', 'optimizer_critic_state_dict', 'scheduler_actor_state_dict', 'scheduler_critic_state_dict', 'config', 'success_rate', 'success_timesteps_share'] | parts_poses_dim 42 | actor diffusion pred_h 32 | best None
