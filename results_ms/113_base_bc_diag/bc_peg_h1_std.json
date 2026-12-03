@@ -29,6 +29,17 @@
    "ever": {
     "success": 0.0
    }
+  },
+  {
+   "step": 40000,
+   "loss": 4.232653385997764e-05,
+   "demo_mse": 4.0694565541343763e-05,
+   "success_rate": 0.0,
+   "n": 100,
+   "mean_steps": 200.0,
+   "ever": {
+    "success": 0.0
+   }
   }
  ]
 }
