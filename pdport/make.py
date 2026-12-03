@@ -68,6 +68,16 @@ patch("offline/bet_maniskill2.py", "offline/bet_weighted.py", [
      "    parser.add_argument(\"--num-demo-traj\", type=int, default=None)\n"
      "    parser.add_argument(\"--scores\", type=str, default=None, help=\"npz from scrim_bet.py; sample windows by criticality\")\n"
      "    parser.add_argument(\"--ess\", type=float, default=44.7, help=\"target effective sample size, percent\")"),
+    ("    agent.net._fit_kmeans_from_action_dataset(action_dataset)\n    model = agent\n",
+     "    agent.net._fit_kmeans_from_action_dataset(action_dataset)\n    model = agent\n"
+     "    if args.init_ckpt:\n"
+     "        # continue training from a released policy (its action clusters come with the weights)\n"
+     "        _ck = torch.load(args.init_ckpt, weights_only=True)\n"
+     "        _k = [k for k in ['ema_agent', 'agent'] if k in _ck][0]\n"
+     "        agent.load_state_dict(_ck[_k]); print('INIT from', args.init_ckpt, _k, flush=True)\n"),
+    ("    parser.add_argument(\"--total-iters\", type=int, default=200_000,",
+     "    parser.add_argument(\"--init-ckpt\", type=str, default=None)\n"
+     "    parser.add_argument(\"--total-iters\", type=int, default=200_000,"),
     ("    sampler = RandomSampler(dataset, replacement=False)",
      "    if args.scores:\n"
      "        from torch.utils.data import WeightedRandomSampler\n"
