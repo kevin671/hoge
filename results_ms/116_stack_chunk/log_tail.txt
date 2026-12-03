@@ -53,3 +53,50 @@
 [06:37:32] BC_DONE
 [06:38:13] BC_DONE
 [06:35:03] [stack_h2_c8] step 75000: loss 0.00002 success 0.36 (mean steps 175) ever {'is_cubaA_grasped': 0.87, 'is_cubeA_on_cubeB': 0.7, 'is_cubeA_static': 1.0, 'success': 0.36}
+---- 06:42:30
+[06:41:51] BC_DONE
+[06:39:42] BC_DONE
+[06:37:32] BC_DONE
+[06:38:13] BC_DONE
+[06:41:52] BC_DONE
+==== all
+--
+[06:35:04] [stack_h1_c16] step 75000: loss 0.00004 success 0.30 (mean steps 179) ever {'is_cubaA_grasped': 0.84, 'is_cubeA_on_cubeB': 0.52, 'is_cubeA_static': 1.0, 'success': 0.3}
+[2026-12-03 06:40:10.920] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:40:10.922] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:40:11.314] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:41:51] [stack_h1_c16] step 100000: loss 0.00003 success 0.33 (mean steps 177) ever {'is_cubaA_grasped': 0.86, 'is_cubeA_on_cubeB': 0.54, 'is_cubeA_static': 1.0, 'success': 0.33}
+[06:41:51] BC_DONE
+--
+[06:33:00] [stack_h20_c16] step 75000: loss 0.00001 success 0.57 (mean steps 164) ever {'is_cubaA_grasped': 0.96, 'is_cubeA_on_cubeB': 0.76, 'is_cubeA_static': 1.0, 'success': 0.57}
+[2026-12-03 06:38:50.107] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:38:50.108] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:38:50.624] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:39:42] [stack_h20_c16] step 100000: loss 0.00001 success 0.58 (mean steps 163) ever {'is_cubaA_grasped': 0.96, 'is_cubeA_on_cubeB': 0.79, 'is_cubeA_static': 1.0, 'success': 0.58}
+[06:39:42] BC_DONE
+--
+[06:30:36] [stack_h20_c4] step 75000: loss 0.00001 success 0.40 (mean steps 172) ever {'is_cubaA_grasped': 0.92, 'is_cubeA_on_cubeB': 0.63, 'is_cubeA_static': 1.0, 'success': 0.4}
+[2026-12-03 06:36:18.623] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:36:18.626] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:36:20.521] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:37:32] [stack_h20_c4] step 100000: loss 0.00000 success 0.37 (mean steps 175) ever {'is_cubaA_grasped': 0.92, 'is_cubeA_on_cubeB': 0.6, 'is_cubeA_static': 1.0, 'success': 0.37}
+[06:37:32] BC_DONE
+--
+[06:31:16] [stack_h20_c8] step 75000: loss 0.00001 success 0.40 (mean steps 173) ever {'is_cubaA_grasped': 0.97, 'is_cubeA_on_cubeB': 0.59, 'is_cubeA_static': 1.0, 'success': 0.4}
+[2026-12-03 06:37:10.781] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:37:10.782] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:37:12.776] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:38:13] [stack_h20_c8] step 100000: loss 0.00001 success 0.47 (mean steps 169) ever {'is_cubaA_grasped': 0.94, 'is_cubeA_on_cubeB': 0.64, 'is_cubeA_static': 1.0, 'success': 0.47}
+[06:38:13] BC_DONE
+--
+[06:35:03] [stack_h2_c8] step 75000: loss 0.00002 success 0.36 (mean steps 175) ever {'is_cubaA_grasped': 0.87, 'is_cubeA_on_cubeB': 0.7, 'is_cubeA_static': 1.0, 'success': 0.36}
+[2026-12-03 06:40:18.501] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 06:40:18.501] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 06:40:20.293] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[06:41:52] [stack_h2_c8] step 100000: loss 0.00001 success 0.35 (mean steps 175) ever {'is_cubaA_grasped': 0.86, 'is_cubeA_on_cubeB': 0.69, 'is_cubeA_static': 1.0, 'success': 0.35}
+[06:41:52] BC_DONE
