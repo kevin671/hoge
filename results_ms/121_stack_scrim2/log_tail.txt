@@ -7,3 +7,4 @@
 [08:13:50] [stack_scrim2] 100000/200000: success under the adversary 0.10 over 104 episodes, alpha 0.0015
 [08:17:42] [stack_scrim2] 120000/200000: success under the adversary 0.13 over 105 episodes, alpha 0.0008
 [08:25:17] [stack_scrim2] 160000/200000: success under the adversary 0.24 over 109 episodes, alpha 0.0004
+[08:28:55] [stack_scrim2] 180000/200000: success under the adversary 0.18 over 109 episodes, alpha 0.0003
