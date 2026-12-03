@@ -1,0 +1,40 @@
+{
+ "args": {
+  "task": "stack",
+  "tag": "stack_scrimw_s1",
+  "policy": "mlp",
+  "hist": 20,
+  "k": 64,
+  "chunk": 16,
+  "width": 512,
+  "depth": 4,
+  "steps": 100000,
+  "batch": 512,
+  "lr": 0.0003,
+  "weights": "/workspace/pil/ms2/runs/stack_scrim/weights_ess44.7.npy",
+  "min_std": 0.01,
+  "n_demos": null,
+  "eval_every": 50000,
+  "n_eval": 300,
+  "seed": 1,
+  "device": "cuda:0"
+ },
+ "n_demos": 1000,
+ "n_steps": 145757,
+ "evals": [
+  {
+   "step": 50000,
+   "loss": 5.596491837377471e-05,
+   "demo_mse": 3.0194172722985968e-05,
+   "success_rate": 0.4633333333333333,
+   "n": 300,
+   "mean_steps": 170.18666666666667,
+   "ever": {
+    "is_cubaA_grasped": 0.92,
+    "is_cubeA_on_cubeB": 0.6366666666666667,
+    "is_cubeA_static": 1.0,
+    "success": 0.4633333333333333
+   }
+  }
+ ]
+}
