@@ -1,0 +1,8 @@
+0a9dd0e
+wrote online/scrim_bet.py
+wrote offline/bet_weighted.py
+== (a) released policy: action error vs criticality
+INIT from checkpoints/bet_StackCube/checkpoints/best.pt agent
+ERR n 122361 mean 0.00331 p50 0.00221 p90 0.00731
+ERR_VS_CRIT spearman 0.1878 | mean err top-10% critical 0.00574, rest 0.00304
+== (b) training
