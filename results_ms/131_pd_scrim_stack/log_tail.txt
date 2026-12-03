@@ -6,3 +6,5 @@ wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
 == (a) released base policies
 BASE_EVAL success 0.7500 over 200 episodes
+BASE_EVAL success 0.1800 over 200 episodes
+== (b) adversaries
