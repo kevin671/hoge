@@ -92,3 +92,23 @@ ce660dd
 [08:34:41] SCRIM_DONE
 jobs/081_peg_scrim.sh: line 20: 389218 Killed                  python -m ms.bc --task peg --tag peg_scrimw_s$s --hist 20 --steps 100000 --eval-every 50000 --n-eval 300 --seed $s --weights "$MS_RUNS/peg_scrim/weights_ess69.7.npy" > "${L}_w_s$s.log" 2>&1
 jobs/081_peg_scrim.sh: line 20: 389234 Killed                  python -m ms.bc --task peg --tag peg_scrimw_s$s --hist 20 --steps 100000 --eval-every 50000 --n-eval 300 --seed $s --weights "$MS_RUNS/peg_scrim/weights_ess69.7.npy" > "${L}_w_s$s.log" 2>&1
+## /workspace/pil/logs/081_peg_scrim_uni_s0.log
+[2026-12-03 09:27:07.514] [svulkan2] [warning] Continue without GLFW.
+--
+[09:30:11] [peg_uni_s0] step 100000: loss 0.00000 success 0.35 (mean steps 183) ever {'success': 0.35}
+[09:30:11] BC_DONE
+## /workspace/pil/logs/081_peg_scrim_uni_s1.log
+[2026-12-03 09:28:41.097] [svulkan2] [warning] Continue without GLFW.
+--
+[09:31:01] [peg_uni_s1] step 100000: loss 0.00000 success 0.39 (mean steps 182) ever {'success': 0.39}
+[09:31:01] BC_DONE
+## /workspace/pil/logs/081_peg_scrim_w_s0.log
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+## /workspace/pil/logs/081_peg_scrim_w_s1.log
+--
+BrokenPipeError: [Errno 32] Broken pipe
+/workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
