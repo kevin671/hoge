@@ -29,3 +29,8 @@ BlockingIOError: [Errno 11] Resource temporarily unavailable
 [02:42:58] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
 BlockingIOError: [Errno 11] Resource temporarily unavailable
 [02:42:48] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+---- 02:56:56
+[02:42:53] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
+[02:42:58] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+[02:42:48] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
