@@ -11,3 +11,7 @@
 [05:43:50] [stack_h20_300k] step 50000: loss 0.00018 success 0.04 (mean steps 197) ever {'is_cubaA_grasped': 0.66, 'is_cubeA_on_cubeB': 0.08, 'is_cubeA_static': 1.0, 'success': 0.04}
 [05:46:43] [stack_h20_300k_lr1e4] step 50000: loss 0.00014 success 0.00 (mean steps 200) ever {'is_cubaA_grasped': 0.32, 'is_cubeA_on_cubeB': 0.01, 'is_cubeA_static': 1.0, 'success': 0.0}
 [05:46:47] [stack_h20_300k_wide] step 50000: loss 0.00022 success 0.01 (mean steps 199) ever {'is_cubaA_grasped': 0.51, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.01}
+---- 05:54:02
+[05:51:54] [stack_h20_300k] step 100000: loss 0.00002 success 0.16 (mean steps 189) ever {'is_cubaA_grasped': 0.81, 'is_cubeA_on_cubeB': 0.26, 'is_cubeA_static': 1.0, 'success': 0.16}
+[05:53:51] [stack_h20_300k_lr1e4] step 100000: loss 0.00003 success 0.04 (mean steps 197) ever {'is_cubaA_grasped': 0.64, 'is_cubeA_on_cubeB': 0.06, 'is_cubeA_static': 1.0, 'success': 0.04}
+[05:46:47] [stack_h20_300k_wide] step 50000: loss 0.00022 success 0.01 (mean steps 199) ever {'is_cubaA_grasped': 0.51, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.01}
