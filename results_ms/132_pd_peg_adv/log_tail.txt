@@ -9,3 +9,4 @@ wrote offline/bet_weighted.py
 -- 13:37:19 waiting for 090
 -- 13:42:19 waiting for 090
 -- 13:47:19 waiting for 090
+-- 13:57:19
