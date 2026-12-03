@@ -1,0 +1,13 @@
+{
+ "short_uni_s0": {
+  "success_rate": 0.21,
+  "n": 300,
+  "mean_steps": 186.10666666666665,
+  "ever": {
+   "is_cubaA_grasped": 0.9233333333333333,
+   "is_cubeA_on_cubeB": 0.36333333333333334,
+   "is_cubeA_static": 1.0,
+   "success": 0.21
+  }
+ }
+}
