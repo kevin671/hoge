@@ -1,197 +1,3 @@
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
-Traceback (most recent call last):
-Traceback (most recent call last):
-    raise RuntimeError('''
-RuntimeError: 
     raise RuntimeError('''
 RuntimeError: 
 Traceback (most recent call last):
@@ -297,4 +103,198 @@ Traceback (most recent call last):
     raise RuntimeError('''
 RuntimeError: 
 Traceback (most recent call last):
-    raise RuntimeErro
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+Traceback (most recent call last):
+    raise RuntimeError('''
+RuntimeError: 
+[2026-12-03 10:16:18.562] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:18.562] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:18.610] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:18.610] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:20.012] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:20.012] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:21.396] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:21.396] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:21.416] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:21.416] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:22.207] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:22.207] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:26.398] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:26.398] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:26.606] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:26.606] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:27.907] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:27.907] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:28.812] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:28.812] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:29.195] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:29.195] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:29.439] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:29.439] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:32.791] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:32.791] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:39.474] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:39.474] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:40.186] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:40.186] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:40.703] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:40.703] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:41.402] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:41.402] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:42.110] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:42.110] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:44.480] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:44.480] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:16:45.389] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:16:45.389] [svulkan2] [warning] Continue without GLFW.
+[10:18:31] [peg_uni_s0] success 0.350 over 300 ({'success': 0.35})
+[2026-12-03 10:18:58.579] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:18:58.579] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:18:59.584] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:18:59.584] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:18:59.586] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:18:59.586] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:18:59.888] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:18:59.888] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:18:59.989] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 10:18:59.989] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 10:18:59.993] [svulkan2] [error] GLFW error: X11: The DISPLAY environment
