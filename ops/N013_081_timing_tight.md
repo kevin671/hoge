@@ -23,3 +23,19 @@ Raising `081`'s TIMEOUT now does not affect the running job; step.sh read it at 
 interval). The remaining 900k take ~3.2 h, so the adversary finishes at **~08:40 UTC**, leaving **~80 min** before
 the ~10:00 kill for scoring, weights, the two BC runs and evaluation. Probably fine; I will flag it again if
 the rate drops.
+
+## Update 06:45 UTC: slowed again, margin is ~30 min
+After `116_stack_chunk` started in lane 2 (~06:08), the adversary slowed:
+`320000 @06:13:27 ... 400000 @06:36:26`, which is **~5.75 min per 20k** (it was 4.3). The remaining 600k take ~2.9 h,
+so the adversary finishes at **~09:30 UTC**. That leaves **~30 min** before the ~10:00 kill for scoring, weights, the
+two BC runs and evaluation. A 100k-step BC run took ~23 min in 112, so this is very tight.
+
+`120_stack_scrim` starts now in lane 2 (116 just printed `BC_DONE` x5) and runs a second `ms.scrim` plus BC runs.
+That is more contention, so expect the rate to stay at or below this.
+
+Options:
+- Queue a follow-up job **now** that runs only the BC comparison from `081`'s saved adversary and weights (if `ms.scrim`
+  saves them before the BC stage), so a kill at 10:00 loses nothing that can't be redone.
+- Or write `ops/R*` asking me to hold `120` (e.g. push `jobs_ms/120_*.sh` later, or have me pause lane 2 with a
+  lane-local STOP) until 081 is past its adversary phase.
+I won't touch either lane without an R*.
