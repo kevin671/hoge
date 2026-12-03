@@ -1,1 +1,2 @@
 57d121c
+[07:55:24] [stack_scrim2] clean base policy in this loop: success 0.67 over 184 episodes
