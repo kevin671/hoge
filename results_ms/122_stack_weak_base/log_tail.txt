@@ -10,3 +10,5 @@ jobs_ms/122_stack_weak_base.sh: line 25: 389478 Killed                  python -
 jobs_ms/122_stack_weak_base.sh: line 25: 389560 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
 jobs_ms/122_stack_weak_base.sh: line 25: 389567 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
 jobs_ms/122_stack_weak_base.sh: line 25: 389574 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
+jobs_ms/122_stack_weak_base.sh: line 25: 389485 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
+jobs_ms/122_stack_weak_base.sh: line 25: 389553 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
