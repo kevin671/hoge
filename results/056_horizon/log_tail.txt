@@ -58,3 +58,21 @@ Total parameters: 8.98M
 [01:18:10] [orig_dagger_n1000_ah1] round 0: success 0.607  (732 env-steps/s, 140s)
 [01:18:10] [orig_dagger_n1000_ah1] orig: success 0.607; gate(all) {'n': 512, 'dx_mm_std': 2.8628697798412155, 'dy_mm_std': 1.8253769712755588, 'dx_mm_mean': -0.7616705458538878, 'dy_mm_mean': 1.0075397062774485, 'lat_mm_p50': 2.7781342604447077, 'lat_mm_p90': 
 [01:18:10] EVAL_DONE
+exit 0
+Total parameters: 8.98M
+--
+[01:20:46] [orig_wbc10_n1000_ah4] loaded /workspace/pil/runs/orig_wbc10_n1000/last.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=4
+[01:22:45] [orig_wbc10_n1000_ah4] round 0: success 0.096  (866 env-steps/s, 118s)
+[01:22:45] [orig_wbc10_n1000_ah4] orig: success 0.096; gate(all) {'n': 385, 'dx_mm_std': 6.446617929456239, 'dy_mm_std': 4.314528824356391, 'dx_mm_mean': 1.0739815094058986, 'dy_mm_mean': 4.771176994856911, 'lat_mm_p50': 8.617201133118757, 'lat_mm_p90': 12.999
+Total parameters: 8.98M
+--
+[01:22:45] [orig_wbc10_n1000_ah2] loaded /workspace/pil/runs/orig_wbc10_n1000/last.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=2
+[01:24:51] [orig_wbc10_n1000_ah2] round 0: success 0.100  (814 env-steps/s, 126s)
+[01:24:51] [orig_wbc10_n1000_ah2] orig: success 0.100; gate(all) {'n': 355, 'dx_mm_std': 6.0765350730566565, 'dy_mm_std': 4.384640547552402, 'dx_mm_mean': 0.26573461059669906, 'dy_mm_mean': 4.09362545218389, 'lat_mm_p50': 7.782971400831231, 'lat_mm_p90': 12.20
+Total parameters: 8.98M
+--
+[01:24:51] [orig_wbc10_n1000_ah1] loaded /workspace/pil/runs/orig_wbc10_n1000/last.pt: DiffusionPolicy, obs_h=1 pred_h=32 act_h=1
+[01:27:20] [orig_wbc10_n1000_ah1] round 0: success 0.104  (687 env-steps/s, 149s)
+[01:27:20] [orig_wbc10_n1000_ah1] orig: success 0.104; gate(all) {'n': 338, 'dx_mm_std': 6.459958238767908, 'dy_mm_std': 4.498309205395315, 'dx_mm_mean': -0.15987336195764235, 'dy_mm_mean': 4.275680228038592, 'lat_mm_p50': 8.522124620984453, 'lat_mm_p90': 12.8
+[01:27:20] EVAL_DONE
+14
