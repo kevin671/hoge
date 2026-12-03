@@ -24,6 +24,14 @@
    "success_rate": 0.0,
    "n": 100,
    "mean_steps": 200.0
+  },
+  {
+   "step": 50000,
+   "loss": 7.732720130206871e-05,
+   "demo_mse": 8.600990258855745e-05,
+   "success_rate": 0.0,
+   "n": 100,
+   "mean_steps": 200.0
   }
  ]
 }
