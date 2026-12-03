@@ -168,9 +168,16 @@ def main():
     ep_succ, ep_n, last_log, stats = 0, 0, 0, []
     run = Path(os.environ.get("MS_RUNS", ".")) / a.tag; run.mkdir(parents=True, exist_ok=True)
 
-    def base_act(hists):
+    runner = C.Runner(pi, a.n_envs)
+
+    def base_act(hists, peek=False):
+        """Base action for every environment. peek=True: what the base policy would do at these
+        states without consuming its queued chunk (used only for the bootstrap target)."""
         with torch.no_grad():
-            return pi.act(torch.from_numpy(np.stack([np.stack(h[-H:]) for h in hists])).to(dev))
+            if peek:
+                fresh = pi.act(torch.from_numpy(np.stack([np.stack(h[-H:]) for h in hists])).to(dev))
+                return torch.stack([(q[0].to(dev) if q else fresh[i]) for i, q in enumerate(runner.q)])
+            return runner(hists, dev).to(dev)
 
     ab = base_act(hist)
     # sanity check: the undisturbed base policy in exactly this loop
@@ -178,6 +185,8 @@ def main():
     while c < a.clean_steps:
         o2, succ, done = env.step(ab.cpu().numpy())
         h2 = [h + [o] for h, o in zip(hist, o2)]
+        for i in np.where(done)[0]:
+            runner.reset(i)
         hist = [([env.obs[i]] * H if done[i] else h2[i][-H:]) for i in range(len(o2))]
         ab = base_act(hist); cs += int(succ.sum()); cn += int(done.sum()); c += len(o2)
     clean = cs / max(cn, 1)
@@ -191,7 +200,7 @@ def main():
         o2, succ, done = env.step(act.cpu().numpy())
         # base action at the true next state (needed for the bootstrap target)
         h2 = [h + [o] for h, o in zip(hist, o2)]
-        ab2 = base_act(h2)
+        ab2 = base_act(h2, peek=True)
         k = len(s)
         B["s"][n:n + k] = s; B["ab"][n:n + k] = ab; B["dl"][n:n + k] = act - ab  # store the clipped residual
         B["r"][n:n + k] = torch.from_numpy(-succ.astype(np.float32)).to(dev)
@@ -199,6 +208,8 @@ def main():
         B["s2"][n:n + k] = torch.from_numpy(o2).to(dev); B["ab2"][n:n + k] = ab2
         n += k
         ep_succ += int(succ.sum()); ep_n += int(done.sum())
+        for i in np.where(done)[0]:
+            runner.reset(i)
         hist = [([env.obs[i]] * H if done[i] else h2[i][-H:]) for i in range(k)]
         ab = base_act(hist)
         if n >= a.warmup:

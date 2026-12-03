@@ -47,23 +47,62 @@ class Policy(nn.Module):
     """Deterministic policy on a window of the last H observations (zero-padded at episode start
     by repeating the first observation). Normalisation statistics are stored in the module."""
 
-    def __init__(self, obs_dim, act_dim, hist=1, width=512, depth=4):
+    def __init__(self, obs_dim, act_dim, hist=1, width=512, depth=4, chunk=1):
         super().__init__()
-        self.hist, self.obs_dim, self.act_dim = hist, obs_dim, act_dim
+        self.hist, self.obs_dim, self.act_dim, self.chunk = hist, obs_dim, act_dim, chunk
         self.register_buffer("mu", torch.zeros(obs_dim)); self.register_buffer("sd", torch.ones(obs_dim))
         layers, d = [], obs_dim * hist
         for _ in range(depth):
             layers += [nn.Linear(d, width), nn.Mish()]; d = width
-        self.net = nn.Sequential(*layers, nn.Linear(d, act_dim))
-        self.cfg = dict(obs_dim=obs_dim, act_dim=act_dim, hist=hist, width=width, depth=depth)
+        self.net = nn.Sequential(*layers, nn.Linear(d, act_dim * chunk))
+        self.cfg = dict(obs_dim=obs_dim, act_dim=act_dim, hist=hist, width=width, depth=depth, chunk=chunk)
 
-    def forward(self, obs_hist):  # (B, H, D) raw observations
+    def forward(self, obs_hist):  # (B, H, D) raw observations -> (B, A) or, with chunks, (B, K, A)
         x = (obs_hist - self.mu) / self.sd
-        return self.net(x.flatten(1))
+        y = self.net(x.flatten(1))
+        return y if self.chunk == 1 else y.view(len(y), self.chunk, self.act_dim)
 
     @torch.no_grad()
     def act(self, obs_hist):
-        return self.forward(obs_hist).clamp(-1, 1)
+        """The next action only (the first of the chunk)."""
+        y = self.forward(obs_hist).clamp(-1, 1)
+        return y if self.chunk == 1 else y[:, 0]
+
+    @torch.no_grad()
+    def act_chunk(self, obs_hist):
+        """(B, K, A): the actions to execute before looking again."""
+        y = self.forward(obs_hist).clamp(-1, 1)
+        return y[:, None] if self.chunk == 1 else y
+
+
+def chunk_targets(eps, chunk):
+    """(M, K, A): the next K demonstrated actions at every step, padded by repeating the last one."""
+    out = []
+    for e in eps:
+        a = e["act"]
+        pa = np.concatenate([a, np.repeat(a[-1:], chunk - 1, axis=0)], axis=0)
+        out.append(pa[np.arange(len(a))[:, None] + np.arange(chunk)[None]])
+    return np.concatenate(out)
+
+
+class Runner:
+    """Executes a policy on n parallel environments, re-querying it only when an environment's
+    queue of chunked actions is empty. For chunk=1 this is plain closed-loop control."""
+
+    def __init__(self, pol, n):
+        self.pol, self.q = pol, [[] for _ in range(n)]
+
+    def reset(self, i):
+        self.q[i] = []
+
+    def __call__(self, hists, device="cpu"):
+        need = [i for i, q in enumerate(self.q) if not q]
+        if need:
+            x = torch.from_numpy(np.stack([np.stack(hists[i][-self.pol.hist:]) for i in need])).to(device)
+            ch = self.pol.act_chunk(x) if hasattr(self.pol, "act_chunk") else self.pol.act(x)[:, None]
+            for i, c in zip(need, ch):
+                self.q[i] = list(c)
+        return torch.stack([q.pop(0) for q in self.q])
 
 
 def windows(eps, hist, seq=False):
@@ -115,8 +154,9 @@ def _worker(args):
         o, _ = env.reset(seed=int(s))
         h = [o.astype(np.float32)] * pol.hist
         succ, steps, ever = False, 0, {}
+        run = Runner(pol, 1)
         while True:
-            a = pol.act(torch.from_numpy(np.stack(h[-pol.hist:]))[None])[0].numpy()
+            a = run([h])[0].numpy()
             if noise > 0:
                 a = np.clip(a + rng.uniform(-noise, noise, size=a.shape), -1, 1)
             o, r, term, trunc, info = env.step(a)

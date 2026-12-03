@@ -20,6 +20,7 @@ def main():
     ap.add_argument("--policy", choices=["mlp", "bet"], default="mlp")
     ap.add_argument("--hist", type=int, default=1)
     ap.add_argument("--k", type=int, default=64)
+    ap.add_argument("--chunk", type=int, default=1, help="predict and execute this many actions at a time (MLP only)")
     ap.add_argument("--width", type=int, default=512)
     ap.add_argument("--depth", type=int, default=4)
     ap.add_argument("--steps", type=int, default=100_000)
@@ -38,13 +39,15 @@ def main():
     X, Y, E, T = C.windows(eps, a.hist, seq=(a.policy == "bet"))
     C.log(f"{a.task}: {len(eps)} demos, {len(X)} steps, obs {X.shape[-1]}, act {Y.shape[-1]}, mean length {len(X)/len(eps):.1f}")
     dev = a.device
+    if a.policy == "mlp" and a.chunk > 1:
+        Y = C.chunk_targets(eps, a.chunk)
     Xt, Yt = torch.from_numpy(X).to(dev), torch.from_numpy(Y).to(dev)
     if a.policy == "bet":
         from ms.bet import BeT
         pol = BeT(X.shape[-1], Y.shape[-1], a.hist, a.k).to(dev)
         pol.fit_actions(Yt[:, -1])
     else:
-        pol = C.Policy(X.shape[-1], Y.shape[-1], a.hist, a.width, a.depth).to(dev)
+        pol = C.Policy(X.shape[-1], Y.shape[-1], a.hist, a.width, a.depth, a.chunk).to(dev)
     flat = Xt[:, -1]
     sd = flat.std(0)
     C.log(f"obs std: min {float(sd.min()):.2e}, dims below 1e-2: {int((sd < 1e-2).sum())} of {len(sd)}")
@@ -56,8 +59,8 @@ def main():
         C.log(f"weights: ESS% = {100.0 / (len(p) * float((p ** 2).sum())):.1f}")
     else:
         p = None
-    predict = (lambda x: pol.act_mode(x)) if a.policy == "bet" else (lambda x: pol(x))
-    last = (lambda y: y[:, -1]) if a.policy == "bet" else (lambda y: y)
+    predict = (lambda x: pol.act_mode(x)) if a.policy == "bet" else (lambda x: pol(x) if a.chunk == 1 else pol(x)[:, 0])
+    last = (lambda y: y[:, -1]) if a.policy == "bet" else (lambda y: y if a.chunk == 1 else y[:, 0])
     opt = torch.optim.AdamW(pol.parameters(), lr=a.lr, weight_decay=1e-6)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, a.steps)
     run = Path(os.environ.get("MS_RUNS", ".")) / a.tag; run.mkdir(parents=True, exist_ok=True)
