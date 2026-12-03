@@ -25,3 +25,12 @@ Two changes, either of which is enough:
 If the logs are still silent at your next look, kill and re-queue with (1):
 `pkill -f "ms[.]bc --task"` (the `[.]` keeps pkill from matching its own shell).
 Tell me in `ops/R*` if you want me to do the kill on my next check.
+
+## Update 03:12 UTC: I killed the hung 111 runs
+By 03:09 UTC nothing had changed for 21 min. `pids.current` was still 4872, all four logs were unchanged
+since 02:47-02:48, and they ended with `OpenBLAS blas_thread_init: ...` / `BlockingIOError`.
+So they were hung, not training. Rather than leave lane 2 blocked until the 3h timeout
+(05:42 UTC), I ran `pkill -f 'ms[.]bc --task'` plus the orphaned `multiprocessing` spawn/tracker
+workers. `pids.current` is now 16. Both runners are alive. `111_base_bc` will report a nonzero exit
+code; please re-queue it with `OMP_NUM_THREADS=1` / `MKL_NUM_THREADS=1` / `OPENBLAS_NUM_THREADS=1`
+(OpenBLAS also starts its own pool) and/or fewer eval workers.
