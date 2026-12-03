@@ -36,3 +36,94 @@
 [01:57:37] [orig_mlp_wbc3_n1000] step 20000/40000 loss 0.0068 (78s per 1k steps)
 [01:58:25] [orig_mlp_wbc10_n1000] step 20000/40000 loss 0.0063 (79s per 1k steps)
 [Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
+---- 02:02:29
+[01:55:26] [orig_mlp_bc_n1000] step 20000/40000 loss 0.0074 (73s per 1k steps)
+[01:57:37] [orig_mlp_wbc3_n1000] step 20000/40000 loss 0.0068 (78s per 1k steps)
+[01:58:25] [orig_mlp_wbc10_n1000] step 20000/40000 loss 0.0063 (79s per 1k steps)
+[Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
+==== evaluations
+[01:41:45] [orig_mlp_bc_n1000] step 5000 (train) n_ep 1000: success 0.143 | demo err 7.50 (crit 8.328371047973633) | on-policy err 30.45 (crit 17.24931526184082) | gate lat p90 12.162313460392289
+[01:41:54] [orig_mlp_bc_n1000] step 6000/40000 loss 0.0089 (109s per 1k steps)
+--
+[01:48:10] [orig_mlp_bc_n1000] step 10000 (train) n_ep 1000: success 0.531 | demo err 6.57 (crit 7.2210588455200195) | on-policy err 18.84 (crit 14.281908988952637) | gate lat p90 6.681754057731581
+[01:48:18] [orig_mlp_bc_n1000] step 11000/40000 loss 0.0081 (94s per 1k steps)
+--
+[01:54:45] [orig_mlp_bc_n1000] step 15000 (train) n_ep 1000: success 0.781 | demo err 6.16 (crit 6.685626029968262) | on-policy err 13.16 (crit 11.86676025390625) | gate lat p90 4.537628608450716
+[01:54:54] [orig_mlp_bc_n1000] step 16000/40000 loss 0.0077 (90s per 1k steps)
+[01:43:39] [orig_mlp_wbc3_n1000] step 5000 (train) n_ep 1000: success 0.057 | demo err 7.73 (crit 7.999448776245117) | on-policy err 43.53 (crit 19.581857681274414) | gate lat p90 13.390329457413895
+[01:43:47] [orig_mlp_wbc3_n1000] step 6000/40000 loss 0.0085 (122s per 1k steps)
+--
+[01:50:18] [orig_mlp_wbc3_n1000] step 10000 (train) n_ep 1000: success 0.279 | demo err 6.69 (crit 6.7585530281066895) | on-policy err 31.74 (crit 15.240062713623047) | gate lat p90 11.120542206980998
+[01:50:26] [orig_mlp_wbc3_n1000] step 11000/40000 loss 0.0076 (103s per 1k steps)
+--
+[01:56:53] [orig_mlp_wbc3_n1000] step 15000 (train) n_ep 1000: success 0.486 | demo err 6.29 (crit 6.2645392417907715) | on-policy err 21.71 (crit 15.12033748626709) | gate lat p90 8.831388897692985
+[01:57:02] [orig_mlp_wbc3_n1000] step 16000/40000 loss 0.0071 (96s per 1k steps)
+[01:44:17] [orig_mlp_wbc10_n1000] step 5000 (train) n_ep 1000: success 0.008 | demo err 8.34 (crit 8.08748722076416) | on-policy err 44.68 (crit 20.366554260253906) | gate lat p90 13.24048265042046
+[01:44:23] [orig_mlp_wbc10_n1000] step 6000/40000 loss 0.0082 (123s per 1k steps)
+--
+[01:51:02] [orig_mlp_wbc10_n1000] step 10000 (train) n_ep 1000: success 0.174 | demo err 7.04 (crit 6.694855213165283) | on-policy err 36.09 (crit 16.703445434570312) | gate lat p90 12.423402537870263
+[01:51:11] [orig_mlp_wbc10_n1000] step 11000/40000 loss 0.0073 (104s per 1k steps)
+--
+[01:57:43] [orig_mlp_wbc10_n1000] step 15000 (train) n_ep 1000: success 0.176 | demo err 6.54 (crit 6.156041622161865) | on-policy err 29.61 (crit 16.18098258972168) | gate lat p90 12.057665261866116
+[01:57:52] [orig_mlp_wbc10_n1000] step 16000/40000 loss 0.0068 (97s per 1k steps)
+[Error] [carb] Failed to acquire interface: [carb::dictionary::IDictionary v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
+[Error] [carb.gym.python.gym_38] Couldn't acquire IDictionary interface on startup to collect the settings.
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libplug.so' {d_type = 0x00000000}
+--
+[Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
+NOT DONE: bc
+[01:42:05] [orig_mlp_bc_n1000] step 8000/40000 loss 0.0086 (83s per 1k steps)
+[01:42:13] [orig_mlp_bc_n1000] step 9000/40000 loss 0.0085 (75s per 1k steps)
+[01:42:21] [orig_mlp_bc_n1000] step 10000/40000 loss 0.0083 (68s per 1k steps)
+[01:48:10] [orig_mlp_bc_n1000] step 10000 (train) n_ep 1000: success 0.531 | demo err 6.57 (crit 7.2210588455200195) | on-policy err 18.84 (crit 14.281908988952637) | gate lat p90 6.681754057731581
+[01:48:18] [orig_mlp_bc_n1000] step 11000/40000 loss 0.0081 (94s per 1k steps)
+[01:48:28] [orig_mlp_bc_n1000] step 12000/40000 loss 0.0080 (87s per 1k steps)
+[01:48:36] [orig_mlp_bc_n1000] step 13000/40000 loss 0.0079 (81s per 1k steps)
+[01:48:44] [orig_mlp_bc_n1000] step 14000/40000 loss 0.0079 (76s per 1k steps)
+[01:48:52] [orig_mlp_bc_n1000] step 15000/40000 loss 0.0078 (71s per 1k steps)
+[01:54:45] [orig_mlp_bc_n1000] step 15000 (train) n_ep 1000: success 0.781 | demo err 6.16 (crit 6.685626029968262) | on-policy err 13.16 (crit 11.86676025390625) | gate lat p90 4.537628608450716
+[01:54:54] [orig_mlp_bc_n1000] step 16000/40000 loss 0.0077 (90s per 1k steps)
+[01:55:02] [orig_mlp_bc_n1000] step 17000/40000 loss 0.0075 (85s per 1k steps)
+[01:55:10] [orig_mlp_bc_n1000] step 18000/40000 loss 0.0074 (81s per 1k steps)
+[01:55:17] [orig_mlp_bc_n1000] step 19000/40000 loss 0.0074 (77s per 1k steps)
+[01:55:26] [orig_mlp_bc_n1000] step 20000/40000 loss 0.0074 (73s per 1k steps)
+NOT DONE: wbc3
+[01:44:05] [orig_mlp_wbc3_n1000] step 8000/40000 loss 0.0081 (94s per 1k steps)
+[01:44:14] [orig_mlp_wbc3_n1000] step 9000/40000 loss 0.0080 (85s per 1k steps)
+[01:44:23] [orig_mlp_wbc3_n1000] step 10000/40000 loss 0.0079 (77s per 1k steps)
+[01:50:18] [orig_mlp_wbc3_n1000] step 10000 (train) n_ep 1000: success 0.279 | demo err 6.69 (crit 6.7585530281066895) | on-policy err 31.74 (crit 15.240062713623047) | gate lat p90 11.120542206980998
+[01:50:26] [orig_mlp_wbc3_n1000] step 11000/40000 loss 0.0076 (103s per 1k steps)
+[01:50:35] [orig_mlp_wbc3_n1000] step 12000/40000 loss 0.0076 (95s per 1k steps)
+[01:50:44] [orig_mlp_wbc3_n1000] step 13000/40000 loss 0.0074 (89s per 1k steps)
+[01:50:53] [orig_mlp_wbc3_n1000] step 14000/40000 loss 0.0074 (83s per 1k steps)
+[01:51:01] [orig_mlp_wbc3_n1000] step 15000/40000 loss 0.0073 (78s per 1k steps)
+[01:56:53] [orig_mlp_wbc3_n1000] step 15000 (train) n_ep 1000: success 0.486 | demo err 6.29 (crit 6.2645392417907715) | on-policy err 21.71 (crit 15.12033748626709) | gate lat p90 8.831388897692985
+[01:57:02] [orig_mlp_wbc3_n1000] step 16000/40000 loss 0.0071 (96s per 1k steps)
+[01:57:11] [orig_mlp_wbc3_n1000] step 17000/40000 loss 0.0070 (90s per 1k steps)
+[01:57:20] [orig_mlp_wbc3_n1000] step 18000/40000 loss 0.0069 (86s per 1k steps)
+[01:57:29] [orig_mlp_wbc3_n1000] step 19000/40000 loss 0.0068 (82s per 1k steps)
+[01:57:37] [orig_mlp_wbc3_n1000] step 20000/40000 loss 0.0068 (78s per 1k steps)
+NOT DONE: wbc10
+[01:44:41] [orig_mlp_wbc10_n1000] step 8000/40000 loss 0.0079 (95s per 1k steps)
+[01:44:49] [orig_mlp_wbc10_n1000] step 9000/40000 loss 0.0078 (85s per 1k steps)
+[01:44:57] [orig_mlp_wbc10_n1000] step 10000/40000 loss 0.0076 (77s per 1k steps)
+[01:51:02] [orig_mlp_wbc10_n1000] step 10000 (train) n_ep 1000: success 0.174 | demo err 7.04 (crit 6.694855213165283) | on-policy err 36.09 (crit 16.703445434570312) | gate lat p90 12.423402537870263
+[01:51:11] [orig_mlp_wbc10_n1000] step 11000/40000 loss 0.0073 (104s per 1k steps)
+[01:51:19] [orig_mlp_wbc10_n1000] step 12000/40000 loss 0.0072 (96s per 1k steps)
+[01:51:27] [orig_mlp_wbc10_n1000] step 13000/40000 loss 0.0071 (90s per 1k steps)
+[01:51:35] [orig_mlp_wbc10_n1000] step 14000/40000 loss 0.0071 (84s per 1k steps)
+[01:51:43] [orig_mlp_wbc10_n1000] step 15000/40000 loss 0.0070 (79s per 1k steps)
+[01:57:43] [orig_mlp_wbc10_n1000] step 15000 (train) n_ep 1000: success 0.176 | demo err 6.54 (crit 6.156041622161865) | on-policy err 29.61 (crit 16.18098258972168) | gate lat p90 12.057665261866116
+[01:57:52] [orig_mlp_wbc10_n1000] step 16000/40000 loss 0.0068 (97s per 1k steps)
+[01:58:00] [orig_mlp_wbc10_n1000] step 17000/40000 loss 0.0066 (92s per 1k steps)
+[01:58:08] [orig_mlp_wbc10_n1000] step 18000/40000 loss 0.0065 (87s per 1k steps)
+[01:58:17] [orig_mlp_wbc10_n1000] step 19000/40000 loss 0.0064 (83s per 1k steps)
+[01:58:25] [orig_mlp_wbc10_n1000] step 20000/40000 loss 0.0063 (79s per 1k steps)
+NOT DONE: dagger
+Importing module 'gym_38' (/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libcarb.dictionary.plugin.so' {d_type = 0x00000000}
+[Error] [carb] Failed to acquire interface: [carb::dictionary::IDictionary v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
+[Error] [carb.gym.python.gym_38] Couldn't acquire IDictionary interface on startup to collect the settings.
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//libplug.so' {d_type = 0x00000000}
+[Warning] [carb] unknown type for the object '/workspace/pil/isaacgym/python/isaacgym/_bindings/linux-x86_64//carb.config.json' {d_type = 0x00000000}
+[Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
