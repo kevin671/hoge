@@ -26,3 +26,8 @@
 [01:50:26] [orig_mlp_wbc3_n1000] step 11000/40000 loss 0.0076 (103s per 1k steps)
 [01:44:57] [orig_mlp_wbc10_n1000] step 10000/40000 loss 0.0076 (77s per 1k steps)
 [Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
+---- 01:54:29
+[01:48:52] [orig_mlp_bc_n1000] step 15000/40000 loss 0.0078 (71s per 1k steps)
+[01:51:01] [orig_mlp_wbc3_n1000] step 15000/40000 loss 0.0073 (78s per 1k steps)
+[01:51:43] [orig_mlp_wbc10_n1000] step 15000/40000 loss 0.0070 (79s per 1k steps)
+[Error] [carb] Failed to acquire interface: [carb::settings::ISettings v0.4], by client: carb.gym.python.gym_38 (plugin name: (null))
