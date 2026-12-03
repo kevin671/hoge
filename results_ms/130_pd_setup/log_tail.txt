@@ -1,0 +1,34 @@
+92ba9ba
+[notice] To update, run: pip install --upgrade pip
+== checkpoints
+1.0K checkpoints/diffusion_TurnFaucet/args.json
+34M checkpoints/diffusion_TurnFaucet/checkpoints/best.pt
+1.5K checkpoints/diffusion_rgbd_TurnFaucet/args.json
+52M checkpoints/diffusion_rgbd_TurnFaucet/checkpoints/best.pt
+1.5K checkpoints/diffusion_rgbd_PushChair/args.json
+55M checkpoints/diffusion_rgbd_PushChair/checkpoints/best.pt
+1.0K checkpoints/diffusion_PushChair/args.json
+39M checkpoints/diffusion_PushChair/checkpoints/best.pt
+1.0K checkpoints/diffusion_PegInsertionSide/args.json
+35M checkpoints/diffusion_PegInsertionSide/checkpoints/best.pt
+1.0K checkpoints/bet_TurnFaucet/args.json
+3.3M checkpoints/bet_TurnFaucet/checkpoints/best.pt
+1.0K checkpoints/bet_StackCube/args.json
+3.3M checkpoints/bet_StackCube/checkpoints/best.pt
+1.0K checkpoints/bet_PushChair/args.json
+3.6M checkpoints/bet_PushChair/checkpoints/best.pt
+1.0K checkpoints/bet_PegInsertionSide/args.json
+13M checkpoints/bet_PegInsertionSide/checkpoints/best.pt
+== data
+369K data/TurnFaucet/trajectory.json
+80M data/TurnFaucet/trajectory.h5
+369K data/TurnFaucet/trajectory_rgbd_64x64.json
+769M data/TurnFaucet/trajectory_rgbd_64x64.h5
+372K data/StackCube/trajectory.json
+72M data/StackCube/trajectory.h5
+1.2M data/PushChair/trajectory.json
+169M data/PushChair/trajectory.h5
+1.1M data/PushChair/trajectory_rgbd_125x50.json
+997M data/PushChair/trajectory_rgbd_125x50.h5
+418K data/PegInsertionSide/trajectory.json
+76M data/PegInsertionSide/trajectory.h5
