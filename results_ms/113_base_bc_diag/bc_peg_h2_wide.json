@@ -1,0 +1,34 @@
+{
+ "args": {
+  "task": "peg",
+  "tag": "peg_h2_wide",
+  "hist": 2,
+  "width": 1024,
+  "depth": 5,
+  "steps": 60000,
+  "batch": 512,
+  "lr": 0.0003,
+  "weights": null,
+  "min_std": 0.01,
+  "n_demos": null,
+  "eval_every": 20000,
+  "n_eval": 100,
+  "seed": 0,
+  "device": "cuda:0"
+ },
+ "n_demos": 986,
+ "n_steps": 152796,
+ "evals": [
+  {
+   "step": 20000,
+   "loss": 0.00010539627426533115,
+   "demo_mse": 0.00012145039363531396,
+   "success_rate": 0.0,
+   "n": 100,
+   "mean_steps": 200.0,
+   "ever": {
+    "success": 0.0
+   }
+  }
+ ]
+}
