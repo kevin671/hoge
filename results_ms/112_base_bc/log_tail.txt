@@ -49,3 +49,61 @@ b508d67
 [03:40:09] [peg_bc_h20] step 75000: loss 0.00000 success 0.20 (mean steps 193)
 [03:42:35] BC_DONE
 [03:43:03] BC_DONE
+---- 03:46:11
+[03:45:29] BC_DONE
+[03:45:26] BC_DONE
+[03:42:35] BC_DONE
+[03:43:03] BC_DONE
+==== all
+## /workspace/pil/logs/112_base_bc_peg_h1.log
+[03:34:42] [peg_bc_h1] step 50000: loss 0.00003 success 0.00 (mean steps 200)
+[2026-12-03 03:38:44.807] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:38:44.808] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:38:45.598] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:40:12] [peg_bc_h1] step 75000: loss 0.00001 success 0.00 (mean steps 200)
+[2026-12-03 03:44:08.016] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:44:08.017] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:44:09.696] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:45:29] [peg_bc_h1] step 100000: loss 0.00001 success 0.02 (mean steps 199)
+[03:45:29] BC_DONE
+## /workspace/pil/logs/112_base_bc_peg_h20.log
+[03:34:44] [peg_bc_h20] step 50000: loss 0.00003 success 0.06 (mean steps 197)
+[2026-12-03 03:38:35.788] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:38:35.789] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:38:37.113] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:40:09] [peg_bc_h20] step 75000: loss 0.00000 success 0.20 (mean steps 193)
+[2026-12-03 03:43:58.916] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:43:58.917] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:43:59.502] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:45:26] [peg_bc_h20] step 100000: loss 0.00000 success 0.39 (mean steps 183)
+[03:45:26] BC_DONE
+## /workspace/pil/logs/112_base_bc_stack_h1.log
+[03:31:51] [stack_bc_h1] step 50000: loss 0.00010 success 0.00 (mean steps 200)
+[2026-12-03 03:36:10.526] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:36:10.528] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:36:11.011] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:36:56] [stack_bc_h1] step 75000: loss 0.00003 success 0.00 (mean steps 200)
+[2026-12-03 03:41:27.112] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:41:27.113] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:41:28.642] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:42:35] [stack_bc_h1] step 100000: loss 0.00001 success 0.01 (mean steps 199)
+[03:42:35] BC_DONE
+## /workspace/pil/logs/112_base_bc_stack_h20.log
+[03:32:48] [stack_bc_h20] step 50000: loss 0.00008 success 0.00 (mean steps 200)
+[2026-12-03 03:36:59.624] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:36:59.624] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:36:59.989] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:37:52] [stack_bc_h20] step 75000: loss 0.00000 success 0.04 (mean steps 197)
+[2026-12-03 03:42:09.104] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+[2026-12-03 03:42:09.105] [svulkan2] [warning] Continue without GLFW.
+[2026-12-03 03:42:12.495] [svulkan2] [error] GLFW error: X11: The DISPLAY environment variable is missing
+--
+[03:43:03] [stack_bc_h20] step 100000: loss 0.00000 success 0.02 (mean steps 199)
+[03:43:03] BC_DONE
