@@ -32,6 +32,20 @@
     "is_cubeA_static": 1.0,
     "success": 0.01
    }
+  },
+  {
+   "step": 40000,
+   "loss": 2.432783249332715e-05,
+   "demo_mse": 2.957451761176344e-05,
+   "success_rate": 0.06,
+   "n": 100,
+   "mean_steps": 195.88,
+   "ever": {
+    "is_cubaA_grasped": 0.86,
+    "is_cubeA_on_cubeB": 0.2,
+    "is_cubeA_static": 1.0,
+    "success": 0.06
+   }
   }
  ]
 }
