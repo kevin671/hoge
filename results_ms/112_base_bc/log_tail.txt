@@ -1,1 +1,11 @@
 b508d67
+---- 03:26:10
+[03:23:38] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
+[03:23:57] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
+[03:23:02] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+[03:23:17] stack: 1000 demos, 145757 steps, obs 55, act 7, mean length 145.8
+---- 03:28:10
+[03:23:38] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
+[03:23:57] peg: 986 demos, 152796 steps, obs 50, act 7, mean length 155.0
+[03:26:37] [stack_bc_h1] step 25000: loss 0.00065 success 0.00 (mean steps 200)
+[03:27:44] [stack_bc_h20] step 25000: loss 0.00027 success 0.00 (mean steps 200)

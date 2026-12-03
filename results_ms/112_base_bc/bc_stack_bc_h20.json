@@ -1,0 +1,29 @@
+{
+ "args": {
+  "task": "stack",
+  "tag": "stack_bc_h20",
+  "hist": 20,
+  "width": 512,
+  "depth": 4,
+  "steps": 100000,
+  "batch": 512,
+  "lr": 0.0003,
+  "weights": null,
+  "eval_every": 25000,
+  "n_eval": 100,
+  "seed": 0,
+  "device": "cuda:0"
+ },
+ "n_demos": 1000,
+ "n_steps": 145757,
+ "evals": [
+  {
+   "step": 25000,
+   "loss": 0.00026639745720240173,
+   "demo_mse": 0.0003100428148172796,
+   "success_rate": 0.0,
+   "n": 100,
+   "mean_steps": 200.0
+  }
+ ]
+}
