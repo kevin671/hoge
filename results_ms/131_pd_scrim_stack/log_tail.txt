@@ -43,3 +43,24 @@ ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
 -- 11:30:57
 ADV_EVAL step 180032 success under the adversary 0.2400 alpha 0.01423
 ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
+-- 11:34:57
+Q_EXPERT mean -0.038 min -1.913 max 0.748; by time decile [0.506, 0.405, 0.358, 0.253, 0.137, 0.018, -0.12, -0.253, -0.547, -1.116]
+ADV_EVAL step 200000 success under the adversary 0.1200 alpha 0.00864
+stack adversary exit 0
+ADV_EVAL step 180032 success under the adversary 0.2400 alpha 0.01423
+global_step=180064, ep_return=1.00, ep_len=135, success=True
+global_step=180224, ep_return=0.00, ep_len=200, success=False
+global_step=180432, ep_return=0.00, ep_len=200, success=False
+global_step=180656, ep_return=0.00, ep_len=200, success=False
+global_step=180864, ep_return=1.00, ep_len=150, success=True
+global_step=180864, ep_return=0.00, ep_len=200, success=False
+--
+ADV_EVAL step 200000 success under the adversary 0.1600 alpha 0.00864
+Loading HDF5 file data/StackCube/trajectory.h5
+Loaded
+Load observations 974 <class 'numpy.ndarray'>
+Load actions 974 <class 'numpy.ndarray'>
+SCORES n 141841 mean 0.0051 p50 0.0012 p90 0.0140 p99 0.0387 frac<0 0.030
+SCORES by time decile [0.0005, 0.0007, 0.0005, 0.0006, 0.0021, 0.0041, 0.0055, 0.0078, 0.0194, 0.0095]
+Q_EXPERT mean -0.038 min -1.913 max 0.748; by time decile [0.506, 0.405, 0.358, 0.253, 0.137, 0.018, -0.12, -0.253, -0.547, -1.116]
+== (c) uniform vs weighted Behavior Transformer on StackCube
