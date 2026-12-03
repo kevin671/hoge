@@ -1,0 +1,39 @@
+{
+ "args": {
+  "task": "stack",
+  "tag": "stack_bet_k64",
+  "policy": "bet",
+  "hist": 20,
+  "k": 64,
+  "width": 512,
+  "depth": 4,
+  "steps": 100000,
+  "batch": 256,
+  "lr": 0.0003,
+  "weights": null,
+  "min_std": 0.01,
+  "n_demos": null,
+  "eval_every": 20000,
+  "n_eval": 100,
+  "seed": 0,
+  "device": "cuda:0"
+ },
+ "n_demos": 1000,
+ "n_steps": 145757,
+ "evals": [
+  {
+   "step": 20000,
+   "loss": 0.3219344825893641,
+   "demo_mse": 0.001132344943471253,
+   "success_rate": 0.06,
+   "n": 100,
+   "mean_steps": 197.15,
+   "ever": {
+    "is_cubaA_grasped": 0.59,
+    "is_cubeA_on_cubeB": 0.1,
+    "is_cubeA_static": 1.0,
+    "success": 0.06
+   }
+  }
+ ]
+}
