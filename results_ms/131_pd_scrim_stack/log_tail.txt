@@ -5,3 +5,4 @@ torch                    2.3.0+cu121
 wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
 == (a) released base policies
+BASE_EVAL success 0.7500 over 200 episodes
