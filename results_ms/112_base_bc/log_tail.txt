@@ -34,3 +34,8 @@ b508d67
 [03:34:44] [peg_bc_h20] step 50000: loss 0.00003 success 0.06 (mean steps 197)
 [03:36:56] [stack_bc_h1] step 75000: loss 0.00003 success 0.00 (mean steps 200)
 [03:37:52] [stack_bc_h20] step 75000: loss 0.00000 success 0.04 (mean steps 197)
+---- 03:40:11
+[03:34:42] [peg_bc_h1] step 50000: loss 0.00003 success 0.00 (mean steps 200)
+[03:40:09] [peg_bc_h20] step 75000: loss 0.00000 success 0.20 (mean steps 193)
+[03:36:56] [stack_bc_h1] step 75000: loss 0.00003 success 0.00 (mean steps 200)
+[03:37:52] [stack_bc_h20] step 75000: loss 0.00000 success 0.04 (mean steps 197)
