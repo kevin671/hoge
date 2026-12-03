@@ -1,1 +1,5 @@
 7df5b34
+---- 05:42:02
+[05:37:26] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[05:38:01] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
+[05:37:41] obs std: min 0.00e+00, dims below 1e-2: 16 of 55
