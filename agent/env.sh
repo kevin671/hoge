@@ -17,3 +17,10 @@ if [ -f "$WORK/miniforge3/etc/profile.d/conda.sh" ]; then
 fi
 for f in /usr/share/vulkan/icd.d/nvidia_icd.json /etc/vulkan/icd.d/nvidia_icd.json; do [ -f "$f" ] && export VK_ICD_FILENAMES="$f"; done
 export PYTHONPATH="$REPO:$RR:${PYTHONPATH:-}"
+# Isaac Gym's plugin loader fails intermittently on the network filesystem (see ops/N007).
+# The operator keeps the plugin directory on local disk behind a symlink; restore it if the
+# container was reset and the local copy is gone.
+_B="$WORK/isaacgym/python/isaacgym/_bindings"
+if [ -L "$_B/linux-x86_64" ] && [ ! -e "$_B/linux-x86_64" ] && [ -d "$_B/linux-x86_64.mfs" ]; then
+  mkdir -p /opt/isaacgym_bindings && cp -a "$_B/linux-x86_64.mfs" /opt/isaacgym_bindings/linux-x86_64
+fi
