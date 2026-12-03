@@ -24,20 +24,24 @@ def main():
     ap.add_argument("--batch", type=int, default=512)
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--weights", default=None)
+    ap.add_argument("--min-std", type=float, default=1e-2, help="floor on the per-dimension observation scale")
+    ap.add_argument("--n-demos", type=int, default=None, help="use only the first n demonstrations")
     ap.add_argument("--eval-every", type=int, default=25_000)
     ap.add_argument("--n-eval", type=int, default=100)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--device", default="cuda:0")
     a = ap.parse_args()
     torch.manual_seed(a.seed); np.random.seed(a.seed)
-    eps = C.load_demos(a.task)
+    eps = C.load_demos(a.task)[: a.n_demos]
     X, Y, E, T = C.windows(eps, a.hist)
     C.log(f"{a.task}: {len(eps)} demos, {len(X)} steps, obs {X.shape[-1]}, act {Y.shape[-1]}, mean length {len(X)/len(eps):.1f}")
     dev = a.device
     Xt, Yt = torch.from_numpy(X).to(dev), torch.from_numpy(Y).to(dev)
     pol = C.Policy(X.shape[-1], Y.shape[-1], a.hist, a.width, a.depth).to(dev)
     flat = Xt[:, -1]
-    pol.mu.copy_(flat.mean(0)); pol.sd.copy_(flat.std(0).clamp_min(1e-4))
+    sd = flat.std(0)
+    C.log(f"obs std: min {float(sd.min()):.2e}, dims below 1e-2: {int((sd < 1e-2).sum())} of {len(sd)}")
+    pol.mu.copy_(flat.mean(0)); pol.sd.copy_(sd.clamp_min(a.min_std))
     if a.weights:
         w = torch.from_numpy(np.load(a.weights).astype(np.float64)).to(dev)
         assert len(w) == len(Xt), (len(w), len(Xt))
@@ -62,7 +66,7 @@ def main():
                 err = ((pol(Xt[:: max(1, len(Xt) // 20000)]) - Yt[:: max(1, len(Xt) // 20000)]) ** 2).mean().item()
             log["evals"].append(dict(step=step, loss=float(np.mean(losses[-2000:])), demo_mse=err, **ev))
             C.save_json(log, f"bc_{a.tag}.json")
-            C.log(f"[{a.tag}] step {step}: loss {np.mean(losses[-2000:]):.5f} success {ev['success_rate']:.2f} (mean steps {ev['mean_steps']:.0f})")
+            C.log(f"[{a.tag}] step {step}: loss {np.mean(losses[-2000:]):.5f} success {ev['success_rate']:.2f} (mean steps {ev['mean_steps']:.0f}) ever {ev['ever']}")
     # per-step action error of the final policy on the demonstrations (for the Figure 4 style analysis)
     with torch.no_grad():
         pol.eval()

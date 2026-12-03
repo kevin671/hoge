@@ -103,18 +103,21 @@ def _worker(args):
     for s in seeds:
         o, _ = env.reset(seed=int(s))
         h = [o.astype(np.float32)] * pol.hist
-        succ, steps = False, 0
+        succ, steps, ever = False, 0, {}
         while True:
             a = pol.act(torch.from_numpy(np.stack(h[-pol.hist:]))[None])[0].numpy()
             if noise > 0:
                 a = np.clip(a + rng.uniform(-noise, noise, size=a.shape), -1, 1)
             o, r, term, trunc, info = env.step(a)
             h.append(o.astype(np.float32)); steps += 1
+            for k_, v_ in info.items():  # which sub-goals were ever reached (grasped, placed, ...)
+                if isinstance(v_, (bool, np.bool_)):
+                    ever[k_] = ever.get(k_, False) or bool(v_)
             if info.get("success", False):
                 succ = True; break
             if term or trunc:
                 break
-        out.append((int(s), bool(succ), steps))
+        out.append((int(s), bool(succ), steps, ever))
     env.close()
     return out
 
@@ -129,4 +132,6 @@ def evaluate(task, ckpt, n=100, procs=20, seed0=10_000, noise=0.0):
         res = pool.map(_worker, [(task, str(ckpt), c.tolist(), noise) for c in chunks])
     flat = [x for r in res for x in r]
     succ = np.array([x[1] for x in flat])
-    return dict(success_rate=float(succ.mean()), n=int(len(succ)), mean_steps=float(np.mean([x[2] for x in flat])))
+    keys = sorted({k for x in flat for k in x[3]})
+    ever = {k: float(np.mean([x[3].get(k, False) for x in flat])) for k in keys}
+    return dict(success_rate=float(succ.mean()), n=int(len(succ)), mean_steps=float(np.mean([x[2] for x in flat])), ever=ever)
