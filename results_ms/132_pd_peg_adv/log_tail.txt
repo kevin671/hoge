@@ -54,3 +54,6 @@ global_step=393424, ep_return=0.00, ep_len=200, success=False
 -- 16:27:19
 ADV_EVAL step 400000 success under the adversary 0.0200 alpha 0.00006
 global_step=415824, ep_return=0.00, ep_len=200, success=False
+-- 16:37:20
+ADV_EVAL step 400000 success under the adversary 0.0200 alpha 0.00006
+global_step=442240, ep_return=0.00, ep_len=200, success=False
