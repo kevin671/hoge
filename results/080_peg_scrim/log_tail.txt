@@ -1,1 +1,2 @@
 6dd6d29
+[04:16:18] [peg_scrim] 20000/1000000: success under the adversary 0.32 over 99 episodes, alpha 0.0110
