@@ -18,3 +18,5 @@ ADV_EVAL step 20032 success under the adversary 0.6800 alpha 0.77489
 ADV_EVAL step 40000 success under the adversary 0.7600 alpha 0.47095
 -- 10:54:57
 ADV_EVAL step 60032 success under the adversary 0.8400 alpha 0.28542
+-- 10:58:57
+ADV_EVAL step 60032 success under the adversary 0.8400 alpha 0.28542
