@@ -90,3 +90,5 @@ ce660dd
 [08:34:39] [peg_scrim] 1000000/1000000: success under the adversary 0.01 over 98 episodes, alpha 0.0000
 [08:34:41] [peg_scrim] scores: mean 0.0049 p90 0.0087 p99 0.0620; by time decile [0.018, 0.001, 0.001, 0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007]
 [08:34:41] SCRIM_DONE
+jobs/081_peg_scrim.sh: line 20: 389218 Killed                  python -m ms.bc --task peg --tag peg_scrimw_s$s --hist 20 --steps 100000 --eval-every 50000 --n-eval 300 --seed $s --weights "$MS_RUNS/peg_scrim/weights_ess69.7.npy" > "${L}_w_s$s.log" 2>&1
+jobs/081_peg_scrim.sh: line 20: 389234 Killed                  python -m ms.bc --task peg --tag peg_scrimw_s$s --hist 20 --steps 100000 --eval-every 50000 --n-eval 300 --seed $s --weights "$MS_RUNS/peg_scrim/weights_ess69.7.npy" > "${L}_w_s$s.log" 2>&1
