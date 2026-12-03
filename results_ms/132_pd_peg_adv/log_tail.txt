@@ -13,3 +13,5 @@ wrote offline/bet_weighted.py
 global_step=31216, ep_return=0.00, ep_len=200, success=False
 -- 14:07:19
 global_step=58448, ep_return=0.00, ep_len=200, success=False
+-- 14:17:19
+global_step=84960, ep_return=0.00, ep_len=200, success=False
