@@ -44,3 +44,8 @@
 [04:14:52] obs std: min 0.00e+00, dims below 1e-2: 18 of 50
 [04:40:12] [stack_bet_k24] step 20000: loss 0.34064 success 0.02 (mean steps 199) ever {'is_cubaA_grasped': 0.67, 'is_cubeA_on_cubeB': 0.07, 'is_cubeA_static': 1.0, 'success': 0.02}
 [04:39:27] [stack_bet_k64] step 20000: loss 0.32193 success 0.06 (mean steps 197) ever {'is_cubaA_grasped': 0.59, 'is_cubeA_on_cubeB': 0.1, 'is_cubeA_static': 1.0, 'success': 0.06}
+---- 04:44:56
+[04:42:36] [peg_bet_k24] step 20000: loss 0.18062 success 0.12 (mean steps 194) ever {'success': 0.12}
+[04:42:38] [peg_bet_k64] step 20000: loss 0.16422 success 0.13 (mean steps 194) ever {'success': 0.13}
+[04:40:12] [stack_bet_k24] step 20000: loss 0.34064 success 0.02 (mean steps 199) ever {'is_cubaA_grasped': 0.67, 'is_cubeA_on_cubeB': 0.07, 'is_cubeA_static': 1.0, 'success': 0.02}
+[04:39:27] [stack_bet_k64] step 20000: loss 0.32193 success 0.06 (mean steps 197) ever {'is_cubaA_grasped': 0.59, 'is_cubeA_on_cubeB': 0.1, 'is_cubeA_static': 1.0, 'success': 0.06}
