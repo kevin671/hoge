@@ -32,3 +32,5 @@ ce660dd
 [06:13:27] [peg_scrim] 320000/1000000: success under the adversary 0.00 over 98 episodes, alpha 0.0000
 [06:13:27] [peg_scrim] 320000/1000000: success under the adversary 0.00 over 98 episodes, alpha 0.0000
 [06:19:53] [peg_scrim] 340000/1000000: success under the adversary 0.00 over 99 episodes, alpha 0.0000
+[06:19:53] [peg_scrim] 340000/1000000: success under the adversary 0.00 over 99 episodes, alpha 0.0000
+[06:24:36] [peg_scrim] 360000/1000000: success under the adversary 0.00 over 100 episodes, alpha 0.0000
