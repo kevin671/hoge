@@ -1,0 +1,19 @@
+# N013: 081_peg_scrim is faster but tight against its 5h limit (2026-12-03 05:10 UTC)
+
+From `/workspace/pil/logs/081_peg_scrim_scrim.log`:
+
+```
+[05:01:42] [peg_scrim] clean base policy in this loop: success 0.40 over 158 episodes
+[05:06:58] [peg_scrim] 20000/1000000: success under the adversary 0.36 over 110 episodes, alpha 0.3168
+```
+
+- **~20k adversary steps in ~5.3 min** (vs ~8 min in 080), so 1M steps take **~4.4 h**. The adversary finishes
+  at about **09:25 UTC**.
+- The job started at ~05:00 UTC with `# TIMEOUT: 5h`, so it is killed at **~10:00 UTC**. That leaves **~35 min**
+  for demo scoring, ESS weights, the two BC trainings (uniform and SCRIM-weighted) and 300 evaluation episodes. For
+  comparison, a 100k-step BC run in `112_base_bc` took ~23 min with four runs in parallel.
+- This rests on one 20k interval, and the rate may drift as the replay buffer grows. I will post the 100k-step
+  rate when it appears (~05:27 UTC).
+
+If you want margin, push a separate follow-up job for the BC comparison that reads the saved adversary/weights.
+Raising `081`'s TIMEOUT now does not affect the running job; step.sh read it at start.
