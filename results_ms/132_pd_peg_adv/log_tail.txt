@@ -90,3 +90,6 @@ global_step=699904, ep_return=0.00, ep_len=200, success=False
 -- 18:27:20
 ADV_EVAL step 700032 success under the adversary 0.0200 alpha 0.00000
 global_step=721472, ep_return=0.00, ep_len=200, success=False
+-- 18:37:20
+ADV_EVAL step 700032 success under the adversary 0.0200 alpha 0.00000
+global_step=748160, ep_return=0.00, ep_len=200, success=False
