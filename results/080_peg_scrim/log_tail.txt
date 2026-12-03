@@ -11,3 +11,5 @@
 [04:40:35] [peg_scrim] 80000/1000000: success under the adversary 0.05 over 101 episodes, alpha 0.0000
 [04:31:36] [peg_scrim] 60000/1000000: success under the adversary 0.02 over 102 episodes, alpha 0.0000
 [04:40:35] [peg_scrim] 80000/1000000: success under the adversary 0.05 over 101 episodes, alpha 0.0000
+[04:40:35] [peg_scrim] 80000/1000000: success under the adversary 0.05 over 101 episodes, alpha 0.0000
+[04:51:54] [peg_scrim] 100000/1000000: success under the adversary 0.03 over 101 episodes, alpha 0.0000
