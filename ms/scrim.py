@@ -144,8 +144,10 @@ def main():
     ap.add_argument("--ess", type=float, nargs="+", default=[44.7])
     ap.add_argument("--gamma", type=float, default=0.99)
     ap.add_argument("--n-envs", type=int, default=16)
-    ap.add_argument("--batch", type=int, default=256)
+    ap.add_argument("--batch", type=int, default=512)
     ap.add_argument("--warmup", type=int, default=5000)
+    ap.add_argument("--clean-steps", type=int, default=30000, help="first run the base policy without any disturbance, to check its success rate in this loop")
+    ap.add_argument("--utd", type=float, default=0.25, help="gradient steps per environment step")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--device", default="cuda:0")
     a = ap.parse_args()
@@ -171,6 +173,16 @@ def main():
             return pi.act(torch.from_numpy(np.stack([np.stack(h[-H:]) for h in hists])).to(dev))
 
     ab = base_act(hist)
+    # sanity check: the undisturbed base policy in exactly this loop
+    cs, cn, c = 0, 0, 0
+    while c < a.clean_steps:
+        o2, succ, done = env.step(ab.cpu().numpy())
+        h2 = [h + [o] for h, o in zip(hist, o2)]
+        hist = [([env.obs[i]] * H if done[i] else h2[i][-H:]) for i in range(len(o2))]
+        ab = base_act(hist); cs += int(succ.sum()); cn += int(done.sum()); c += len(o2)
+    clean = cs / max(cn, 1)
+    C.log(f"[{a.tag}] clean base policy in this loop: success {clean:.2f} over {cn} episodes")
+    carry = 0.0
     while n < a.steps:
         s = torch.from_numpy(env.obs).to(dev)
         with torch.no_grad():
@@ -190,7 +202,8 @@ def main():
         hist = [([env.obs[i]] * H if done[i] else h2[i][-H:]) for i in range(k)]
         ab = base_act(hist)
         if n >= a.warmup:
-            for _ in range(k):
+            carry += k * a.utd
+            for _ in range(int(carry)):
                 j = torch.randint(0, n, (a.batch,), device=dev)
                 s_, ab_, dl_, r_, d_, s2_, ab2_ = (B[x][j] for x in ["s", "ab", "dl", "r", "d", "s2", "ab2"])
                 alpha = log_alpha.exp().detach()
@@ -208,6 +221,7 @@ def main():
                 with torch.no_grad():
                     for p, pt in zip(crit.parameters(), targ.parameters()):
                         pt.mul_(0.995).add_(p, alpha=0.005)
+            carry -= int(carry)
         if n - last_log >= 20000:
             sr = ep_succ / max(ep_n, 1)
             stats.append(dict(steps=n, success_under_adversary=sr, episodes=ep_n, alpha=float(log_alpha.exp())))
@@ -224,7 +238,7 @@ def main():
         sc = torch.cat([targ.qmin(S[i:i + 8192], (AE[i:i + 8192] + adv.mean(S[i:i + 8192])).clamp(-1, 1)) - targ.qmin(S[i:i + 8192], AE[i:i + 8192]) for i in range(0, len(S), 8192)]).cpu().numpy()
         q0 = torch.cat([targ.qmin(S[i:i + 8192], AE[i:i + 8192]) for i in range(0, len(S), 8192)]).cpu().numpy()
     np.save(run / "scores.npy", sc)
-    out = dict(args=vars(a), train=stats, n_states=len(sc), score_mean=float(sc.mean()), score_p50=float(np.percentile(sc, 50)), score_p90=float(np.percentile(sc, 90)), score_p99=float(np.percentile(sc, 99)), frac_negative=float((sc < 0).mean()), q_expert_mean=float(q0.mean()))
+    out = dict(args=vars(a), clean_success=clean, train=stats, n_states=len(sc), score_mean=float(sc.mean()), score_p50=float(np.percentile(sc, 50)), score_p90=float(np.percentile(sc, 90)), score_p99=float(np.percentile(sc, 99)), frac_negative=float((sc < 0).mean()), q_expert_mean=float(q0.mean()))
     # where along a demonstration is criticality high? (normalised time, 10 bins)
     frac = T / np.maximum(np.bincount(E)[E] - 1, 1)
     out["score_by_time_decile"] = [float(sc[(frac >= i / 10) & (frac <= (i + 1) / 10)].mean()) for i in range(10)]
