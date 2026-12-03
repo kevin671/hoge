@@ -2,3 +2,5 @@ ce660dd
 [05:01:42] [peg_scrim] clean base policy in this loop: success 0.40 over 158 episodes
 [05:01:42] [peg_scrim] clean base policy in this loop: success 0.40 over 158 episodes
 [05:06:58] [peg_scrim] 20000/1000000: success under the adversary 0.36 over 110 episodes, alpha 0.3168
+[05:06:58] [peg_scrim] 20000/1000000: success under the adversary 0.36 over 110 episodes, alpha 0.3168
+[05:12:59] [peg_scrim] 40000/1000000: success under the adversary 0.33 over 108 episodes, alpha 0.0707
