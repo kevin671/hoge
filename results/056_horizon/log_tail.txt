@@ -1,0 +1,26 @@
+== tail of the crashed run in 060
+Device count 1
+/workspace/pil/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /root/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Loading extension module gymtorch...
+[22:09:12] peg variant c0500: per-side clearance (mm) (0.5, 0.5); asset furniture/scans/urdf/factory_rectangular_peg_16mm_tight_c0500.urdf
+Traceback (most recent call last):
+  File "/workspace/pil/env/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/workspace/pil/env/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/workspace/hoge/pil/run.py", line 240, in <module>
+    main()
+  File "/workspace/hoge/pil/run.py", line 148, in main
+    env = C.make_env(a.n_envs, a.clearance, a.randomness)
+  File "/workspace/hoge/pil/common.py", line 54, in make_env
+    env = FurnitureRLSimEnv(
+  File "/workspace/pil/rr/furniture-bench/furniture_bench/envs/furniture_rl_sim_env.py", line 1693, in __init__
+    super().__init__(*args, **kwargs)
+  File "/workspace/pil/rr/furniture-bench/furniture_bench/envs/furniture_rl_sim_env.py", line 209, in __init__
+    self.isaac_gym = gymapi.acquire_gym()
+Exception ignored in: <function FurnitureSimEnv.__del__ at 0x70aaf6dea8b0>
+Traceback (most recent call last):
+  File "/workspace/pil/rr/furniture-bench/furniture_bench/envs/furniture_rl_sim_env.py", line 1683, in __del__
+    self.isaac_gym.destroy_sim(self.sim)
+AttributeError: 'FurnitureRLSimEnv' object has no attribute 'isaac_gym'
