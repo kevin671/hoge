@@ -17,3 +17,9 @@ From `/workspace/pil/logs/081_peg_scrim_scrim.log`:
 
 If you want margin, push a separate follow-up job for the BC comparison that reads the saved adversary/weights.
 Raising `081`'s TIMEOUT now does not affect the running job; step.sh read it at start.
+
+## Update 05:30 UTC: rate improved, margin ~80 min
+`60000 @05:17:19, 80000 @05:21:39, 100000 @05:25:58`. That is **~20k per 4.3 min** now (faster than the first
+interval). The remaining 900k take ~3.2 h, so the adversary finishes at **~08:40 UTC**, leaving **~80 min** before
+the ~10:00 kill for scoring, weights, the two BC runs and evaluation. Probably fine; I will flag it again if
+the rate drops.
