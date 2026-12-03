@@ -11,3 +11,33 @@
 [07:17:08] [stack_scrim] 200000/200000: success under the adversary 0.32 over 111 episodes, alpha 0.0002
 [07:17:10] [stack_scrim] scores: mean 0.0243 p90 0.0496 p99 0.1870; by time decile [0.013, 0.011, 0.015, 0.025, 0.068, 0.043, 0.016, 0.014, 0.017, 0.021]
 [07:17:10] SCRIM_DONE
+## /workspace/pil/logs/120_stack_scrim_uni_s0.log
+[2026-12-03 07:42:17.789] [svulkan2] [warning] Continue without GLFW.
+--
+[07:43:59] [stack_uni_s0] step 100000: loss 0.00001 success 0.58 (mean steps 163) ever {'is_cubaA_grasped': 0.9466666666666667, 'is_cubeA_on_cubeB': 0.7533333333333333, 'is_cubeA_static': 1.0, 'success': 0.5833333333333334}
+[07:43:59] BC_DONE
+## /workspace/pil/logs/120_stack_scrim_uni_s1.log
+[2026-12-03 07:45:40.179] [svulkan2] [warning] Continue without GLFW.
+--
+[07:47:50] [stack_uni_s1] step 100000: loss 0.00001 success 0.54 (mean steps 165) ever {'is_cubaA_grasped': 0.9366666666666666, 'is_cubeA_on_cubeB': 0.7133333333333334, 'is_cubeA_static': 1.0, 'success': 0.5433333333333333}
+[07:47:50] BC_DONE
+## /workspace/pil/logs/120_stack_scrim_uni_s2.log
+[2026-12-03 07:48:19.497] [svulkan2] [warning] Continue without GLFW.
+--
+[07:52:14] [stack_uni_s2] step 100000: loss 0.00001 success 0.57 (mean steps 164) ever {'is_cubaA_grasped': 0.9533333333333334, 'is_cubeA_on_cubeB': 0.7666666666666667, 'is_cubeA_static': 1.0, 'success': 0.5733333333333334}
+[07:52:15] BC_DONE
+## /workspace/pil/logs/120_stack_scrim_w_s0.log
+[2026-12-03 07:44:27.518] [svulkan2] [warning] Continue without GLFW.
+--
+[07:46:41] [stack_scrimw_s0] step 100000: loss 0.00001 success 0.54 (mean steps 165) ever {'is_cubaA_grasped': 0.9433333333333334, 'is_cubeA_on_cubeB': 0.73, 'is_cubeA_static': 1.0, 'success': 0.5433333333333333}
+[07:46:42] BC_DONE
+## /workspace/pil/logs/120_stack_scrim_w_s1.log
+[2026-12-03 07:47:40.617] [svulkan2] [warning] Continue without GLFW.
+--
+[07:51:32] [stack_scrimw_s1] step 100000: loss 0.00001 success 0.52 (mean steps 167) ever {'is_cubaA_grasped': 0.95, 'is_cubeA_on_cubeB': 0.71, 'is_cubeA_static': 1.0, 'success': 0.52}
+[07:51:32] BC_DONE
+## /workspace/pil/logs/120_stack_scrim_w_s2.log
+[2026-12-03 07:48:44.682] [svulkan2] [warning] Continue without GLFW.
+--
+[07:52:18] [stack_scrimw_s2] step 100000: loss 0.00001 success 0.59 (mean steps 163) ever {'is_cubaA_grasped': 0.9566666666666667, 'is_cubeA_on_cubeB': 0.7766666666666666, 'is_cubeA_static': 1.0, 'success': 0.5866666666666667}
+[07:52:18] BC_DONE
