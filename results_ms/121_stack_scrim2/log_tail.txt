@@ -8,3 +8,7 @@
 [08:17:42] [stack_scrim2] 120000/200000: success under the adversary 0.13 over 105 episodes, alpha 0.0008
 [08:25:17] [stack_scrim2] 160000/200000: success under the adversary 0.24 over 109 episodes, alpha 0.0004
 [08:28:55] [stack_scrim2] 180000/200000: success under the adversary 0.18 over 109 episodes, alpha 0.0003
+[08:32:37] SCRIM_DONE
+[08:32:34] [stack_scrim2] 200000/200000: success under the adversary 0.32 over 111 episodes, alpha 0.0002
+[08:32:37] [stack_scrim2] scores: mean 0.0243 p90 0.0496 p99 0.1870; by time decile [0.013, 0.011, 0.015, 0.025, 0.068, 0.043, 0.016, 0.014, 0.017, 0.021]
+[08:32:37] SCRIM_DONE
