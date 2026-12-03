@@ -260,3 +260,11 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
 - PegInsertionSide adversary: stopped at 350k of 1M (it would have been cut by the time limit before saving);
   job 132 runs it again.
 - Job 083 re-evaluations (own implementation): short_w_s1 27.7%.
+
+## 2026-12-04 03:50 JST
+
+- Released StackCube policy, action error vs criticality (paper Fig. 4): Spearman 0.188 (paper 0.18); mean error
+  0.0057 at the top-10% critical states vs 0.0030 elsewhere (122,361 states).
+- Job 093, from scratch, one seed, 100 evaluation episodes, success % at 10k..60k iterations:
+  uniform 0, 1, 23, 59, 58, 53; weighted 2, 0, 46, 30, 69, 66. Not conclusive yet (paper: 68 vs 91 at the end).
+- Peg adversary (132): 2% success under the adversary from 400k steps on; at 700k of 1M.
