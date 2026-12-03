@@ -84,3 +84,8 @@
 [04:42:38] [peg_bet_k64] step 20000: loss 0.16422 success 0.13 (mean steps 194) ever {'success': 0.13}
 [04:40:12] [stack_bet_k24] step 20000: loss 0.34064 success 0.02 (mean steps 199) ever {'is_cubaA_grasped': 0.67, 'is_cubeA_on_cubeB': 0.07, 'is_cubeA_static': 1.0, 'success': 0.02}
 [05:05:52] [stack_bet_k64] step 40000: loss 0.18654 success 0.08 (mean steps 197) ever {'is_cubaA_grasped': 0.62, 'is_cubeA_on_cubeB': 0.16, 'is_cubeA_static': 1.0, 'success': 0.08}
+---- 05:08:57
+[04:42:36] [peg_bet_k24] step 20000: loss 0.18062 success 0.12 (mean steps 194) ever {'success': 0.12}
+[04:42:38] [peg_bet_k64] step 20000: loss 0.16422 success 0.13 (mean steps 194) ever {'success': 0.13}
+[05:06:59] [stack_bet_k24] step 40000: loss 0.19515 success 0.05 (mean steps 198) ever {'is_cubaA_grasped': 0.56, 'is_cubeA_on_cubeB': 0.12, 'is_cubeA_static': 1.0, 'success': 0.05}
+[05:05:52] [stack_bet_k64] step 40000: loss 0.18654 success 0.08 (mean steps 197) ever {'is_cubaA_grasped': 0.62, 'is_cubeA_on_cubeB': 0.16, 'is_cubeA_static': 1.0, 'success': 0.08}
