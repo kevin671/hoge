@@ -24,3 +24,6 @@ global_step=134176, ep_return=0.00, ep_len=200, success=False
 -- 14:47:19
 ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
 global_step=160544, ep_return=0.00, ep_len=200, success=False
+-- 14:57:19
+ADV_EVAL step 100032 success under the adversary 0.1569 alpha 0.10517
+global_step=186464, ep_return=0.00, ep_len=200, success=False
