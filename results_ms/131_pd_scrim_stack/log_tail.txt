@@ -1,18 +1,3 @@
-    buf = self._recv(4)
---
-    raise EOFError
-  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 626, in _worker_shared_memory
-    command, data = pipe.recv()
-EOFError
-
-During handling of the above exception, another exception occurred:
---
-Traceback (most recent call last):
-  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 414, in _recv_bytes
-    buf = self._recv(4)
---
-    raise EOFError
-  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
     pipe.send((None, False))
 --
 EOFError
@@ -298,3 +283,18 @@ Traceback (most recent call last):
 BrokenPipeError: [Errno 32] Broken pipe
 /workspace/pil/env_ms/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 3 leaked semaphore objects to cle
   warnings.warn('resource_tracker: There appear to be %d '
+peg adversary exit 143
+    n = write(self._handle, buf)
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+--
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/workspace/pil/env_ms/lib/python3.9/site-packages/gymnasium/vector/async_vector_env.py", line 685, in _worker_shared_memory
+    pipe.send((None, False))
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+  File "/workspace/pil/env_ms/lib/python3.9/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+--
+BrokenPipeError: [Errno 32] Broken pipe
