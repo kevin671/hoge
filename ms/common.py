@@ -66,14 +66,20 @@ class Policy(nn.Module):
         return self.forward(obs_hist).clamp(-1, 1)
 
 
-def windows(eps, hist):
-    """Flat training set: X (M,H,D), Y (M,A), plus episode id and step index per sample."""
+def windows(eps, hist, seq=False):
+    """Flat training set: X (M,H,D), Y (M,A), plus episode id and step index per sample.
+    With seq=True, Y is (M,H,A): the action at every position of the window."""
     X, Y, E, T = [], [], [], []
     for i, e in enumerate(eps):
         o, a = e["obs"], e["act"]
         pad = np.concatenate([np.repeat(o[:1], hist - 1, axis=0), o], axis=0)
         idx = np.arange(len(a))[:, None] + np.arange(hist)[None]
-        X.append(pad[idx]); Y.append(a); E.append(np.full(len(a), i)); T.append(np.arange(len(a)))
+        X.append(pad[idx]); E.append(np.full(len(a), i)); T.append(np.arange(len(a)))
+        if seq:
+            pa = np.concatenate([np.repeat(a[:1], hist - 1, axis=0), a], axis=0)
+            Y.append(pa[idx])
+        else:
+            Y.append(a)
     return np.concatenate(X), np.concatenate(Y), np.concatenate(E), np.concatenate(T)
 
 
@@ -84,7 +90,12 @@ def save_policy(pol, path, extra=None):
 
 def load_policy(path, device="cpu"):
     c = torch.load(path, map_location="cpu")
-    pol = Policy(**c["cfg"]); pol.load_state_dict(c["sd"]); pol.to(device).eval()
+    if c["cfg"].get("kind") == "bet":
+        from ms.bet import BeT
+        pol = BeT(**c["cfg"])
+    else:
+        pol = Policy(**c["cfg"])
+    pol.load_state_dict(c["sd"]); pol.to(device).eval()
     return pol
 
 
