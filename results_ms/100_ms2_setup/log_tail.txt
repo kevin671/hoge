@@ -1,0 +1,42 @@
++ export WORK=/workspace/pil
++ WORK=/workspace/pil
++ source /workspace/pil/miniforge3/etc/profile.d/conda.sh
+++ export CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ export _CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ _CONDA_EXE=/workspace/pil/miniforge3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/workspace/pil/miniforge3/bin/python
+++ CONDA_PYTHON_EXE=/workspace/pil/miniforge3/bin/python
+++ export _CONDA_ROOT=/workspace/pil/miniforge3
+++ _CONDA_ROOT=/workspace/pil/miniforge3
+++ '[' -z '' ']'
+++ export CONDA_SHLVL=0
+++ CONDA_SHLVL=0
+++ '[' -n '' ']'
+++++ dirname /workspace/pil/miniforge3/bin/conda
++++ dirname /workspace/pil/miniforge3/bin
+++ PATH=/workspace/pil/miniforge3/condabin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' -z '' ']'
+++ PS1=
++ '[' -d /workspace/pil/env_ms ']'
++ conda create -y -q -p /workspace/pil/env_ms python=3.9
++ local cmd=create
++ case "$cmd" in
++ __conda_exe create -y -q -p /workspace/pil/env_ms python=3.9
++ '[' -n '' ']'
++ /workspace/pil/miniforge3/bin/conda create -y -q -p /workspace/pil/env_ms python=3.9
+WARNING conda.conda_pypi.main:notify_conda_pypi_tip(158): 
+  Did you know? You can install many PyPI packages with conda
+  using conda-pypi. Get started:
+    https://bit.ly/4xXYt0B
+
++ set +x
++ python --version
+Python 3.9.23
++ pip install -q 'pip<24.1' 'setuptools<70'
++ pip install -q torch==2.3.0 --index-url https://download.pytorch.org/whl/cu121
