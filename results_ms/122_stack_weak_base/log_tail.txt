@@ -6,3 +6,7 @@ stack_uni_s2                 spearman -0.133 | error: all 0.00587  top-10% criti
 stack_scrimw_s0              spearman -0.204 | error: all 0.00613  top-10% critical 0.00438  rest 0.00632 | p50 0.00549 p99 0.01797
 stack_scrimw_s1              spearman -0.195 | error: all 0.00594  top-10% critical 0.00431  rest 0.00612 | p50 0.00529 p99 0.01758
 stack_scrimw_s2              spearman -0.197 | error: all 0.00606  top-10% critical 0.00438  rest 0.00624 | p50 0.00539 p99 0.01794
+jobs_ms/122_stack_weak_base.sh: line 25: 389478 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
+jobs_ms/122_stack_weak_base.sh: line 25: 389560 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
+jobs_ms/122_stack_weak_base.sh: line 25: 389567 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
+jobs_ms/122_stack_weak_base.sh: line 25: 389574 Killed                  python -m ms.bc --task stack --hist 20 --chunk 16 --eval-every 1000000 --n-eval 300 --tag "$1" "${@:2}" > "${L}_$1.log" 2>&1
