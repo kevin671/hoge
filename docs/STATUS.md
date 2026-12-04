@@ -299,3 +299,11 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
   The paper's Table 1 (68 vs 91) is NOT reproduced; only an early advantage of weighting (50k-100k) was seen, one seed.
 - 134 failed to find the checkpoints (wrong folder pattern); 135 repeats it.
 - 094 (peg) stopped via R009 in favour of 095: StackCube seeds 2 and 3, 100k iterations, both arms.
+
+## 2026-12-04 16:30 JST
+
+- 135, StackCube checkpoints of job 093 re-evaluated over 500 episodes (uniform vs weighted):
+  80k 68.6 vs 70.8; 140k 60.0 vs 61.6; 200k 54.6 vs 54.6. Differences +2.2, +1.6, 0.0 with standard error about 3.
+  No effect of weighting. The "early advantage" seen in the 100-episode evaluations was mostly noise.
+  Both policies get worse from 80k to 200k (68.6 -> 54.6 for uniform).
+- Balance 23.05 USD at 05:40 UTC (N027). 095 (seeds 2, 3) running; 136 queued (where each policy is accurate).
