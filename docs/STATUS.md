@@ -321,3 +321,15 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
 
 - 095 (StackCube seeds 2, 3; 100 episodes) at 50k/60k/70k: uniform s2 12, 35, 60; s3 61, 65, 76;
   weighted s2 47, 73, 71; s3 47, 69, 73. Queued 137: 500-episode re-evaluation at 60k, 80k, 100k once 095 ends.
+
+## 2026-12-05 06:10 JST: StackCube, three seeds, 500-episode re-evaluations (uniform / weighted, %)
+
+- seed 1: 80k 68.6 / 70.8; 140k 60.0 / 61.6; 200k 54.6 / 54.6
+- seed 2: 60k 33.6 / 61.8; 80k 54.4 / 71.0; 100k 18.6 / 67.2
+- seed 3: 60k 59.8 / 68.6; 80k 57.4 / 40.2; 100k 59.6 / 71.0
+- Mean difference (weighted - uniform) per seed: +1.3, +31.1, +1.0; mean +11.1, standard error 10.0 over 3 seeds
+  (t = 1.1). Weighted higher at 7 of 9 checkpoints. At 80k, mean over seeds: 60.1 vs 60.7.
+- Success varies by tens of points between checkpoints of one run (uniform seed 2: 54.4 at 80k, 18.6 at 100k;
+  weighted seed 3: 68.6, 40.2, 71.0). This variation is far larger than the evaluation error (about 2 points).
+- Not conclusive. The paper's 68 -> 91 is not reproduced; a smaller benefit of weighting is not excluded.
+- Queued 138: seed 1 at 60k and 100k, to compare all seeds at the same checkpoints.
