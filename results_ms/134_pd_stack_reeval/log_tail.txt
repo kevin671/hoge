@@ -1,2 +1,14 @@
 wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
+## s200_uni_s1 -> 
+
+s200_uni_s1 80000: no checkpoint
+s200_uni_s1 140000: no checkpoint
+s200_uni_s1 200000: no checkpoint
+s200_uni_s1 best_eval_success_rate: no checkpoint
+## s200_w_s1 -> 
+
+s200_w_s1 80000: no checkpoint
+s200_w_s1 140000: no checkpoint
+s200_w_s1 200000: no checkpoint
+s200_w_s1 best_eval_success_rate: no checkpoint
