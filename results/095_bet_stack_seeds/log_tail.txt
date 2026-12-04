@@ -1,3 +1,8 @@
 919814b
 wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
+-- 05:34:21
+uni_s2: iter 1000 0.1427813 |  
+uni_s3: iter  |  
+w_s2: iter  |  
+w_s3: iter  |  
