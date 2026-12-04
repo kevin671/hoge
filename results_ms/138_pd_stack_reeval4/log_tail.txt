@@ -3,3 +3,4 @@ wrote offline/bet_weighted.py
 s200_uni_s1 60000: BASE_EVAL success 0.6000 over 500 episodes
 s200_w_s1 60000: BASE_EVAL success 0.7360 over 500 episodes
 s200_uni_s1 100000: BASE_EVAL success 0.5520 over 500 episodes
+s200_w_s1 100000: BASE_EVAL success 0.6640 over 500 episodes
