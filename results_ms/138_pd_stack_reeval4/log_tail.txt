@@ -1,0 +1,2 @@
+wrote online/scrim_bet.py
+wrote offline/bet_weighted.py
