@@ -2,3 +2,5 @@ wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
 s200_uni_s1 80000: ERR n 122361 mean 0.00326 p50 0.00209 p90 0.00741
 s200_uni_s1 80000: ERR_VS_CRIT spearman 0.2091 | mean err top-10% critical 0.00556, rest 0.00301
+s200_uni_s1 200000: ERR n 122361 mean 0.00218 p50 0.00172 p90 0.00408
+s200_uni_s1 200000: ERR_VS_CRIT spearman 0.2252 | mean err top-10% critical 0.00306, rest 0.00209
