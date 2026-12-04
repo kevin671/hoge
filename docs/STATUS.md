@@ -285,3 +285,10 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
 - Job 093 (StackCube), success % at 110k..140k: uniform 63, 52, 59, 55; weighted 58, 69, 58, 69.
   Mean over 50k-140k: uniform 55.3, weighted 67.2 (weighted higher at 8 of 10 checkpoints); over 110k-140k: 57.2 vs 63.5.
   The gap has narrowed in the second half. One seed, 100 episodes per point.
+
+## 2026-12-04 12:30 JST
+
+- Job 093 (StackCube) at 190k of 200k, success % at 150k..190k: uniform 65, 65, 64, 47, 46; weighted 59, 60, 55, 62, 46.
+  Means: 50k-100k uniform 54.0 vs weighted 69.7 (weighted higher at 6 of 6); 110k-190k 57.3 vs 59.6 (higher at 3,
+  lower at 5 of 9). The early advantage of weighting disappears in the second half. Paper: 68 vs 91. Not reproduced.
+- Queued 134: re-evaluate checkpoints (80k, 140k, 200k, best) with 500 episodes.
