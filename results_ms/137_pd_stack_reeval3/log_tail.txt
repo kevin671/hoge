@@ -1,2 +1,3 @@
 wrote online/scrim_bet.py
 wrote offline/bet_weighted.py
+s100_uni_s2 80000: BASE_EVAL success 0.5440 over 500 episodes
