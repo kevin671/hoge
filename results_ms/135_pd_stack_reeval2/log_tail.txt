@@ -1,0 +1,4 @@
+wrote online/scrim_bet.py
+wrote offline/bet_weighted.py
+## s200_uni_s1 -> output/StackCube-v0/Offline-BeT/261203-135012_1_s200_uni_s1
+100000.pt 120000.pt 140000.pt 160000.pt 180000.pt 20000.pt 200000.pt 40000.pt 60000.pt 80000.pt best_eval_success_rate.pt 
