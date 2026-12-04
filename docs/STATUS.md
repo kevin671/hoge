@@ -307,3 +307,12 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
   No effect of weighting. The "early advantage" seen in the 100-episode evaluations was mostly noise.
   Both policies get worse from 80k to 200k (68.6 -> 54.6 for uniform).
 - Balance 23.05 USD at 05:40 UTC (N027). 095 (seeds 2, 3) running; 136 queued (where each policy is accurate).
+
+## 2026-12-04 18:00 JST
+
+- 136, StackCube, action error on demonstration states (top-10% critical / rest) and 500-episode success:
+  uniform 80k 0.00556 / 0.00301, 68.6%; weighted 80k 0.00480 / 0.00290, 70.8%;
+  uniform 200k 0.00306 / 0.00209, 54.6%; weighted 200k 0.00317 / 0.00217, 54.6%; released 0.0057 / 0.0030, 75.0%.
+  (a) Weighting changed the fit at critical states only a little (-14% at 80k, +4% at 200k).
+  (b) From 80k to 200k the uniform policy's error at critical demonstration states fell by 45% while success fell by
+  14 points. Lower error on the demonstration states did not mean higher success. One seed.
