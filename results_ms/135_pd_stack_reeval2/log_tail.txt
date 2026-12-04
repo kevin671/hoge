@@ -11,3 +11,4 @@ s200_uni_s1 best_eval_success_rate: BASE_EVAL success 0.6860 over 500 episodes
 s200_w_s1 80000: BASE_EVAL success 0.7080 over 500 episodes
 s200_w_s1 140000: BASE_EVAL success 0.6160 over 500 episodes
 s200_w_s1 200000: BASE_EVAL success 0.5460 over 500 episodes
+s200_w_s1 best_eval_success_rate: BASE_EVAL success 0.7080 over 500 episodes
