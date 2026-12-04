@@ -292,3 +292,10 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
   Means: 50k-100k uniform 54.0 vs weighted 69.7 (weighted higher at 6 of 6); 110k-190k 57.3 vs 59.6 (higher at 3,
   lower at 5 of 9). The early advantage of weighting disappears in the second half. Paper: 68 vs 91. Not reproduced.
 - Queued 134: re-evaluate checkpoints (80k, 140k, 200k, best) with 500 episodes.
+
+## 2026-12-04 14:35 JST
+
+- Job 093 finished. StackCube final (200k, 100 episodes): uniform 58%, weighted 57%. Best over training: 66% vs 76%.
+  The paper's Table 1 (68 vs 91) is NOT reproduced; only an early advantage of weighting (50k-100k) was seen, one seed.
+- 134 failed to find the checkpoints (wrong folder pattern); 135 repeats it.
+- 094 (peg) stopped via R009 in favour of 095: StackCube seeds 2 and 3, 100k iterations, both arms.
