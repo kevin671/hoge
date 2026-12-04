@@ -316,3 +316,8 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
   (a) Weighting changed the fit at critical states only a little (-14% at 80k, +4% at 200k).
   (b) From 80k to 200k the uniform policy's error at critical demonstration states fell by 45% while success fell by
   14 points. Lower error on the demonstration states did not mean higher success. One seed.
+
+## 2026-12-05 01:00 JST
+
+- 095 (StackCube seeds 2, 3; 100 episodes) at 50k/60k/70k: uniform s2 12, 35, 60; s3 61, 65, 76;
+  weighted s2 47, 73, 71; s3 47, 69, 73. Queued 137: 500-episode re-evaluation at 60k, 80k, 100k once 095 ends.
