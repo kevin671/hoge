@@ -333,3 +333,13 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
   weighted seed 3: 68.6, 40.2, 71.0). This variation is far larger than the evaluation error (about 2 points).
 - Not conclusive. The paper's 68 -> 91 is not reproduced; a smaller benefit of weighting is not excluded.
 - Queued 138: seed 1 at 60k and 100k, to compare all seeds at the same checkpoints.
+
+## 2026-12-05 08:40 JST: StackCube, three seeds at the SAME checkpoints (60k / 80k / 100k), 500 episodes
+
+- uniform:  seed 1 60.0, 68.6, 55.2; seed 2 33.6, 54.4, 18.6; seed 3 59.8, 57.4, 59.6  (mean 51.9)
+- weighted: seed 1 73.6, 70.8, 66.4; seed 2 61.8, 71.0, 67.2; seed 3 68.6, 40.2, 71.0  (mean 65.6)
+- Difference per seed: +9.0, +31.1, +1.0; mean +13.7, standard error over seeds 9.0, paired t-test p = 0.27.
+  Weighted higher at 8 of 9 checkpoints (not independent). Best checkpoint per run, mean: 60.9 vs 71.9.
+- This supersedes the 06:10 entry, which mixed different checkpoints for seed 1. Reading: a benefit of roughly
+  10 points is plausible but not established with three seeds; the paper's 68 -> 91 is larger than anything seen.
+- No job is queued. The pod is idle.
