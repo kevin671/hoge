@@ -11,3 +11,4 @@ s100_w_s3 100000: BASE_EVAL success 0.7100 over 500 episodes
 s100_uni_s2 60000: BASE_EVAL success 0.3360 over 500 episodes
 s100_w_s2 60000: BASE_EVAL success 0.6180 over 500 episodes
 s100_uni_s3 60000: BASE_EVAL success 0.5980 over 500 episodes
+s100_w_s3 60000: BASE_EVAL success 0.6860 over 500 episodes
