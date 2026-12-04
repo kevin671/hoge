@@ -279,3 +279,9 @@ Policy Decorator(Yuan ら、ICLR 2025、MIT ライセンス、https://github.com
 - Released peg policy, action error vs criticality (133): Spearman -0.25 (paper -0.07); mean error 0.0048 at the
   top-10% critical states vs 0.0068 elsewhere (133,076 states). Same sign as the paper: accurate where it matters.
 - Queued 094: peg uniform vs weighted from scratch, after 093.
+
+## 2026-12-04 09:25 JST
+
+- Job 093 (StackCube), success % at 110k..140k: uniform 63, 52, 59, 55; weighted 58, 69, 58, 69.
+  Mean over 50k-140k: uniform 55.3, weighted 67.2 (weighted higher at 8 of 10 checkpoints); over 110k-140k: 57.2 vs 63.5.
+  The gap has narrowed in the second half. One seed, 100 episodes per point.
